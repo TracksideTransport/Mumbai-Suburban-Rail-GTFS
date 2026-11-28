@@ -1,0 +1,5 @@
+slab_from_km,slab_to_km,single_second,single_first,mst_second,mst_first,qst_second,qst_first
+1,10,0,0,0,0,0,0
+11,50,3,6,30,60,90,180
+51,100,3,6,45,90,135,270
+101,150,3,6,60,120,180,360

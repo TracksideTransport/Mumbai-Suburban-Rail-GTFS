@@ -1,0 +1,159 @@
+line,section,seq,name,codes,km_wiki,wiki_rev
+Central,Central line (Main),1,Chhatrapati Shivaji Maharaj Terminus,ST / CSMT,0,1387983835
+Central,Central line (Main),2,Masjid,MSD,1,1387983835
+Central,Central line (Main),3,Sandhurst Road,SNRD,2,1387983835
+Central,Central line (Main),4,Byculla,BY,4,1387983835
+Central,Central line (Main),5,Chinchpokli,CHG,5,1387983835
+Central,Central line (Main),6,Currey Road,CRD,6,1387983835
+Central,Central line (Main),7,Parel,PR,8,1387983835
+Central,Central line (Main),8,Dadar,D/DR,9,1387983835
+Central,Central line (Main),9,Matunga,MTN,11,1387983835
+Central,Central line (Main),10,Sion,SION,13,1387983835
+Central,Central line (Main),11,Kurla,C/CLA,15,1387983835
+Central,Central line (Main),12,Vidyavihar,VVH,18,1387983835
+Central,Central line (Main),13,Ghatkopar,G/GC,21,1387983835
+Central,Central line (Main),14,Vikhroli,VK,23,1387983835
+Central,Central line (Main),15,Kanjur Marg,KJRD,25,1387983835
+Central,Central line (Main),16,Bhandup,BND,26,1387983835
+Central,Central line (Main),17,Nahur,NHU,28,1387983835
+Central,Central line (Main),18,Mulund,MLND,32,1387983835
+Central,Central line (Main),19,Thane,T/TNA,34,1387983835
+Central,Central line (Main),20,Kalwa,KLVA,36,1387983835
+Central,Central line (Main),21,Mumbra,MBQ,40,1387983835
+Central,Central line (Main),22,Diva Junction,DW/DIVA,43,1387983835
+Central,Central line (Main),23,Kopar,KOPR,47,1387983835
+Central,Central line (Main),24,Dombivli,DI,48,1387983835
+Central,Central line (Main),25,Thakurli,THK,50,1387983835
+Central,Central line (Main),26,Kalyan Junction,K/KYN,54,1387983835
+Central,South-East Section,1,Kalyan Junction,K/KYN,,1387983835
+Central,South-East Section,2,Vithalwadi,VLDI,,1387983835
+Central,South-East Section,3,Ulhasnagar,ULNR,,1387983835
+Central,South-East Section,4,Ambarnath,A/ABH,,1387983835
+Central,South-East Section,5,Chikhloli,CHLI,,1387983835
+Central,South-East Section,6,Badlapur,BL/BUD,,1387983835
+Central,South-East Section,7,Vangani,VGI,,1387983835
+Central,South-East Section,8,Shelu,SHLU,,1387983835
+Central,South-East Section,9,Neral Junction,NR/NRL,,1387983835
+Central,South-East Section,10,Bhivpuri Road,BVS,,1387983835
+Central,South-East Section,11,Karjat,S/KJT,,1387983835
+Central,South-East Section,12,Palasdhari,PDI,,1387983835
+Central,South-East Section,13,Kelavli,KLY,,1387983835
+Central,South-East Section,14,Dolavli,DLV,,1387983835
+Central,South-East Section,15,Lowjee,LWJ,,1387983835
+Central,South-East Section,16,Khopoli,KP/KHPI,,1387983835
+Central,North-East Section,1,Kalyan Junction,K/KYN,,1387983835
+Central,North-East Section,2,Shahad,SHAD,,1387983835
+Central,North-East Section,3,Ambivli,ABY,,1387983835
+Central,North-East Section,4,Titwala,TL/TLA,,1387983835
+Central,North-East Section,5,Khadavli,KDV,,1387983835
+Central,North-East Section,6,Vasind,VSD,,1387983835
+Central,North-East Section,7,Asangaon,AN/ASO,,1387983835
+Central,North-East Section,8,Atgaon,ATG,,1387983835
+Central,North-East Section,9,Thansit,THS,,1387983835
+Central,North-East Section,10,Khardi,KE,,1387983835
+Central,North-East Section,11,Umbermali,OMB,,1387983835
+Central,North-East Section,12,Kasara,N/KSRA,,1387983835
+Harbour,Harbour Main Line (CSMT–Wadala Road),1,Masjid,MSD,,1387981166
+Harbour,Harbour Main Line (CSMT–Wadala Road),2,Sandhurst Road,SNRD,,1387981166
+Harbour,Harbour Main Line (CSMT–Wadala Road),3,Dockyard Road,DKRD,,1387981166
+Harbour,Harbour Main Line (CSMT–Wadala Road),4,Reay Road,RRD,,1387981166
+Harbour,Harbour Main Line (CSMT–Wadala Road),5,Cotton Green,CTGN,,1387981166
+Harbour,Harbour Main Line (CSMT–Wadala Road),6,Sewri,SVE,,1387981166
+Harbour,Harbour Main Line (CSMT–Wadala Road),7,Wadala Road,VD/VDLR,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),1,Wadala Road,VD/VDLR,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),2,Guru Tegh Bahadur Nagar,GTBN,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),3,Chunabhatti,CHF,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),4,Kurla,C/CLA,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),5,Tilak Nagar,TKNG,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),6,Chembur,CM/CMBR,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),7,Govandi,GV,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),8,Mankhurd,MK/MNKD,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),9,Vashi,VA/VSH,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),10,Sanpada,SNCR,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),11,Juinagar,JNJ,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),12,Nerul,NU/NEU,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),13,Seawoods-Darave-Karave,SWDK,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),14,CBD Belapur,BR/BEPR,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),15,Kharghar,KHAG,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),16,Mansarovar,MANR,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),17,Khandeshwar,KNDS,,1387981166
+Harbour,Harbour Navi Mumbai Branch Line (Wadala Road–Panvel),18,Panvel,PL/PNVL,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),1,Wadala Road,VD/VDLR,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),2,King's Circle,KCE,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),3,Mahim Junction,MM,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),4,Bandra,B/BA,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),5,Khar Road,KHAR,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),6,Santacruz,STC,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),7,Vile Parle,VLP,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),8,Andheri,AD/ADH,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),9,Jogeshwari,JOS,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),10,Ram Mandir,RMAR,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),11,Goregaon,GO/GMN,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),12,Malad,M/MDD,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),13,Kandivli,KILE,,1387981166
+Harbour,Harbour Salsette Branch Line (Wadala Road–Bandra–Goregaon),14,Borivali,BO/BVI,,1387981166
+Port,Port line,1,Nerul,NU/NEU,,1388151089
+Port,Port line,2,Seawoods-Darave-Karave,SWDK,,1388151089
+Port,Port line,3,CBD Belapur,BR/BEPR,,1388151089
+Port,Port line,4,Targhar,TRGR,,1388151089
+Port,Port line,5,Bamandongri,BMDR,,1388151089
+Port,Port line,6,Kharkopar,KR/KARP,,1388151089
+Port,Port line,7,Gavan,GAVN,,1388151089
+Port,Port line,8,Shematikhar,SEMK,,1388151089
+Port,Port line,9,Nhava Sheva,NESA,,1388151089
+Port,Port line,10,Dronagiri,DRGI,,1388151089
+Port,Port line,11,Uran,U/URAN,,1388151089
+Western,Western Suburban line,1,Churchgate,C/CCG,,1387992931
+Western,Western Suburban line,2,Marine Lines,MEL,,1387992931
+Western,Western Suburban line,3,Charni Road,CYR,,1387992931
+Western,Western Suburban line,4,Grant Road,GTR,,1387992931
+Western,Western Suburban line,5,Mumbai Central,BC/MMCT,,1387992931
+Western,Western Suburban line,6,Mahalaxmi,MX,,1387992931
+Western,Western Suburban line,7,Lower Parel,PL,,1387992931
+Western,Western Suburban line,8,Prabhadevi,PBHD,,1387992931
+Western,Western Suburban line,9,Dadar,D/DDR,,1387992931
+Western,Western Suburban line,10,Matunga Road,MRU,,1387992931
+Western,Western Suburban line,11,Mahim Junction,MM,,1387992931
+Western,Western Suburban line,12,Bandra,B/BA,,1387992931
+Western,Western Suburban line,13,Khar Road,KHAR,,1387992931
+Western,Western Suburban line,14,Santacruz,STC,,1387992931
+Western,Western Suburban line,15,Vile Parle,VLP,,1387992931
+Western,Western Suburban line,16,Andheri,A/ADH,,1387992931
+Western,Western Suburban line,17,Jogeshwari,JOS,,1387992931
+Western,Western Suburban line,18,Ram Mandir,RMAR,,1387992931
+Western,Western Suburban line,19,Goregaon,GO/GMN,,1387992931
+Western,Western Suburban line,20,Malad,M/MDD,,1387992931
+Western,Western Suburban line,21,Kandivli,KILE,,1387992931
+Western,Western Suburban line,22,Borivali,BO/BVI,,1387992931
+Western,Western Suburban line,23,Dahisar,DIC,,1387992931
+Western,Western Suburban line,24,Mira Road,MIRA,,1387992931
+Western,Western Suburban line,25,Bhayandar,BY/BYR,,1387992931
+Western,Western Suburban line,26,Naigaon,NIG,,1387992931
+Western,Western Suburban line,27,Vasai Road,BS/BSR,,1387992931
+Western,Western Suburban line,28,Nallasopara,NS/NSP,,1387992931
+Western,Western Suburban line,29,Virar,V/VR,,1387992931
+Western,Western Suburban line,30,Vaitarna,VTN,,1387992931
+Western,Western Suburban line,31,Saphale,SAH,,1387992931
+Western,Western Suburban line,32,Kelve Road,KLV,,1387992931
+Western,Western Suburban line,33,Palghar,PLG,,1387992931
+Western,Western Suburban line,34,Umroli,UOI,,1387992931
+Western,Western Suburban line,35,Boisar,BOR,,1387992931
+Western,Western Suburban line,36,Vangaon,VGN,,1387992931
+Western,Western Suburban line,37,Dahanu Road,DN/DRD,,1387992931
+Trans-Harbour,Trans-Harbour line,1,Thane,T/TNA,,1372315816
+Trans-Harbour,Trans-Harbour line,2,Digha Gaon,DIGH,,1372315816
+Trans-Harbour,Trans-Harbour line,3,Airoli,AIRL,,1372315816
+Trans-Harbour,Trans-Harbour line,4,Rabale,RABE,,1372315816
+Trans-Harbour,Trans-Harbour line,5,Ghansoli,GNSL,,1372315816
+Trans-Harbour,Trans-Harbour line,6,Koparkhairane,KPHN,,1372315816
+Trans-Harbour,Trans-Harbour line,7,Turbhe,TUH,,1372315816
+Trans-Harbour,Trans-Harbour line,8,Sanpada,SNCR,,1372315816
+Trans-Harbour,Trans-Harbour line,9,Vashi,VA/VSH,,1372315816
+Trans-Harbour,Trans-Harbour line,10,Juinagar,JNJ,,1372315816
+Trans-Harbour,Trans-Harbour line,11,Nerul,NU/NEU,,1372315816
+Trans-Harbour,Trans-Harbour line,12,Seawoods-Darave-Karave,SWDK,,1372315816
+Trans-Harbour,Trans-Harbour line,13,CBD Belapur,BR/BEPR,,1372315816
+Trans-Harbour,Trans-Harbour line,14,Kharghar,KHAG,,1372315816
+Trans-Harbour,Trans-Harbour line,15,Mansarovar,MANR,,1372315816
+Trans-Harbour,Trans-Harbour line,16,Khandeshwar,KNDS,,1372315816
+Trans-Harbour,Trans-Harbour line,17,Panvel,PL/PNVL,,1372315816

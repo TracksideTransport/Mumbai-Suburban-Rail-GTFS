@@ -1,0 +1,40 @@
+area_id,area_name
+area_ADH,Andheri
+area_BA,Bandra
+area_BSR,Vasai Road
+area_BUD,Badlapur
+area_BVI,Borivali
+area_BYR,Bhayandar
+area_CCG,Churchgate
+area_CLA,Kurla
+area_CSMT,Chhatrapati Shivaji Maharaj Terminus
+area_CYR,Charni Road
+area_DDR,Dadar
+area_DI,Dombivli
+area_DIC,Dahisar
+area_DIVA,Diva Junction
+area_DR,Dadar
+area_GC,Ghatkopar
+area_GMN,Goregaon
+area_GTR,Grant Road
+area_JOS,Jogeshwari
+area_KHAR,Khar Road
+area_KILE,Kandivli
+area_KYN,Kalyan Junction
+area_MDD,Malad
+area_MEL,Marine Lines
+area_MIRA,Mira Road
+area_MM,Mahim Junction
+area_MMCT,Mumbai Central
+area_MRU,Matunga Road
+area_MX,Mahalaxmi
+area_NIG,Naigaon
+area_NSP,Nallasopara
+area_PBHD,Prabhadevi
+area_PL,Lower Parel
+area_RMAR,Ram Mandir
+area_STC,Santacruz
+area_TLA,Titwala
+area_TNA,Thane
+area_VLP,Vile Parle
+area_VR,Virar

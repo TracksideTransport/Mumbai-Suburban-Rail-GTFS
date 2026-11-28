@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_version,feed_start_date,feed_end_date,feed_contact_url
+"TracksideTransport (unofficial; data © OpenStreetMap contributors, ODbL 1.0)",https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS,en,msr-20261128,20261128,20271127,https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/issues

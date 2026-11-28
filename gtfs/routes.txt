@@ -1,0 +1,6 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+WR_WESTERN,WR,,Western line,Churchgate – Virar – Dahanu Road,2,1E5AA8,FFFFFF
+CR_CENTRAL,CR,,Central line,CSMT – Kalyan – Kasara / Khopoli,2,D32F2F,FFFFFF
+CR_HARBOUR,CR,,Harbour line,CSMT – Panvel; CSMT – Bandra – Goregaon,2,6A1B9A,FFFFFF
+CR_TRANSHARBOUR,CR,,Trans-Harbour line,Thane – Vashi / Nerul / Panvel,2,00897B,FFFFFF
+CR_PORT,CR,,Port line,Nerul / CBD Belapur – Uran,2,F9A825,FFFFFF
