@@ -1,10 +1,19 @@
 # Mumbai-Suburban-Rail-GTFS
 
-> **UNOFFICIAL.** This project is not produced, endorsed, verified or supported by Indian Railways, Central Railway, Western Railway, CRIS, MRVC or IRCTC. Fares are computed from the official tariff and may be wrong or out of date. **Always confirm fares at the booking office, an ATVM or the UTS app before travelling.**
+> **COMMUNITY-GENERATED AND COMMUNITY-MAINTAINED. UNOFFICIAL.** This feed is compiled and maintained by volunteers. It is not produced, endorsed, verified or supported by, and not affiliated with, Indian Railways, the Railway Board, Central Railway, Western Railway, CRIS, MRVC or IRCTC. Times come from the railways' public time tables, and fares are computed from the official fare table, so either may be wrong or out of date. **Always check times and fares at the booking office, an ATVM or the UTS app before you travel.**
+
+## Community notes
+
+- **Who maintains this:** the community, through GitHub. There is no official owner. Corrections are welcome: open an [issue](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/issues) or send a pull request.
+- **Timetable corrections:** give the train number, station, date and what differs. If you can, cite a newer official Central or Western Railway time table. Fixes go into the scripts and `data/`, then the feed is rebuilt and re-validated (`make all`, `make validate`; 0 errors required).
+- **Fares in this feed:** every pair of served stations is priced in **second class**, **first class** and **AC local**, for adult single journeys only. There are 60 `fare_products` (one per class and amount), each sold as a paper ticket or on UTS at the same price. Return, season, child and concession fares are not included.
+- **How fares are worked out:** the fare for each pair is computed from the official Railway Board fare table (CC 24/2025 basic fares, plus the MUTP surcharge, GST and the official rounding rules). The distance it uses is the OpenStreetMap track distance, calibrated so that all 41 fares the railways have published come out right. No fare has been read off a ticket.
+- **Unconfirmed parts:** about 4,430 of 14,694 pairs are within 1 km of a slab edge, so their fare could be one slab off. These are flagged in `near_slab_edge` in `data/fares/pair_fares.csv`. The **CIDCO (Navi Mumbai) surcharge** is reconstructed from press reports and old railway fare charts. It matches the 2026 fares published for Navi Mumbai, but no current official table was found. Details: `docs/fare_method.md`.
+- **Fare corrections from real tickets are very welcome.** Open an issue with the stations, the class, the fare paid and the date, plus a photo or UTS screenshot if you can. Confirmed fares are added to `data/fares/published_fares.csv` and override the computed value.
 
 A community GTFS feed for the **Mumbai Suburban Railway** (Western Railway's Western line; Central Railway's Central, Harbour, Trans-Harbour and Port lines): **timetable, OSM shapes and GTFS Fares v2 for every station pair**, meant for trip planners such as Transit and Citymapper. Service comes only from the railways' own public time tables. **Fares are computed from the official Railway Board tariff** (basic fare + MUTP surcharge + CIDCO surcharge + GST, official rounding) on a chargeable distance estimated from OpenStreetMap track geometry and calibrated against published fares; where a railway has published a pair's fare, that fare is used (all 41 published fares are reproduced by the model). Nothing is scraped from IRCTC, NTES, UTS, RailRadar, m-Indicator or other apps.
 
-## Scope (feed version `msr-20261128.4`)
+## Scope (feed version `msr-20261128.5`)
 
 - **Feed:** `release/mumbai-suburban-rail-gtfs.zip`; unzipped copy in `gtfs/`. Calendar and `feed_info.txt` run `20261128`–`20270531`.
 - **Agencies:** `CR` Central Railway, `WR` Western Railway (`Asia/Kolkata`; `agency_url` = zonal railway sites, `agency_fare_url` = UTS).
@@ -90,6 +99,6 @@ The same steps are in the `Makefile` (`make all`, `make validate`). Everything e
 
 ## Licence
 
-Code: MIT (`LICENSE`). Data: ODbL 1.0 for the feed as a whole (OSM-derived coordinates and shapes), with CC BY-SA 4.0 attribution to Wikipedia contributors, timetable facts from Central and Western Railway public time tables, and cited Government of India tariff facts. Thanks to [Rush Hour](https://git.sr.ht/~sphericalkat/rush-hour) (MIT) for keeping copies of the time-table PDFs. See `DATA_LICENSE.md` and `attributions.txt`.
+Code: MIT (`LICENSE`). Data: ODbL 1.0 for the feed as a whole (OSM-derived coordinates and shapes), with CC BY-SA 4.0 attribution to Wikipedia contributors, timetable facts from Central and Western Railway public time tables, and cited Government of India tariff facts. Time tables are from the Central and Western Railway websites. Thanks to [Rush Hour](https://git.sr.ht/~sphericalkat/rush-hour) (MIT) for keeping copies of some of the time-table PDFs. The feed is community-generated and unofficial (see the note at the top). See `DATA_LICENSE.md` and `attributions.txt`.
 
 Related: [TracksideTransport/Indian-Railways-GTFS](https://github.com/TracksideTransport/Indian-Railways-GTFS) (Vande Bharat pilot).

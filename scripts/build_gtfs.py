@@ -9,7 +9,7 @@ where they exist). AC fares sit on a separate AC network.
 import csv, os, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-VERSION = 'msr-20261128.4'
+VERSION = 'msr-20261128.5'
 START, END = '20261128', '20270531'
 OUT = P('gtfs')
 os.makedirs(OUT, exist_ok=True)
@@ -114,11 +114,11 @@ write('fare_leg_join_rules.txt', ['from_network_id', 'to_network_id'], [
     dict(from_network_id=n, to_network_id=n) for n, _ in NETWORK_CLASSES])
 feed = pf
 write('feed_info.txt', ['feed_publisher_name', 'feed_publisher_url', 'feed_lang', 'feed_version', 'feed_start_date', 'feed_end_date', 'feed_contact_url'], [
-    dict(feed_publisher_name='TracksideTransport (unofficial)',
+    dict(feed_publisher_name='TracksideTransport (community-maintained, unofficial)',
          feed_publisher_url='https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS', feed_lang='en',
          feed_version=VERSION, feed_start_date=START, feed_end_date=END, feed_contact_url='https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/issues')])
 write('attributions.txt', ['attribution_id', 'organization_name', 'is_producer', 'is_operator', 'is_authority', 'attribution_url'], [
-    dict(attribution_id='trackside', organization_name='TracksideTransport (unofficial)', is_producer=1, is_operator=0, is_authority=0,
+    dict(attribution_id='trackside', organization_name='TracksideTransport (community-maintained, unofficial)', is_producer=1, is_operator=0, is_authority=0,
          attribution_url='https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS'),
     dict(attribution_id='osm', organization_name='© OpenStreetMap contributors (stop coordinates and shapes; ODbL 1.0)', is_producer=1, is_operator=0, is_authority=0,
          attribution_url='https://www.openstreetmap.org/copyright'),
