@@ -1,6 +1,8 @@
 network_id,route_id
 mumbai_suburban,WR_WESTERN
+mumbai_suburban_ac,WR_WESTERN_AC
 mumbai_suburban,CR_CENTRAL
+mumbai_suburban_ac,CR_CENTRAL_AC
 mumbai_suburban,CR_HARBOUR
 mumbai_suburban,CR_TRANSHARBOUR
 mumbai_suburban,CR_PORT

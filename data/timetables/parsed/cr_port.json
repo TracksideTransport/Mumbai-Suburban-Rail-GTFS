@@ -1,0 +1,2480 @@
+{
+"source": "cr_port",
+"file": "1770378300167-PORT LINE PTT WEF 15.12.2025.pdf",
+"tables": [
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "Wef 15th December 2025",
+"footnotes": [
+"URAN TO NERUL/BELAPUR (UP LINE)"
+],
+"trains": [
+{
+"page": 0,
+"number": "99701",
+"head": [
+"UBR",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+330
+],
+[
+"TARGHAR",
+339
+],
+[
+"BAMANDONGRI",
+342
+],
+[
+"KHARKOPAR",
+346
+],
+[
+"GAVHAN",
+350
+],
+[
+"SHEMATIKHAR",
+354
+],
+[
+"NHAVE SHEVA",
+357
+],
+[
+"DRONAGIRI",
+360
+],
+[
+"URAN",
+363
+]
+]
+},
+{
+"page": 0,
+"number": "99601",
+"head": [
+"UNU",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+375
+],
+[
+"SEAWOODS DARAVE KARAVE",
+379
+],
+[
+"TARGHAR",
+385
+],
+[
+"BAMANDONGRI",
+388
+],
+[
+"KHARKOPAR",
+392
+],
+[
+"GAVHAN",
+396
+],
+[
+"SHEMATIKHAR",
+400
+],
+[
+"NHAVE SHEVA",
+403
+],
+[
+"DRONAGIRI",
+406
+],
+[
+"URAN",
+409
+]
+]
+},
+{
+"page": 0,
+"number": "99703",
+"head": [
+"UBR",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+405
+],
+[
+"TARGHAR",
+414
+],
+[
+"BAMANDONGRI",
+417
+],
+[
+"KHARKOPAR",
+421
+],
+[
+"GAVHAN",
+425
+],
+[
+"SHEMATIKHAR",
+429
+],
+[
+"NHAVE SHEVA",
+432
+],
+[
+"DRONAGIRI",
+435
+],
+[
+"URAN",
+438
+]
+]
+},
+{
+"page": 0,
+"number": "99603",
+"head": [
+"UNU",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+435
+],
+[
+"SEAWOODS DARAVE KARAVE",
+439
+],
+[
+"TARGHAR",
+445
+],
+[
+"BAMANDONGRI",
+448
+],
+[
+"KHARKOPAR",
+452
+],
+[
+"GAVHAN",
+456
+],
+[
+"SHEMATIKHAR",
+460
+],
+[
+"NHAVE SHEVA",
+463
+],
+[
+"DRONAGIRI",
+466
+],
+[
+"URAN",
+469
+]
+]
+},
+{
+"page": 0,
+"number": "99705",
+"head": [
+"UBR",
+"5"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+465
+],
+[
+"TARGHAR",
+474
+],
+[
+"BAMANDONGRI",
+477
+],
+[
+"KHARKOPAR",
+481
+],
+[
+"GAVHAN",
+485
+],
+[
+"SHEMATIKHAR",
+489
+],
+[
+"NHAVE SHEVA",
+492
+],
+[
+"DRONAGIRI",
+495
+],
+[
+"URAN",
+498
+]
+]
+},
+{
+"page": 0,
+"number": "99605",
+"head": [
+"UNU",
+"5"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+495
+],
+[
+"SEAWOODS DARAVE KARAVE",
+499
+],
+[
+"TARGHAR",
+505
+],
+[
+"BAMANDONGRI",
+508
+],
+[
+"KHARKOPAR",
+512
+],
+[
+"GAVHAN",
+516
+],
+[
+"SHEMATIKHAR",
+520
+],
+[
+"NHAVE SHEVA",
+523
+],
+[
+"DRONAGIRI",
+526
+],
+[
+"URAN",
+529
+]
+]
+},
+{
+"page": 0,
+"number": "99707",
+"head": [
+"UBR",
+"7"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+525
+],
+[
+"TARGHAR",
+534
+],
+[
+"BAMANDONGRI",
+537
+],
+[
+"KHARKOPAR",
+541
+],
+[
+"GAVHAN",
+545
+],
+[
+"SHEMATIKHAR",
+549
+],
+[
+"NHAVE SHEVA",
+552
+],
+[
+"DRONAGIRI",
+555
+],
+[
+"URAN",
+558
+]
+]
+},
+{
+"page": 0,
+"number": "99607",
+"head": [
+"UNU",
+"7"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+555
+],
+[
+"SEAWOODS DARAVE KARAVE",
+559
+],
+[
+"TARGHAR",
+565
+],
+[
+"BAMANDONGRI",
+568
+],
+[
+"KHARKOPAR",
+572
+],
+[
+"GAVHAN",
+576
+],
+[
+"SHEMATIKHAR",
+580
+],
+[
+"NHAVE SHEVA",
+583
+],
+[
+"DRONAGIRI",
+586
+],
+[
+"URAN",
+589
+]
+]
+},
+{
+"page": 0,
+"number": "99709",
+"head": [
+"UBR",
+"9"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+585
+],
+[
+"TARGHAR",
+594
+],
+[
+"BAMANDONGRI",
+597
+],
+[
+"KHARKOPAR",
+601
+],
+[
+"GAVHAN",
+605
+],
+[
+"SHEMATIKHAR",
+609
+],
+[
+"NHAVE SHEVA",
+612
+],
+[
+"DRONAGIRI",
+615
+],
+[
+"URAN",
+618
+]
+]
+},
+{
+"page": 0,
+"number": "99609",
+"head": [
+"NERUL/BELAPUR",
+"UNU",
+"9"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+645
+],
+[
+"SEAWOODS DARAVE KARAVE",
+649
+],
+[
+"TARGHAR",
+655
+],
+[
+"BAMANDONGRI",
+658
+],
+[
+"KHARKOPAR",
+662
+],
+[
+"GAVHAN",
+666
+],
+[
+"SHEMATIKHAR",
+670
+],
+[
+"NHAVE SHEVA",
+673
+],
+[
+"DRONAGIRI",
+676
+],
+[
+"URAN",
+679
+]
+]
+},
+{
+"page": 0,
+"number": "99711",
+"head": [
+"UBR",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+690
+],
+[
+"TARGHAR",
+699
+],
+[
+"BAMANDONGRI",
+702
+],
+[
+"KHARKOPAR",
+706
+],
+[
+"GAVHAN",
+710
+],
+[
+"SHEMATIKHAR",
+714
+],
+[
+"NHAVE SHEVA",
+717
+],
+[
+"DRONAGIRI",
+720
+],
+[
+"URAN",
+723
+]
+]
+},
+{
+"page": 0,
+"number": "99713",
+"head": [
+"TO",
+"UBR",
+"13"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+780
+],
+[
+"TARGHAR",
+789
+],
+[
+"BAMANDONGRI",
+792
+],
+[
+"KHARKOPAR",
+796
+],
+[
+"GAVHAN",
+800
+],
+[
+"SHEMATIKHAR",
+804
+],
+[
+"NHAVE SHEVA",
+807
+],
+[
+"DRONAGIRI",
+810
+],
+[
+"URAN",
+813
+]
+]
+},
+{
+"page": 0,
+"number": "99611",
+"head": [
+"URAN",
+"UNU",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+825
+],
+[
+"SEAWOODS DARAVE KARAVE",
+829
+],
+[
+"TARGHAR",
+835
+],
+[
+"BAMANDONGRI",
+838
+],
+[
+"KHARKOPAR",
+842
+],
+[
+"GAVHAN",
+846
+],
+[
+"SHEMATIKHAR",
+850
+],
+[
+"NHAVE SHEVA",
+853
+],
+[
+"DRONAGIRI",
+856
+],
+[
+"URAN",
+859
+]
+]
+},
+{
+"page": 0,
+"number": "99715",
+"head": [
+"(DN",
+"UBR",
+"15"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+885
+],
+[
+"TARGHAR",
+894
+],
+[
+"BAMANDONGRI",
+897
+],
+[
+"KHARKOPAR",
+901
+],
+[
+"GAVHAN",
+905
+],
+[
+"SHEMATIKHAR",
+909
+],
+[
+"NHAVE SHEVA",
+912
+],
+[
+"DRONAGIRI",
+915
+],
+[
+"URAN",
+918
+]
+]
+},
+{
+"page": 0,
+"number": "99613",
+"head": [
+"LINE)",
+"UNU",
+"13"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+945
+],
+[
+"SEAWOODS DARAVE KARAVE",
+949
+],
+[
+"TARGHAR",
+955
+],
+[
+"BAMANDONGRI",
+958
+],
+[
+"KHARKOPAR",
+962
+],
+[
+"GAVHAN",
+966
+],
+[
+"SHEMATIKHAR",
+970
+],
+[
+"NHAVE SHEVA",
+973
+],
+[
+"DRONAGIRI",
+976
+],
+[
+"URAN",
+979
+]
+]
+},
+{
+"page": 0,
+"number": "99717",
+"head": [
+"UBR",
+"17"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+1020
+],
+[
+"TARGHAR",
+1029
+],
+[
+"BAMANDONGRI",
+1032
+],
+[
+"KHARKOPAR",
+1036
+],
+[
+"GAVHAN",
+1040
+],
+[
+"SHEMATIKHAR",
+1044
+],
+[
+"NHAVE SHEVA",
+1047
+],
+[
+"DRONAGIRI",
+1050
+],
+[
+"URAN",
+1053
+]
+]
+},
+{
+"page": 0,
+"number": "99615",
+"head": [
+"UNU",
+"15"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+1050
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1054
+],
+[
+"TARGHAR",
+1060
+],
+[
+"BAMANDONGRI",
+1063
+],
+[
+"KHARKOPAR",
+1067
+],
+[
+"GAVHAN",
+1071
+],
+[
+"SHEMATIKHAR",
+1075
+],
+[
+"NHAVE SHEVA",
+1078
+],
+[
+"DRONAGIRI",
+1081
+],
+[
+"URAN",
+1084
+]
+]
+},
+{
+"page": 0,
+"number": "99617",
+"head": [
+"UNU",
+"17"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+1080
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1084
+],
+[
+"TARGHAR",
+1090
+],
+[
+"BAMANDONGRI",
+1093
+],
+[
+"KHARKOPAR",
+1097
+],
+[
+"GAVHAN",
+1101
+],
+[
+"SHEMATIKHAR",
+1105
+],
+[
+"NHAVE SHEVA",
+1108
+],
+[
+"DRONAGIRI",
+1111
+],
+[
+"URAN",
+1114
+]
+]
+},
+{
+"page": 0,
+"number": "99719",
+"head": [
+"UBR",
+"19"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+1110
+],
+[
+"TARGHAR",
+1119
+],
+[
+"BAMANDONGRI",
+1122
+],
+[
+"KHARKOPAR",
+1126
+],
+[
+"GAVHAN",
+1130
+],
+[
+"SHEMATIKHAR",
+1134
+],
+[
+"NHAVE SHEVA",
+1137
+],
+[
+"DRONAGIRI",
+1140
+],
+[
+"URAN",
+1143
+]
+]
+},
+{
+"page": 0,
+"number": "99619",
+"head": [
+"UNU",
+"19"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+1140
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1144
+],
+[
+"TARGHAR",
+1150
+],
+[
+"BAMANDONGRI",
+1153
+],
+[
+"KHARKOPAR",
+1157
+],
+[
+"GAVHAN",
+1161
+],
+[
+"SHEMATIKHAR",
+1165
+],
+[
+"NHAVE SHEVA",
+1168
+],
+[
+"DRONAGIRI",
+1171
+],
+[
+"URAN",
+1174
+]
+]
+},
+{
+"page": 0,
+"number": "99721",
+"head": [
+"UBR",
+"21"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+1170
+],
+[
+"TARGHAR",
+1179
+],
+[
+"BAMANDONGRI",
+1182
+],
+[
+"KHARKOPAR",
+1186
+],
+[
+"GAVHAN",
+1190
+],
+[
+"SHEMATIKHAR",
+1194
+],
+[
+"NHAVE SHEVA",
+1197
+],
+[
+"DRONAGIRI",
+1200
+],
+[
+"URAN",
+1203
+]
+]
+},
+{
+"page": 0,
+"number": "99621",
+"head": [
+"UNU",
+"21"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+1200
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1204
+],
+[
+"TARGHAR",
+1210
+],
+[
+"BAMANDONGRI",
+1213
+],
+[
+"KHARKOPAR",
+1217
+],
+[
+"GAVHAN",
+1221
+],
+[
+"SHEMATIKHAR",
+1225
+],
+[
+"NHAVE SHEVA",
+1228
+],
+[
+"DRONAGIRI",
+1231
+],
+[
+"URAN",
+1234
+]
+]
+},
+{
+"page": 0,
+"number": "99723",
+"head": [
+"UBR",
+"23"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+1245
+],
+[
+"TARGHAR",
+1254
+],
+[
+"BAMANDONGRI",
+1257
+],
+[
+"KHARKOPAR",
+1261
+],
+[
+"GAVHAN",
+1265
+],
+[
+"SHEMATIKHAR",
+1269
+],
+[
+"NHAVE SHEVA",
+1272
+],
+[
+"DRONAGIRI",
+1275
+],
+[
+"URAN",
+1278
+]
+]
+},
+{
+"page": 0,
+"number": "99623",
+"head": [
+"UNU",
+"23"
+],
+"notes": [],
+"stops": [
+[
+"NERUL",
+1290
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1294
+],
+[
+"TARGHAR",
+1300
+],
+[
+"BAMANDONGRI",
+1303
+],
+[
+"KHARKOPAR",
+1307
+],
+[
+"GAVHAN",
+1311
+],
+[
+"SHEMATIKHAR",
+1315
+],
+[
+"NHAVE SHEVA",
+1318
+],
+[
+"DRONAGIRI",
+1321
+],
+[
+"URAN",
+1324
+]
+]
+},
+{
+"page": 0,
+"number": "99725",
+"head": [
+"UBR",
+"25"
+],
+"notes": [],
+"stops": [
+[
+"BELAPUR",
+1350
+],
+[
+"TARGHAR",
+1359
+],
+[
+"BAMANDONGRI",
+1362
+],
+[
+"KHARKOPAR",
+1366
+],
+[
+"GAVHAN",
+1370
+],
+[
+"SHEMATIKHAR",
+1374
+],
+[
+"NHAVE SHEVA",
+1377
+],
+[
+"DRONAGIRI",
+1380
+],
+[
+"URAN",
+1383
+]
+]
+}
+]
+},
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "DRONAGIRI 06:00 06:46 07:15 07:46 08:15 08:46 09:15 09:46 10:15 11:16 12:00 13:3",
+"footnotes": [],
+"trains": [
+{
+"page": 0,
+"number": "99702",
+"head": [
+"UBR",
+"2"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+330
+],
+[
+"DRONAGIRI",
+332
+],
+[
+"NHAVE SHEVA",
+335
+],
+[
+"SHEMATIKHAR",
+338
+],
+[
+"GAVHAN",
+342
+],
+[
+"KHARKOPAR",
+346
+],
+[
+"BAMANDONGRI",
+350
+],
+[
+"TARGHAR",
+353
+],
+[
+"BELAPUR",
+363
+]
+]
+},
+{
+"page": 0,
+"number": "99602",
+"head": [
+"UNU",
+"2"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+370
+],
+[
+"DRONAGIRI",
+372
+],
+[
+"NHAVE SHEVA",
+375
+],
+[
+"SHEMATIKHAR",
+378
+],
+[
+"GAVHAN",
+382
+],
+[
+"KHARKOPAR",
+386
+],
+[
+"BAMANDONGRI",
+390
+],
+[
+"TARGHAR",
+393
+],
+[
+"SEAWOODS DARAVE KARAVE",
+398
+],
+[
+"NERUL",
+404
+]
+]
+},
+{
+"page": 0,
+"number": "99704",
+"head": [
+"UBR",
+"4"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+400
+],
+[
+"DRONAGIRI",
+402
+],
+[
+"NHAVE SHEVA",
+405
+],
+[
+"SHEMATIKHAR",
+408
+],
+[
+"GAVHAN",
+412
+],
+[
+"KHARKOPAR",
+416
+],
+[
+"BAMANDONGRI",
+420
+],
+[
+"TARGHAR",
+423
+],
+[
+"BELAPUR",
+433
+]
+]
+},
+{
+"page": 0,
+"number": "99604",
+"head": [
+"UNU",
+"4"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+435
+],
+[
+"DRONAGIRI",
+437
+],
+[
+"NHAVE SHEVA",
+440
+],
+[
+"SHEMATIKHAR",
+443
+],
+[
+"GAVHAN",
+447
+],
+[
+"KHARKOPAR",
+451
+],
+[
+"BAMANDONGRI",
+455
+],
+[
+"TARGHAR",
+458
+],
+[
+"SEAWOODS DARAVE KARAVE",
+463
+],
+[
+"NERUL",
+469
+]
+]
+},
+{
+"page": 0,
+"number": "99706",
+"head": [
+"UBR",
+"6"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+465
+],
+[
+"DRONAGIRI",
+467
+],
+[
+"NHAVE SHEVA",
+470
+],
+[
+"SHEMATIKHAR",
+473
+],
+[
+"GAVHAN",
+477
+],
+[
+"KHARKOPAR",
+481
+],
+[
+"BAMANDONGRI",
+485
+],
+[
+"TARGHAR",
+488
+],
+[
+"BELAPUR",
+498
+]
+]
+},
+{
+"page": 0,
+"number": "99606",
+"head": [
+"UNU",
+"6"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+495
+],
+[
+"DRONAGIRI",
+497
+],
+[
+"NHAVE SHEVA",
+500
+],
+[
+"SHEMATIKHAR",
+503
+],
+[
+"GAVHAN",
+507
+],
+[
+"KHARKOPAR",
+511
+],
+[
+"BAMANDONGRI",
+515
+],
+[
+"TARGHAR",
+518
+],
+[
+"SEAWOODS DARAVE KARAVE",
+523
+],
+[
+"NERUL",
+529
+]
+]
+},
+{
+"page": 0,
+"number": "99708",
+"head": [
+"UBR",
+"8"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+525
+],
+[
+"DRONAGIRI",
+527
+],
+[
+"NHAVE SHEVA",
+530
+],
+[
+"SHEMATIKHAR",
+533
+],
+[
+"GAVHAN",
+537
+],
+[
+"KHARKOPAR",
+541
+],
+[
+"BAMANDONGRI",
+545
+],
+[
+"TARGHAR",
+548
+],
+[
+"BELAPUR",
+558
+]
+]
+},
+{
+"page": 0,
+"number": "99608",
+"head": [
+"URAN",
+"UNU",
+"8"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+555
+],
+[
+"DRONAGIRI",
+557
+],
+[
+"NHAVE SHEVA",
+560
+],
+[
+"SHEMATIKHAR",
+563
+],
+[
+"GAVHAN",
+567
+],
+[
+"KHARKOPAR",
+571
+],
+[
+"BAMANDONGRI",
+575
+],
+[
+"TARGHAR",
+578
+],
+[
+"SEAWOODS DARAVE KARAVE",
+583
+],
+[
+"NERUL",
+589
+]
+]
+},
+{
+"page": 0,
+"number": "99710",
+"head": [
+"TO",
+"UBR",
+"10"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+585
+],
+[
+"DRONAGIRI",
+587
+],
+[
+"NHAVE SHEVA",
+590
+],
+[
+"SHEMATIKHAR",
+593
+],
+[
+"GAVHAN",
+597
+],
+[
+"KHARKOPAR",
+601
+],
+[
+"BAMANDONGRI",
+605
+],
+[
+"TARGHAR",
+608
+],
+[
+"BELAPUR",
+618
+]
+]
+},
+{
+"page": 0,
+"number": "99610",
+"head": [
+"UNU",
+"10"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+615
+],
+[
+"DRONAGIRI",
+617
+],
+[
+"NHAVE SHEVA",
+620
+],
+[
+"SHEMATIKHAR",
+623
+],
+[
+"GAVHAN",
+627
+],
+[
+"KHARKOPAR",
+631
+],
+[
+"BAMANDONGRI",
+635
+],
+[
+"TARGHAR",
+638
+],
+[
+"SEAWOODS DARAVE KARAVE",
+643
+],
+[
+"NERUL",
+649
+]
+]
+},
+{
+"page": 0,
+"number": "99712",
+"head": [
+"UBR",
+"12"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+675
+],
+[
+"DRONAGIRI",
+677
+],
+[
+"NHAVE SHEVA",
+680
+],
+[
+"SHEMATIKHAR",
+683
+],
+[
+"GAVHAN",
+687
+],
+[
+"KHARKOPAR",
+691
+],
+[
+"BAMANDONGRI",
+695
+],
+[
+"TARGHAR",
+698
+],
+[
+"BELAPUR",
+708
+]
+]
+},
+{
+"page": 0,
+"number": "99612",
+"head": [
+"NERUL/BELAPUR",
+"UNU",
+"12"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+735
+],
+[
+"DRONAGIRI",
+737
+],
+[
+"NHAVE SHEVA",
+740
+],
+[
+"SHEMATIKHAR",
+743
+],
+[
+"GAVHAN",
+747
+],
+[
+"KHARKOPAR",
+751
+],
+[
+"BAMANDONGRI",
+755
+],
+[
+"TARGHAR",
+758
+],
+[
+"SEAWOODS DARAVE KARAVE",
+763
+],
+[
+"NERUL",
+769
+]
+]
+},
+{
+"page": 0,
+"number": "99714",
+"head": [
+"UBR",
+"14"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+795
+],
+[
+"DRONAGIRI",
+797
+],
+[
+"NHAVE SHEVA",
+800
+],
+[
+"SHEMATIKHAR",
+803
+],
+[
+"GAVHAN",
+807
+],
+[
+"KHARKOPAR",
+811
+],
+[
+"BAMANDONGRI",
+815
+],
+[
+"TARGHAR",
+818
+],
+[
+"BELAPUR",
+828
+]
+]
+},
+{
+"page": 0,
+"number": "99614",
+"head": [
+"(UP",
+"UNU",
+"14"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+855
+],
+[
+"DRONAGIRI",
+857
+],
+[
+"NHAVE SHEVA",
+860
+],
+[
+"SHEMATIKHAR",
+863
+],
+[
+"GAVHAN",
+867
+],
+[
+"KHARKOPAR",
+871
+],
+[
+"BAMANDONGRI",
+875
+],
+[
+"TARGHAR",
+878
+],
+[
+"SEAWOODS DARAVE KARAVE",
+883
+],
+[
+"NERUL",
+889
+]
+]
+},
+{
+"page": 0,
+"number": "99716",
+"head": [
+"LINE)",
+"UBR",
+"16"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+915
+],
+[
+"DRONAGIRI",
+917
+],
+[
+"NHAVE SHEVA",
+920
+],
+[
+"SHEMATIKHAR",
+923
+],
+[
+"GAVHAN",
+927
+],
+[
+"KHARKOPAR",
+931
+],
+[
+"BAMANDONGRI",
+935
+],
+[
+"TARGHAR",
+938
+],
+[
+"BELAPUR",
+948
+]
+]
+},
+{
+"page": 0,
+"number": "99616",
+"head": [
+"UNU",
+"16"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+975
+],
+[
+"DRONAGIRI",
+977
+],
+[
+"NHAVE SHEVA",
+980
+],
+[
+"SHEMATIKHAR",
+983
+],
+[
+"GAVHAN",
+987
+],
+[
+"KHARKOPAR",
+991
+],
+[
+"BAMANDONGRI",
+995
+],
+[
+"TARGHAR",
+998
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1003
+],
+[
+"NERUL",
+1009
+]
+]
+},
+{
+"page": 0,
+"number": "99718",
+"head": [
+"UBR",
+"18"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1035
+],
+[
+"DRONAGIRI",
+1037
+],
+[
+"NHAVE SHEVA",
+1040
+],
+[
+"SHEMATIKHAR",
+1043
+],
+[
+"GAVHAN",
+1047
+],
+[
+"KHARKOPAR",
+1051
+],
+[
+"BAMANDONGRI",
+1055
+],
+[
+"TARGHAR",
+1058
+],
+[
+"BELAPUR",
+1068
+]
+]
+},
+{
+"page": 0,
+"number": "99618",
+"head": [
+"UNU",
+"18"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1080
+],
+[
+"DRONAGIRI",
+1082
+],
+[
+"NHAVE SHEVA",
+1085
+],
+[
+"SHEMATIKHAR",
+1088
+],
+[
+"GAVHAN",
+1092
+],
+[
+"KHARKOPAR",
+1096
+],
+[
+"BAMANDONGRI",
+1100
+],
+[
+"TARGHAR",
+1103
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1108
+],
+[
+"NERUL",
+1114
+]
+]
+},
+{
+"page": 0,
+"number": "99720",
+"head": [
+"UBR",
+"20"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1115
+],
+[
+"DRONAGIRI",
+1117
+],
+[
+"NHAVE SHEVA",
+1120
+],
+[
+"SHEMATIKHAR",
+1123
+],
+[
+"GAVHAN",
+1127
+],
+[
+"KHARKOPAR",
+1131
+],
+[
+"BAMANDONGRI",
+1135
+],
+[
+"TARGHAR",
+1138
+],
+[
+"BELAPUR",
+1148
+]
+]
+},
+{
+"page": 0,
+"number": "99620",
+"head": [
+"UNU",
+"20"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1145
+],
+[
+"DRONAGIRI",
+1147
+],
+[
+"NHAVE SHEVA",
+1150
+],
+[
+"SHEMATIKHAR",
+1153
+],
+[
+"GAVHAN",
+1157
+],
+[
+"KHARKOPAR",
+1161
+],
+[
+"BAMANDONGRI",
+1165
+],
+[
+"TARGHAR",
+1168
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1173
+],
+[
+"NERUL",
+1179
+]
+]
+},
+{
+"page": 0,
+"number": "99722",
+"head": [
+"UBR",
+"2"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1175
+],
+[
+"DRONAGIRI",
+1177
+],
+[
+"NHAVE SHEVA",
+1180
+],
+[
+"SHEMATIKHAR",
+1183
+],
+[
+"GAVHAN",
+1187
+],
+[
+"KHARKOPAR",
+1191
+],
+[
+"BAMANDONGRI",
+1195
+],
+[
+"TARGHAR",
+1198
+],
+[
+"BELAPUR",
+1208
+]
+]
+},
+{
+"page": 0,
+"number": "99622",
+"head": [
+"UNU",
+"2"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1205
+],
+[
+"DRONAGIRI",
+1207
+],
+[
+"NHAVE SHEVA",
+1210
+],
+[
+"SHEMATIKHAR",
+1213
+],
+[
+"GAVHAN",
+1217
+],
+[
+"KHARKOPAR",
+1221
+],
+[
+"BAMANDONGRI",
+1225
+],
+[
+"TARGHAR",
+1228
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1233
+],
+[
+"NERUL",
+1239
+]
+]
+},
+{
+"page": 0,
+"number": "99724",
+"head": [
+"UBR",
+"24"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1250
+],
+[
+"DRONAGIRI",
+1252
+],
+[
+"NHAVE SHEVA",
+1255
+],
+[
+"SHEMATIKHAR",
+1258
+],
+[
+"GAVHAN",
+1262
+],
+[
+"KHARKOPAR",
+1266
+],
+[
+"BAMANDONGRI",
+1270
+],
+[
+"TARGHAR",
+1273
+],
+[
+"BELAPUR",
+1283
+]
+]
+},
+{
+"page": 0,
+"number": "99624",
+"head": [
+"UNU",
+"24"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1295
+],
+[
+"DRONAGIRI",
+1297
+],
+[
+"NHAVE SHEVA",
+1300
+],
+[
+"SHEMATIKHAR",
+1303
+],
+[
+"GAVHAN",
+1307
+],
+[
+"KHARKOPAR",
+1311
+],
+[
+"BAMANDONGRI",
+1315
+],
+[
+"TARGHAR",
+1318
+],
+[
+"SEAWOODS DARAVE KARAVE",
+1323
+],
+[
+"NERUL",
+1329
+]
+]
+},
+{
+"page": 0,
+"number": "99726",
+"head": [
+"UBR",
+"26"
+],
+"notes": [],
+"stops": [
+[
+"URAN",
+1350
+],
+[
+"DRONAGIRI",
+1352
+],
+[
+"NHAVE SHEVA",
+1355
+],
+[
+"SHEMATIKHAR",
+1358
+],
+[
+"GAVHAN",
+1362
+],
+[
+"KHARKOPAR",
+1366
+],
+[
+"BAMANDONGRI",
+1370
+],
+[
+"TARGHAR",
+1373
+],
+[
+"BELAPUR",
+1383
+]
+]
+}
+]
+}
+]
+}

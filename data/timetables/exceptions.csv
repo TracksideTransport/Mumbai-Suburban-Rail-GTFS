@@ -1,0 +1,135 @@
+source,train,action,reason
+wr_dn,93001,dropped,fewer than two usable stops
+wr_dn,93003,dropped,fewer than two usable stops
+wr_dn,93013,dropped,fewer than two usable stops
+wr_dn,93021,dropped,fewer than two usable stops
+wr_dn,93023,dropped,fewer than two usable stops
+wr_dn,93025,dropped,fewer than two usable stops
+wr_dn,93027,dropped,fewer than two usable stops
+wr_dn,93029,dropped,fewer than two usable stops
+wr_dn,93033,dropped,fewer than two usable stops
+wr_dn,90737,dropped,ladies special
+wr_dn,93037,dropped,fewer than two usable stops
+wr_dn,93039,dropped,fewer than two usable stops
+wr_up,93006,dropped,fewer than two usable stops
+wr_up,90280,stop dropped,time at MIRA (566 min) out of order with neighbours
+wr_up,93012,dropped,fewer than two usable stops
+wr_up,93014,dropped,fewer than two usable stops
+wr_up,93016,dropped,fewer than two usable stops
+wr_up,93018,dropped,fewer than two usable stops
+wr_up,93020,dropped,fewer than two usable stops
+wr_up,93024,dropped,fewer than two usable stops
+wr_up,93030,dropped,fewer than two usable stops
+wr_up,93032,dropped,fewer than two usable stops
+wr_up,93040,dropped,fewer than two usable stops
+wr_up,93042,dropped,fewer than two usable stops
+cr_ml_dn,97143,dropped,ladies special
+cr_ml_up,97032,dropped,ladies special
+cr_hb_dn,99003,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99005,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99007,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99009,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99011,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99013,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99015,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99017,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99019,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99021,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99023,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99025,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99027,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99029,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99031,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99033,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99035,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99037,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99039,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99041,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99043,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99045,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99047,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99049,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,98193,dropped,ladies special
+cr_hb_dn,99051,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99053,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99055,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99057,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99059,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99061,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,91491,truncated,GMN->TKNG not on one line; trip cut after GMN
+cr_hb_dn,99063,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99065,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99067,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99069,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99071,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99073,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99001,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_up,98046,dropped,ladies special
+cr_port,99701,stop dropped,GAVN has no coordinates
+cr_port,99601,stop dropped,GAVN has no coordinates
+cr_port,99703,stop dropped,GAVN has no coordinates
+cr_port,99603,stop dropped,GAVN has no coordinates
+cr_port,99705,stop dropped,GAVN has no coordinates
+cr_port,99605,stop dropped,GAVN has no coordinates
+cr_port,99707,stop dropped,GAVN has no coordinates
+cr_port,99607,stop dropped,GAVN has no coordinates
+cr_port,99709,stop dropped,GAVN has no coordinates
+cr_port,99609,stop dropped,GAVN has no coordinates
+cr_port,99711,stop dropped,GAVN has no coordinates
+cr_port,99713,stop dropped,GAVN has no coordinates
+cr_port,99611,stop dropped,GAVN has no coordinates
+cr_port,99715,stop dropped,GAVN has no coordinates
+cr_port,99613,stop dropped,GAVN has no coordinates
+cr_port,99717,stop dropped,GAVN has no coordinates
+cr_port,99615,stop dropped,GAVN has no coordinates
+cr_port,99617,stop dropped,GAVN has no coordinates
+cr_port,99719,stop dropped,GAVN has no coordinates
+cr_port,99619,stop dropped,GAVN has no coordinates
+cr_port,99721,stop dropped,GAVN has no coordinates
+cr_port,99621,stop dropped,GAVN has no coordinates
+cr_port,99723,stop dropped,GAVN has no coordinates
+cr_port,99623,stop dropped,GAVN has no coordinates
+cr_port,99725,stop dropped,GAVN has no coordinates
+cr_port,99702,stop dropped,GAVN has no coordinates
+cr_port,99602,stop dropped,GAVN has no coordinates
+cr_port,99704,stop dropped,GAVN has no coordinates
+cr_port,99604,stop dropped,GAVN has no coordinates
+cr_port,99706,stop dropped,GAVN has no coordinates
+cr_port,99606,stop dropped,GAVN has no coordinates
+cr_port,99708,stop dropped,GAVN has no coordinates
+cr_port,99608,stop dropped,GAVN has no coordinates
+cr_port,99710,stop dropped,GAVN has no coordinates
+cr_port,99610,stop dropped,GAVN has no coordinates
+cr_port,99712,stop dropped,GAVN has no coordinates
+cr_port,99612,stop dropped,GAVN has no coordinates
+cr_port,99714,stop dropped,GAVN has no coordinates
+cr_port,99614,stop dropped,GAVN has no coordinates
+cr_port,99716,stop dropped,GAVN has no coordinates
+cr_port,99616,stop dropped,GAVN has no coordinates
+cr_port,99718,stop dropped,GAVN has no coordinates
+cr_port,99618,stop dropped,GAVN has no coordinates
+cr_port,99720,stop dropped,GAVN has no coordinates
+cr_port,99620,stop dropped,GAVN has no coordinates
+cr_port,99722,stop dropped,GAVN has no coordinates
+cr_port,99622,stop dropped,GAVN has no coordinates
+cr_port,99724,stop dropped,GAVN has no coordinates
+cr_port,99624,stop dropped,GAVN has no coordinates
+cr_port,99726,stop dropped,GAVN has no coordinates
+cr_hb,98901,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98903,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98902,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98905,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98904,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98906,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98907,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98908,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98909,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98911,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98913,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98910,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98915,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98912,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98914,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98917,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98916,joined,halves from both Harbour sheets joined at VDLR
+cr_hb,98918,joined,halves from both Harbour sheets joined at VDLR

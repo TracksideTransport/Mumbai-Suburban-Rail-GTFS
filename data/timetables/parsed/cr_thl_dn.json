@@ -1,0 +1,6673 @@
+{
+"source": "cr_thl_dn",
+"file": "1707135434187-TRANS HB PTT WEF 13 JAN 2024.pdf",
+"tables": [
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [],
+"trains": [
+{
+"page": 0,
+"number": "99001",
+"head": [
+"TPL",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+10
+],
+[
+"DIGHA GAON",
+13
+],
+[
+"AIRAVALI",
+16
+],
+[
+"RABADA",
+19
+],
+[
+"GHANSOLI",
+22
+],
+[
+"KOPAR KHAIRNA",
+26
+],
+[
+"VASHI",
+30
+],
+[
+"JUINAGAR",
+34
+],
+[
+"NERUL",
+38
+],
+[
+"SEAWOODS DARAWE",
+42
+],
+[
+"BELAPUR",
+46
+],
+[
+"KHARGHAR",
+49
+],
+[
+"MANSAROVAR",
+52
+],
+[
+"KHANDESHWAR",
+57
+]
+]
+},
+{
+"page": 0,
+"number": "99003",
+"head": [
+"TPL",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+317
+],
+[
+"DIGHA GAON",
+320
+],
+[
+"AIRAVALI",
+323
+],
+[
+"RABADA",
+326
+],
+[
+"GHANSOLI",
+329
+],
+[
+"KOPAR KHAIRNA",
+333
+],
+[
+"VASHI",
+337
+],
+[
+"JUINAGAR",
+341
+],
+[
+"NERUL",
+345
+],
+[
+"SEAWOODS DARAWE",
+349
+],
+[
+"BELAPUR",
+353
+],
+[
+"KHARGHAR",
+356
+],
+[
+"MANSAROVAR",
+359
+],
+[
+"KHANDESHWAR",
+364
+]
+]
+},
+{
+"page": 0,
+"number": "99401",
+"head": [
+"TV",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+330
+],
+[
+"DIGHA GAON",
+333
+],
+[
+"AIRAVALI",
+336
+],
+[
+"RABADA",
+339
+],
+[
+"GHANSOLI",
+342
+],
+[
+"KOPAR KHAIRNA",
+346
+],
+[
+"TURBHE",
+350
+],
+[
+"SANPADA",
+354
+]
+]
+},
+{
+"page": 0,
+"number": "99201",
+"head": [
+"TNU",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+345
+],
+[
+"DIGHA GAON",
+348
+],
+[
+"AIRAVALI",
+351
+],
+[
+"RABADA",
+354
+],
+[
+"GHANSOLI",
+357
+],
+[
+"KOPAR KHAIRNA",
+361
+],
+[
+"VASHI",
+365
+],
+[
+"JUINAGAR",
+370
+]
+]
+},
+{
+"page": 0,
+"number": "99403",
+"head": [
+"Trans",
+"TV",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+358
+],
+[
+"DIGHA GAON",
+361
+],
+[
+"AIRAVALI",
+364
+],
+[
+"RABADA",
+367
+],
+[
+"GHANSOLI",
+370
+],
+[
+"KOPAR KHAIRNA",
+374
+],
+[
+"TURBHE",
+378
+],
+[
+"SANPADA",
+382
+]
+]
+},
+{
+"page": 0,
+"number": "99405",
+"head": [
+"Harbour",
+"TV",
+"5"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+374
+],
+[
+"DIGHA GAON",
+377
+],
+[
+"AIRAVALI",
+380
+],
+[
+"RABADA",
+383
+],
+[
+"GHANSOLI",
+386
+],
+[
+"KOPAR KHAIRNA",
+390
+],
+[
+"TURBHE",
+394
+],
+[
+"SANPADA",
+398
+]
+]
+},
+{
+"page": 0,
+"number": "99005",
+"head": [
+"Line",
+"TPL",
+"5"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+385
+],
+[
+"DIGHA GAON",
+388
+],
+[
+"AIRAVALI",
+391
+],
+[
+"RABADA",
+394
+],
+[
+"GHANSOLI",
+397
+],
+[
+"KOPAR KHAIRNA",
+401
+],
+[
+"VASHI",
+405
+],
+[
+"JUINAGAR",
+409
+],
+[
+"NERUL",
+413
+],
+[
+"SEAWOODS DARAWE",
+417
+],
+[
+"BELAPUR",
+421
+],
+[
+"KHARGHAR",
+424
+],
+[
+"MANSAROVAR",
+427
+],
+[
+"KHANDESHWAR",
+432
+]
+]
+},
+{
+"page": 0,
+"number": "99203",
+"head": [
+"Public",
+"TNU",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+392
+],
+[
+"DIGHA GAON",
+395
+],
+[
+"AIRAVALI",
+398
+],
+[
+"RABADA",
+401
+],
+[
+"GHANSOLI",
+404
+],
+[
+"KOPAR KHAIRNA",
+408
+],
+[
+"VASHI",
+412
+],
+[
+"JUINAGAR",
+417
+]
+]
+},
+{
+"page": 0,
+"number": "99407",
+"head": [
+"Time",
+"Table",
+"TV",
+"7"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+404
+],
+[
+"DIGHA GAON",
+407
+],
+[
+"AIRAVALI",
+410
+],
+[
+"RABADA",
+413
+],
+[
+"GHANSOLI",
+416
+],
+[
+"KOPAR KHAIRNA",
+420
+],
+[
+"TURBHE",
+424
+],
+[
+"SANPADA",
+428
+]
+]
+},
+{
+"page": 0,
+"number": "99205",
+"head": [
+"(Thane",
+"TNU",
+"5",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+411
+],
+[
+"DIGHA GAON",
+414
+],
+[
+"AIRAVALI",
+417
+],
+[
+"RABADA",
+420
+],
+[
+"GHANSOLI",
+423
+],
+[
+"KOPAR KHAIRNA",
+427
+],
+[
+"VASHI",
+431
+],
+[
+"JUINAGAR",
+438
+]
+]
+},
+{
+"page": 0,
+"number": "99409",
+"head": [
+"to",
+"TV",
+"9"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+424
+],
+[
+"DIGHA GAON",
+427
+],
+[
+"AIRAVALI",
+430
+],
+[
+"RABADA",
+433
+],
+[
+"GHANSOLI",
+436
+],
+[
+"KOPAR KHAIRNA",
+440
+],
+[
+"TURBHE",
+444
+],
+[
+"SANPADA",
+448
+]
+]
+},
+{
+"page": 0,
+"number": "99007",
+"head": [
+"Vashi/Panvel)",
+"TPL",
+"7"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+429
+],
+[
+"DIGHA GAON",
+432
+],
+[
+"AIRAVALI",
+435
+],
+[
+"RABADA",
+438
+],
+[
+"GHANSOLI",
+441
+],
+[
+"KOPAR KHAIRNA",
+445
+],
+[
+"VASHI",
+449
+],
+[
+"JUINAGAR",
+454
+],
+[
+"NERUL",
+458
+],
+[
+"SEAWOODS DARAWE",
+462
+],
+[
+"BELAPUR",
+466
+],
+[
+"KHARGHAR",
+469
+],
+[
+"MANSAROVAR",
+472
+],
+[
+"KHANDESHWAR",
+477
+]
+]
+},
+{
+"page": 0,
+"number": "99411",
+"head": [
+"TV",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+442
+],
+[
+"DIGHA GAON",
+445
+],
+[
+"AIRAVALI",
+448
+],
+[
+"RABADA",
+451
+],
+[
+"GHANSOLI",
+454
+],
+[
+"KOPAR KHAIRNA",
+458
+],
+[
+"TURBHE",
+462
+],
+[
+"SANPADA",
+466
+]
+]
+},
+{
+"page": 0,
+"number": "99207",
+"head": [
+"W.e.f.13-01-2024.",
+"TNU",
+"7"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+448
+],
+[
+"DIGHA GAON",
+451
+],
+[
+"AIRAVALI",
+454
+],
+[
+"RABADA",
+457
+],
+[
+"GHANSOLI",
+460
+],
+[
+"KOPAR KHAIRNA",
+464
+],
+[
+"VASHI",
+468
+],
+[
+"JUINAGAR",
+473
+]
+]
+},
+{
+"page": 0,
+"number": "99413",
+"head": [
+"TV",
+"13"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+460
+],
+[
+"DIGHA GAON",
+463
+],
+[
+"AIRAVALI",
+466
+],
+[
+"RABADA",
+469
+],
+[
+"GHANSOLI",
+472
+],
+[
+"KOPAR KHAIRNA",
+476
+],
+[
+"TURBHE",
+480
+],
+[
+"SANPADA",
+484
+]
+]
+},
+{
+"page": 0,
+"number": "99209",
+"head": [
+"TNU",
+"9"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+468
+],
+[
+"DIGHA GAON",
+471
+],
+[
+"AIRAVALI",
+474
+],
+[
+"RABADA",
+477
+],
+[
+"GHANSOLI",
+480
+],
+[
+"KOPAR KHAIRNA",
+484
+],
+[
+"VASHI",
+488
+],
+[
+"JUINAGAR",
+493
+]
+]
+},
+{
+"page": 0,
+"number": "99415",
+"head": [
+"TV",
+"15"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+478
+],
+[
+"DIGHA GAON",
+481
+],
+[
+"AIRAVALI",
+484
+],
+[
+"RABADA",
+487
+],
+[
+"GHANSOLI",
+490
+],
+[
+"KOPAR KHAIRNA",
+494
+],
+[
+"TURBHE",
+498
+],
+[
+"SANPADA",
+502
+]
+]
+},
+{
+"page": 0,
+"number": "99009",
+"head": [
+"TPL",
+"9"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+488
+],
+[
+"DIGHA GAON",
+491
+],
+[
+"AIRAVALI",
+494
+],
+[
+"RABADA",
+497
+],
+[
+"GHANSOLI",
+500
+],
+[
+"KOPAR KHAIRNA",
+504
+],
+[
+"VASHI",
+508
+],
+[
+"JUINAGAR",
+513
+],
+[
+"NERUL",
+517
+],
+[
+"SEAWOODS DARAWE",
+521
+],
+[
+"BELAPUR",
+525
+],
+[
+"KHARGHAR",
+528
+],
+[
+"MANSAROVAR",
+531
+],
+[
+"KHANDESHWAR",
+536
+]
+]
+},
+{
+"page": 0,
+"number": "99417",
+"head": [
+"TV",
+"17",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+492
+],
+[
+"DIGHA GAON",
+495
+],
+[
+"AIRAVALI",
+498
+],
+[
+"RABADA",
+501
+],
+[
+"GHANSOLI",
+504
+],
+[
+"KOPAR KHAIRNA",
+508
+],
+[
+"TURBHE",
+512
+],
+[
+"SANPADA",
+517
+]
+]
+}
+]
+},
+{
+"page": 1,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [
+"\" $ TNA end 3 Coaches reserved for \"Ladies only\"."
+],
+"trains": [
+{
+"page": 1,
+"number": "99211",
+"head": [
+"TNU",
+"1"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+499
+],
+[
+"DIGHA GAON",
+502
+],
+[
+"AIRAVALI",
+505
+],
+[
+"RABADA",
+508
+],
+[
+"GHANSOLI",
+511
+],
+[
+"KOPAR KHAIRNA",
+515
+],
+[
+"VASHI",
+519
+],
+[
+"JUINAGAR",
+524
+]
+]
+},
+{
+"page": 1,
+"number": "99419",
+"head": [
+"TV",
+"19"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+508
+],
+[
+"DIGHA GAON",
+511
+],
+[
+"AIRAVALI",
+514
+],
+[
+"RABADA",
+517
+],
+[
+"GHANSOLI",
+520
+],
+[
+"KOPAR KHAIRNA",
+524
+],
+[
+"TURBHE",
+528
+],
+[
+"SANPADA",
+532
+]
+]
+},
+{
+"page": 1,
+"number": "99213",
+"head": [
+"TNU",
+"13"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+516
+],
+[
+"DIGHA GAON",
+519
+],
+[
+"AIRAVALI",
+522
+],
+[
+"RABADA",
+525
+],
+[
+"GHANSOLI",
+528
+],
+[
+"KOPAR KHAIRNA",
+532
+],
+[
+"VASHI",
+536
+],
+[
+"JUINAGAR",
+541
+]
+]
+},
+{
+"page": 1,
+"number": "99421",
+"head": [
+"TV",
+"21"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+521
+],
+[
+"DIGHA GAON",
+524
+],
+[
+"AIRAVALI",
+527
+],
+[
+"RABADA",
+530
+],
+[
+"GHANSOLI",
+533
+],
+[
+"KOPAR KHAIRNA",
+537
+],
+[
+"TURBHE",
+541
+],
+[
+"SANPADA",
+545
+]
+]
+},
+{
+"page": 1,
+"number": "99011",
+"head": [
+"Trans",
+"TPL",
+"1",
+"$"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+526
+],
+[
+"DIGHA GAON",
+529
+],
+[
+"AIRAVALI",
+532
+],
+[
+"RABADA",
+535
+],
+[
+"GHANSOLI",
+538
+],
+[
+"KOPAR KHAIRNA",
+542
+],
+[
+"VASHI",
+546
+],
+[
+"JUINAGAR",
+550
+],
+[
+"NERUL",
+554
+],
+[
+"SEAWOODS DARAWE",
+558
+],
+[
+"BELAPUR",
+562
+],
+[
+"KHARGHAR",
+565
+],
+[
+"MANSAROVAR",
+568
+],
+[
+"KHANDESHWAR",
+573
+]
+]
+},
+{
+"page": 1,
+"number": "99215",
+"head": [
+"Harbour",
+"TNU",
+"15"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+536
+],
+[
+"DIGHA GAON",
+539
+],
+[
+"AIRAVALI",
+542
+],
+[
+"RABADA",
+545
+],
+[
+"GHANSOLI",
+548
+],
+[
+"KOPAR KHAIRNA",
+552
+],
+[
+"VASHI",
+556
+],
+[
+"JUINAGAR",
+561
+]
+]
+},
+{
+"page": 1,
+"number": "99423",
+"head": [
+"Line",
+"TV",
+"23"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+541
+],
+[
+"DIGHA GAON",
+544
+],
+[
+"AIRAVALI",
+547
+],
+[
+"RABADA",
+550
+],
+[
+"GHANSOLI",
+553
+],
+[
+"KOPAR KHAIRNA",
+557
+],
+[
+"TURBHE",
+561
+],
+[
+"SANPADA",
+565
+]
+]
+},
+{
+"page": 1,
+"number": "99217",
+"head": [
+"Public",
+"TNU",
+"17"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+549
+],
+[
+"DIGHA GAON",
+552
+],
+[
+"AIRAVALI",
+555
+],
+[
+"RABADA",
+558
+],
+[
+"GHANSOLI",
+561
+],
+[
+"KOPAR KHAIRNA",
+565
+],
+[
+"VASHI",
+569
+],
+[
+"JUINAGAR",
+574
+]
+]
+},
+{
+"page": 1,
+"number": "99425",
+"head": [
+"Time",
+"Table",
+"TV",
+"25",
+"$"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+554
+],
+[
+"DIGHA GAON",
+557
+],
+[
+"AIRAVALI",
+560
+],
+[
+"RABADA",
+563
+],
+[
+"GHANSOLI",
+566
+],
+[
+"KOPAR KHAIRNA",
+570
+],
+[
+"TURBHE",
+574
+],
+[
+"SANPADA",
+579
+]
+]
+},
+{
+"page": 1,
+"number": "99013",
+"head": [
+"(Thane",
+"TPL",
+"13"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+559
+],
+[
+"DIGHA GAON",
+562
+],
+[
+"AIRAVALI",
+565
+],
+[
+"RABADA",
+568
+],
+[
+"GHANSOLI",
+571
+],
+[
+"KOPAR KHAIRNA",
+575
+],
+[
+"VASHI",
+579
+],
+[
+"JUINAGAR",
+583
+],
+[
+"NERUL",
+587
+],
+[
+"SEAWOODS DARAWE",
+591
+],
+[
+"BELAPUR",
+595
+],
+[
+"KHARGHAR",
+598
+],
+[
+"MANSAROVAR",
+601
+],
+[
+"KHANDESHWAR",
+606
+]
+]
+},
+{
+"page": 1,
+"number": "99219",
+"head": [
+"to",
+"TNU",
+"19",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+564
+],
+[
+"DIGHA GAON",
+567
+],
+[
+"AIRAVALI",
+570
+],
+[
+"RABADA",
+573
+],
+[
+"GHANSOLI",
+576
+],
+[
+"KOPAR KHAIRNA",
+580
+],
+[
+"VASHI",
+584
+],
+[
+"JUINAGAR",
+591
+]
+]
+},
+{
+"page": 1,
+"number": "99427",
+"head": [
+"Vashi/Panvel)",
+"TV",
+"27"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+575
+],
+[
+"DIGHA GAON",
+578
+],
+[
+"AIRAVALI",
+581
+],
+[
+"RABADA",
+584
+],
+[
+"GHANSOLI",
+587
+],
+[
+"KOPAR KHAIRNA",
+591
+],
+[
+"TURBHE",
+595
+],
+[
+"SANPADA",
+599
+]
+]
+},
+{
+"page": 1,
+"number": "99015",
+"head": [
+"TPL",
+"15",
+"$"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+584
+],
+[
+"DIGHA GAON",
+587
+],
+[
+"AIRAVALI",
+590
+],
+[
+"RABADA",
+593
+],
+[
+"GHANSOLI",
+596
+],
+[
+"KOPAR KHAIRNA",
+600
+],
+[
+"VASHI",
+604
+],
+[
+"JUINAGAR",
+608
+],
+[
+"NERUL",
+612
+],
+[
+"SEAWOODS DARAWE",
+616
+],
+[
+"BELAPUR",
+620
+],
+[
+"KHARGHAR",
+623
+],
+[
+"MANSAROVAR",
+626
+],
+[
+"KHANDESHWAR",
+631
+]
+]
+},
+{
+"page": 1,
+"number": "99221",
+"head": [
+"W.e.f.13-01-2024.",
+"TNU",
+"21"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+592
+],
+[
+"DIGHA GAON",
+595
+],
+[
+"AIRAVALI",
+598
+],
+[
+"RABADA",
+601
+],
+[
+"GHANSOLI",
+604
+],
+[
+"KOPAR KHAIRNA",
+608
+],
+[
+"VASHI",
+612
+],
+[
+"JUINAGAR",
+617
+]
+]
+},
+{
+"page": 1,
+"number": "99429",
+"head": [
+"TV",
+"29",
+"$"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+598
+],
+[
+"DIGHA GAON",
+601
+],
+[
+"AIRAVALI",
+604
+],
+[
+"RABADA",
+607
+],
+[
+"GHANSOLI",
+610
+],
+[
+"KOPAR KHAIRNA",
+614
+],
+[
+"TURBHE",
+618
+],
+[
+"SANPADA",
+622
+]
+]
+},
+{
+"page": 1,
+"number": "99017",
+"head": [
+"TPL",
+"17"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+606
+],
+[
+"DIGHA GAON",
+609
+],
+[
+"AIRAVALI",
+612
+],
+[
+"RABADA",
+615
+],
+[
+"GHANSOLI",
+618
+],
+[
+"KOPAR KHAIRNA",
+622
+],
+[
+"VASHI",
+626
+],
+[
+"JUINAGAR",
+631
+],
+[
+"NERUL",
+635
+],
+[
+"SEAWOODS DARAWE",
+639
+],
+[
+"BELAPUR",
+643
+],
+[
+"KHARGHAR",
+646
+],
+[
+"MANSAROVAR",
+649
+],
+[
+"KHANDESHWAR",
+654
+]
+]
+},
+{
+"page": 1,
+"number": "99431",
+"head": [
+"TV",
+"31"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+612
+],
+[
+"DIGHA GAON",
+615
+],
+[
+"AIRAVALI",
+618
+],
+[
+"RABADA",
+621
+],
+[
+"GHANSOLI",
+624
+],
+[
+"KOPAR KHAIRNA",
+628
+],
+[
+"TURBHE",
+632
+],
+[
+"SANPADA",
+636
+]
+]
+},
+{
+"page": 1,
+"number": "99223",
+"head": [
+"TNU",
+"23"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+617
+],
+[
+"DIGHA GAON",
+620
+],
+[
+"AIRAVALI",
+623
+],
+[
+"RABADA",
+626
+],
+[
+"GHANSOLI",
+629
+],
+[
+"KOPAR KHAIRNA",
+633
+],
+[
+"VASHI",
+637
+],
+[
+"JUINAGAR",
+642
+]
+]
+},
+{
+"page": 1,
+"number": "99433",
+"head": [
+"TV",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+625
+],
+[
+"DIGHA GAON",
+628
+],
+[
+"AIRAVALI",
+631
+],
+[
+"RABADA",
+634
+],
+[
+"GHANSOLI",
+637
+],
+[
+"KOPAR KHAIRNA",
+641
+],
+[
+"TURBHE",
+645
+],
+[
+"SANPADA",
+650
+]
+]
+}
+]
+},
+{
+"page": 2,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [],
+"trains": [
+{
+"page": 2,
+"number": "99435",
+"head": [
+"TV",
+"35"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+640
+],
+[
+"DIGHA GAON",
+643
+],
+[
+"AIRAVALI",
+646
+],
+[
+"RABADA",
+649
+],
+[
+"GHANSOLI",
+652
+],
+[
+"KOPAR KHAIRNA",
+656
+],
+[
+"TURBHE",
+660
+],
+[
+"SANPADA",
+665
+]
+]
+},
+{
+"page": 2,
+"number": "99019",
+"head": [
+"TPL",
+"19",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+644
+],
+[
+"DIGHA GAON",
+647
+],
+[
+"AIRAVALI",
+650
+],
+[
+"RABADA",
+653
+],
+[
+"GHANSOLI",
+656
+],
+[
+"KOPAR KHAIRNA",
+660
+],
+[
+"VASHI",
+665
+],
+[
+"JUINAGAR",
+671
+],
+[
+"NERUL",
+675
+],
+[
+"SEAWOODS DARAWE",
+679
+],
+[
+"BELAPUR",
+683
+],
+[
+"KHARGHAR",
+686
+],
+[
+"MANSAROVAR",
+689
+],
+[
+"KHANDESHWAR",
+694
+]
+]
+},
+{
+"page": 2,
+"number": "99437",
+"head": [
+"TV",
+"37"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+653
+],
+[
+"DIGHA GAON",
+656
+],
+[
+"AIRAVALI",
+659
+],
+[
+"RABADA",
+662
+],
+[
+"GHANSOLI",
+665
+],
+[
+"KOPAR KHAIRNA",
+669
+],
+[
+"TURBHE",
+673
+],
+[
+"SANPADA",
+677
+]
+]
+},
+{
+"page": 2,
+"number": "99225",
+"head": [
+"TNU",
+"25"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+660
+],
+[
+"DIGHA GAON",
+663
+],
+[
+"AIRAVALI",
+666
+],
+[
+"RABADA",
+669
+],
+[
+"GHANSOLI",
+672
+],
+[
+"KOPAR KHAIRNA",
+676
+],
+[
+"VASHI",
+680
+],
+[
+"JUINAGAR",
+685
+]
+]
+},
+{
+"page": 2,
+"number": "99439",
+"head": [
+"Trans",
+"TV",
+"39"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+671
+],
+[
+"DIGHA GAON",
+674
+],
+[
+"AIRAVALI",
+677
+],
+[
+"RABADA",
+680
+],
+[
+"GHANSOLI",
+683
+],
+[
+"KOPAR KHAIRNA",
+687
+],
+[
+"TURBHE",
+691
+],
+[
+"SANPADA",
+695
+]
+]
+},
+{
+"page": 2,
+"number": "99021",
+"head": [
+"Harbour",
+"TPL",
+"21"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+679
+],
+[
+"DIGHA GAON",
+682
+],
+[
+"AIRAVALI",
+685
+],
+[
+"RABADA",
+688
+],
+[
+"GHANSOLI",
+691
+],
+[
+"KOPAR KHAIRNA",
+695
+],
+[
+"VASHI",
+699
+],
+[
+"JUINAGAR",
+704
+],
+[
+"NERUL",
+708
+],
+[
+"SEAWOODS DARAWE",
+712
+],
+[
+"BELAPUR",
+716
+],
+[
+"KHARGHAR",
+719
+],
+[
+"MANSAROVAR",
+722
+],
+[
+"KHANDESHWAR",
+727
+]
+]
+},
+{
+"page": 2,
+"number": "99441",
+"head": [
+"Line",
+"TV",
+"41"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+685
+],
+[
+"DIGHA GAON",
+688
+],
+[
+"AIRAVALI",
+691
+],
+[
+"RABADA",
+694
+],
+[
+"GHANSOLI",
+697
+],
+[
+"KOPAR KHAIRNA",
+701
+],
+[
+"TURBHE",
+705
+],
+[
+"SANPADA",
+709
+]
+]
+},
+{
+"page": 2,
+"number": "99227",
+"head": [
+"Public",
+"TNU",
+"27"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+692
+],
+[
+"DIGHA GAON",
+695
+],
+[
+"AIRAVALI",
+698
+],
+[
+"RABADA",
+701
+],
+[
+"GHANSOLI",
+704
+],
+[
+"KOPAR KHAIRNA",
+708
+],
+[
+"VASHI",
+712
+],
+[
+"JUINAGAR",
+717
+]
+]
+},
+{
+"page": 2,
+"number": "99443",
+"head": [
+"Time",
+"Table",
+"TV",
+"43"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+700
+],
+[
+"DIGHA GAON",
+703
+],
+[
+"AIRAVALI",
+706
+],
+[
+"RABADA",
+709
+],
+[
+"GHANSOLI",
+712
+],
+[
+"KOPAR KHAIRNA",
+716
+],
+[
+"TURBHE",
+720
+],
+[
+"SANPADA",
+724
+]
+]
+},
+{
+"page": 2,
+"number": "99229",
+"head": [
+"(Thane",
+"TNU",
+"29"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+707
+],
+[
+"DIGHA GAON",
+710
+],
+[
+"AIRAVALI",
+713
+],
+[
+"RABADA",
+716
+],
+[
+"GHANSOLI",
+719
+],
+[
+"KOPAR KHAIRNA",
+723
+],
+[
+"VASHI",
+727
+],
+[
+"JUINAGAR",
+732
+]
+]
+},
+{
+"page": 2,
+"number": "99445",
+"head": [
+"to",
+"TV",
+"45"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+713
+],
+[
+"DIGHA GAON",
+716
+],
+[
+"AIRAVALI",
+719
+],
+[
+"RABADA",
+722
+],
+[
+"GHANSOLI",
+725
+],
+[
+"KOPAR KHAIRNA",
+729
+],
+[
+"TURBHE",
+733
+],
+[
+"SANPADA",
+737
+]
+]
+},
+{
+"page": 2,
+"number": "99023",
+"head": [
+"Vashi/Panvel)",
+"TPL",
+"23"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+725
+],
+[
+"DIGHA GAON",
+729
+],
+[
+"AIRAVALI",
+733
+],
+[
+"RABADA",
+736
+],
+[
+"GHANSOLI",
+739
+],
+[
+"KOPAR KHAIRNA",
+743
+],
+[
+"VASHI",
+748
+],
+[
+"JUINAGAR",
+753
+],
+[
+"NERUL",
+757
+],
+[
+"SEAWOODS DARAWE",
+761
+],
+[
+"BELAPUR",
+765
+],
+[
+"KHARGHAR",
+768
+],
+[
+"MANSAROVAR",
+771
+],
+[
+"KHANDESHWAR",
+776
+]
+]
+},
+{
+"page": 2,
+"number": "99447",
+"head": [
+"TV",
+"47"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+731
+],
+[
+"DIGHA GAON",
+734
+],
+[
+"AIRAVALI",
+737
+],
+[
+"RABADA",
+740
+],
+[
+"GHANSOLI",
+743
+],
+[
+"KOPAR KHAIRNA",
+747
+],
+[
+"TURBHE",
+751
+],
+[
+"SANPADA",
+755
+]
+]
+},
+{
+"page": 2,
+"number": "99231",
+"head": [
+"W.e.f.13-01-2024.",
+"TNU",
+"31"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+737
+],
+[
+"DIGHA GAON",
+740
+],
+[
+"AIRAVALI",
+743
+],
+[
+"RABADA",
+746
+],
+[
+"GHANSOLI",
+749
+],
+[
+"KOPAR KHAIRNA",
+753
+],
+[
+"VASHI",
+757
+],
+[
+"JUINAGAR",
+762
+]
+]
+},
+{
+"page": 2,
+"number": "99449",
+"head": [
+"TV",
+"49"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+743
+],
+[
+"DIGHA GAON",
+746
+],
+[
+"AIRAVALI",
+749
+],
+[
+"RABADA",
+752
+],
+[
+"GHANSOLI",
+755
+],
+[
+"KOPAR KHAIRNA",
+759
+],
+[
+"TURBHE",
+763
+],
+[
+"SANPADA",
+767
+]
+]
+},
+{
+"page": 2,
+"number": "99233",
+"head": [
+"TNU",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+760
+],
+[
+"DIGHA GAON",
+763
+],
+[
+"AIRAVALI",
+766
+],
+[
+"RABADA",
+769
+],
+[
+"GHANSOLI",
+772
+],
+[
+"KOPAR KHAIRNA",
+776
+],
+[
+"VASHI",
+780
+],
+[
+"JUINAGAR",
+785
+]
+]
+},
+{
+"page": 2,
+"number": "99451",
+"head": [
+"TV",
+"51"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+766
+],
+[
+"DIGHA GAON",
+769
+],
+[
+"AIRAVALI",
+772
+],
+[
+"RABADA",
+775
+],
+[
+"GHANSOLI",
+778
+],
+[
+"KOPAR KHAIRNA",
+782
+],
+[
+"TURBHE",
+786
+],
+[
+"SANPADA",
+790
+]
+]
+},
+{
+"page": 2,
+"number": "99025",
+"head": [
+"TPL",
+"25"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+774
+],
+[
+"DIGHA GAON",
+777
+],
+[
+"AIRAVALI",
+780
+],
+[
+"RABADA",
+783
+],
+[
+"GHANSOLI",
+786
+],
+[
+"KOPAR KHAIRNA",
+790
+],
+[
+"VASHI",
+794
+],
+[
+"JUINAGAR",
+799
+],
+[
+"NERUL",
+803
+],
+[
+"SEAWOODS DARAWE",
+807
+],
+[
+"BELAPUR",
+811
+],
+[
+"KHARGHAR",
+814
+],
+[
+"MANSAROVAR",
+817
+],
+[
+"KHANDESHWAR",
+822
+]
+]
+},
+{
+"page": 2,
+"number": "99453",
+"head": [
+"TV",
+"53"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+785
+],
+[
+"DIGHA GAON",
+788
+],
+[
+"AIRAVALI",
+791
+],
+[
+"RABADA",
+794
+],
+[
+"GHANSOLI",
+797
+],
+[
+"KOPAR KHAIRNA",
+801
+],
+[
+"TURBHE",
+805
+],
+[
+"SANPADA",
+809
+]
+]
+}
+]
+},
+{
+"page": 3,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [],
+"trains": [
+{
+"page": 3,
+"number": "99235",
+"head": [
+"TNU",
+"35"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+795
+],
+[
+"DIGHA GAON",
+798
+],
+[
+"AIRAVALI",
+801
+],
+[
+"RABADA",
+804
+],
+[
+"GHANSOLI",
+807
+],
+[
+"KOPAR KHAIRNA",
+811
+],
+[
+"VASHI",
+815
+],
+[
+"JUINAGAR",
+820
+]
+]
+},
+{
+"page": 3,
+"number": "99027",
+"head": [
+"TPL",
+"27"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+809
+],
+[
+"DIGHA GAON",
+812
+],
+[
+"AIRAVALI",
+815
+],
+[
+"RABADA",
+818
+],
+[
+"GHANSOLI",
+821
+],
+[
+"KOPAR KHAIRNA",
+825
+],
+[
+"VASHI",
+829
+],
+[
+"JUINAGAR",
+833
+],
+[
+"NERUL",
+837
+],
+[
+"SEAWOODS DARAWE",
+841
+],
+[
+"BELAPUR",
+845
+],
+[
+"KHARGHAR",
+848
+],
+[
+"MANSAROVAR",
+851
+],
+[
+"KHANDESHWAR",
+856
+]
+]
+},
+{
+"page": 3,
+"number": "99455",
+"head": [
+"TV",
+"5"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+815
+],
+[
+"DIGHA GAON",
+818
+],
+[
+"AIRAVALI",
+821
+],
+[
+"RABADA",
+824
+],
+[
+"GHANSOLI",
+827
+],
+[
+"KOPAR KHAIRNA",
+831
+],
+[
+"TURBHE",
+835
+],
+[
+"SANPADA",
+839
+]
+]
+},
+{
+"page": 3,
+"number": "99237",
+"head": [
+"TNU",
+"37"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+822
+],
+[
+"DIGHA GAON",
+825
+],
+[
+"AIRAVALI",
+828
+],
+[
+"RABADA",
+831
+],
+[
+"GHANSOLI",
+834
+],
+[
+"KOPAR KHAIRNA",
+838
+],
+[
+"VASHI",
+842
+],
+[
+"JUINAGAR",
+847
+]
+]
+},
+{
+"page": 3,
+"number": "99457",
+"head": [
+"Trans",
+"TV",
+"57"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+835
+],
+[
+"DIGHA GAON",
+838
+],
+[
+"AIRAVALI",
+841
+],
+[
+"RABADA",
+844
+],
+[
+"GHANSOLI",
+847
+],
+[
+"KOPAR KHAIRNA",
+851
+],
+[
+"TURBHE",
+855
+],
+[
+"SANPADA",
+859
+]
+]
+},
+{
+"page": 3,
+"number": "99029",
+"head": [
+"Harbour",
+"TPL",
+"29"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+848
+],
+[
+"DIGHA GAON",
+851
+],
+[
+"AIRAVALI",
+854
+],
+[
+"RABADA",
+857
+],
+[
+"GHANSOLI",
+860
+],
+[
+"KOPAR KHAIRNA",
+864
+],
+[
+"VASHI",
+868
+],
+[
+"JUINAGAR",
+872
+],
+[
+"NERUL",
+876
+],
+[
+"SEAWOODS DARAWE",
+880
+],
+[
+"BELAPUR",
+884
+],
+[
+"KHARGHAR",
+887
+],
+[
+"MANSAROVAR",
+890
+],
+[
+"KHANDESHWAR",
+895
+]
+]
+},
+{
+"page": 3,
+"number": "99239",
+"head": [
+"Line",
+"TNU",
+"39"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+858
+],
+[
+"DIGHA GAON",
+861
+],
+[
+"AIRAVALI",
+864
+],
+[
+"RABADA",
+867
+],
+[
+"GHANSOLI",
+870
+],
+[
+"KOPAR KHAIRNA",
+874
+],
+[
+"VASHI",
+878
+],
+[
+"JUINAGAR",
+883
+]
+]
+},
+{
+"page": 3,
+"number": "99459",
+"head": [
+"Public",
+"TV",
+"59"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+864
+],
+[
+"DIGHA GAON",
+867
+],
+[
+"AIRAVALI",
+870
+],
+[
+"RABADA",
+873
+],
+[
+"GHANSOLI",
+876
+],
+[
+"KOPAR KHAIRNA",
+880
+],
+[
+"TURBHE",
+884
+],
+[
+"SANPADA",
+888
+]
+]
+},
+{
+"page": 3,
+"number": "99031",
+"head": [
+"Time",
+"Table",
+"TPL",
+"31"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+881
+],
+[
+"DIGHA GAON",
+884
+],
+[
+"AIRAVALI",
+887
+],
+[
+"RABADA",
+890
+],
+[
+"GHANSOLI",
+893
+],
+[
+"KOPAR KHAIRNA",
+897
+],
+[
+"VASHI",
+901
+],
+[
+"JUINAGAR",
+905
+],
+[
+"NERUL",
+909
+],
+[
+"SEAWOODS DARAWE",
+913
+],
+[
+"BELAPUR",
+917
+],
+[
+"KHARGHAR",
+920
+],
+[
+"MANSAROVAR",
+923
+],
+[
+"KHANDESHWAR",
+928
+]
+]
+},
+{
+"page": 3,
+"number": "99461",
+"head": [
+"(Thane",
+"TV",
+"61"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+891
+],
+[
+"DIGHA GAON",
+894
+],
+[
+"AIRAVALI",
+897
+],
+[
+"RABADA",
+900
+],
+[
+"GHANSOLI",
+903
+],
+[
+"KOPAR KHAIRNA",
+907
+],
+[
+"TURBHE",
+911
+],
+[
+"SANPADA",
+915
+]
+]
+},
+{
+"page": 3,
+"number": "99033",
+"head": [
+"to",
+"TPL",
+"3"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+899
+],
+[
+"DIGHA GAON",
+902
+],
+[
+"AIRAVALI",
+905
+],
+[
+"RABADA",
+908
+],
+[
+"GHANSOLI",
+911
+],
+[
+"KOPAR KHAIRNA",
+915
+],
+[
+"VASHI",
+919
+],
+[
+"JUINAGAR",
+923
+],
+[
+"NERUL",
+927
+],
+[
+"SEAWOODS DARAWE",
+931
+],
+[
+"BELAPUR",
+935
+],
+[
+"KHARGHAR",
+938
+],
+[
+"MANSAROVAR",
+941
+],
+[
+"KHANDESHWAR",
+946
+]
+]
+},
+{
+"page": 3,
+"number": "99463",
+"head": [
+"Vashi/Panvel)",
+"TV",
+"63"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+905
+],
+[
+"DIGHA GAON",
+908
+],
+[
+"AIRAVALI",
+911
+],
+[
+"RABADA",
+914
+],
+[
+"GHANSOLI",
+917
+],
+[
+"KOPAR KHAIRNA",
+921
+],
+[
+"TURBHE",
+925
+],
+[
+"SANPADA",
+929
+]
+]
+},
+{
+"page": 3,
+"number": "99241",
+"head": [
+"TNU",
+"41"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+910
+],
+[
+"DIGHA GAON",
+913
+],
+[
+"AIRAVALI",
+916
+],
+[
+"RABADA",
+919
+],
+[
+"GHANSOLI",
+922
+],
+[
+"KOPAR KHAIRNA",
+926
+],
+[
+"VASHI",
+930
+],
+[
+"JUINAGAR",
+935
+]
+]
+},
+{
+"page": 3,
+"number": "99035",
+"head": [
+"W.e.f.13-01-2024.",
+"TPL",
+"35"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+925
+],
+[
+"DIGHA GAON",
+928
+],
+[
+"AIRAVALI",
+931
+],
+[
+"RABADA",
+934
+],
+[
+"GHANSOLI",
+937
+],
+[
+"KOPAR KHAIRNA",
+941
+],
+[
+"VASHI",
+945
+],
+[
+"JUINAGAR",
+949
+],
+[
+"NERUL",
+953
+],
+[
+"SEAWOODS DARAWE",
+957
+],
+[
+"BELAPUR",
+961
+],
+[
+"KHARGHAR",
+964
+],
+[
+"MANSAROVAR",
+967
+],
+[
+"KHANDESHWAR",
+972
+]
+]
+},
+{
+"page": 3,
+"number": "99465",
+"head": [
+"TV",
+"65"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+930
+],
+[
+"DIGHA GAON",
+933
+],
+[
+"AIRAVALI",
+936
+],
+[
+"RABADA",
+939
+],
+[
+"GHANSOLI",
+942
+],
+[
+"KOPAR KHAIRNA",
+946
+],
+[
+"TURBHE",
+950
+],
+[
+"SANPADA",
+954
+]
+]
+},
+{
+"page": 3,
+"number": "99243",
+"head": [
+"TNU",
+"43"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+935
+],
+[
+"DIGHA GAON",
+938
+],
+[
+"AIRAVALI",
+941
+],
+[
+"RABADA",
+944
+],
+[
+"GHANSOLI",
+947
+],
+[
+"KOPAR KHAIRNA",
+951
+],
+[
+"VASHI",
+955
+],
+[
+"JUINAGAR",
+960
+]
+]
+},
+{
+"page": 3,
+"number": "99467",
+"head": [
+"TV",
+"67"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+945
+],
+[
+"DIGHA GAON",
+948
+],
+[
+"AIRAVALI",
+951
+],
+[
+"RABADA",
+954
+],
+[
+"GHANSOLI",
+957
+],
+[
+"KOPAR KHAIRNA",
+961
+],
+[
+"TURBHE",
+965
+],
+[
+"SANPADA",
+969
+]
+]
+},
+{
+"page": 3,
+"number": "99469",
+"head": [
+"TV",
+"69"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+957
+],
+[
+"DIGHA GAON",
+960
+],
+[
+"AIRAVALI",
+963
+],
+[
+"RABADA",
+966
+],
+[
+"GHANSOLI",
+969
+],
+[
+"KOPAR KHAIRNA",
+973
+],
+[
+"TURBHE",
+977
+],
+[
+"SANPADA",
+983
+]
+]
+},
+{
+"page": 3,
+"number": "99037",
+"head": [
+"TPL",
+"37"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+965
+],
+[
+"DIGHA GAON",
+968
+],
+[
+"AIRAVALI",
+971
+],
+[
+"RABADA",
+974
+],
+[
+"GHANSOLI",
+977
+],
+[
+"KOPAR KHAIRNA",
+981
+],
+[
+"VASHI",
+985
+],
+[
+"JUINAGAR",
+989
+],
+[
+"NERUL",
+993
+],
+[
+"SEAWOODS DARAWE",
+997
+],
+[
+"BELAPUR",
+1001
+],
+[
+"KHARGHAR",
+1004
+],
+[
+"MANSAROVAR",
+1007
+],
+[
+"KHANDESHWAR",
+1012
+]
+]
+}
+]
+},
+{
+"page": 4,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [
+"\" $ TNA end 3 Coaches reserved for \"Ladies only\"."
+],
+"trains": [
+{
+"page": 4,
+"number": "99471",
+"head": [
+"TV",
+"71"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+972
+],
+[
+"DIGHA GAON",
+975
+],
+[
+"AIRAVALI",
+978
+],
+[
+"RABADA",
+981
+],
+[
+"GHANSOLI",
+984
+],
+[
+"KOPAR KHAIRNA",
+988
+],
+[
+"TURBHE",
+992
+],
+[
+"SANPADA",
+996
+]
+]
+},
+{
+"page": 4,
+"number": "99473",
+"head": [
+"TV",
+"73"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+984
+],
+[
+"DIGHA GAON",
+987
+],
+[
+"AIRAVALI",
+990
+],
+[
+"RABADA",
+993
+],
+[
+"GHANSOLI",
+996
+],
+[
+"KOPAR KHAIRNA",
+1000
+],
+[
+"TURBHE",
+1004
+],
+[
+"SANPADA",
+1008
+]
+]
+},
+{
+"page": 4,
+"number": "99039",
+"head": [
+"TPL",
+"39"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+989
+],
+[
+"DIGHA GAON",
+992
+],
+[
+"AIRAVALI",
+995
+],
+[
+"RABADA",
+998
+],
+[
+"GHANSOLI",
+1001
+],
+[
+"KOPAR KHAIRNA",
+1005
+],
+[
+"VASHI",
+1009
+],
+[
+"JUINAGAR",
+1013
+],
+[
+"NERUL",
+1017
+],
+[
+"SEAWOODS DARAWE",
+1021
+],
+[
+"BELAPUR",
+1025
+],
+[
+"KHARGHAR",
+1028
+],
+[
+"MANSAROVAR",
+1031
+],
+[
+"KHANDESHWAR",
+1036
+]
+]
+},
+{
+"page": 4,
+"number": "99245",
+"head": [
+"TNU",
+"45"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+998
+],
+[
+"DIGHA GAON",
+1001
+],
+[
+"AIRAVALI",
+1004
+],
+[
+"RABADA",
+1007
+],
+[
+"GHANSOLI",
+1010
+],
+[
+"KOPAR KHAIRNA",
+1014
+],
+[
+"VASHI",
+1018
+],
+[
+"JUINAGAR",
+1023
+]
+]
+},
+{
+"page": 4,
+"number": "99475",
+"head": [
+"Trans",
+"TV",
+"75"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1005
+],
+[
+"DIGHA GAON",
+1008
+],
+[
+"AIRAVALI",
+1011
+],
+[
+"RABADA",
+1014
+],
+[
+"GHANSOLI",
+1017
+],
+[
+"KOPAR KHAIRNA",
+1021
+],
+[
+"TURBHE",
+1026
+],
+[
+"SANPADA",
+1031
+]
+]
+},
+{
+"page": 4,
+"number": "99041",
+"head": [
+"Harbour",
+"TPL",
+"41"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1013
+],
+[
+"DIGHA GAON",
+1016
+],
+[
+"AIRAVALI",
+1019
+],
+[
+"RABADA",
+1022
+],
+[
+"GHANSOLI",
+1025
+],
+[
+"KOPAR KHAIRNA",
+1029
+],
+[
+"VASHI",
+1033
+],
+[
+"JUINAGAR",
+1037
+],
+[
+"NERUL",
+1041
+],
+[
+"SEAWOODS DARAWE",
+1045
+],
+[
+"BELAPUR",
+1049
+],
+[
+"KHARGHAR",
+1052
+],
+[
+"MANSAROVAR",
+1055
+],
+[
+"KHANDESHWAR",
+1060
+]
+]
+},
+{
+"page": 4,
+"number": "99477",
+"head": [
+"Line",
+"TV",
+"7"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1020
+],
+[
+"DIGHA GAON",
+1023
+],
+[
+"AIRAVALI",
+1026
+],
+[
+"RABADA",
+1029
+],
+[
+"GHANSOLI",
+1032
+],
+[
+"KOPAR KHAIRNA",
+1036
+],
+[
+"TURBHE",
+1040
+],
+[
+"SANPADA",
+1044
+]
+]
+},
+{
+"page": 4,
+"number": "99247",
+"head": [
+"Public",
+"TNU",
+"47"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1025
+],
+[
+"DIGHA GAON",
+1028
+],
+[
+"AIRAVALI",
+1031
+],
+[
+"RABADA",
+1034
+],
+[
+"GHANSOLI",
+1037
+],
+[
+"KOPAR KHAIRNA",
+1041
+],
+[
+"VASHI",
+1045
+],
+[
+"JUINAGAR",
+1050
+]
+]
+},
+{
+"page": 4,
+"number": "99479",
+"head": [
+"Time",
+"Table",
+"TV",
+"79"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1033
+],
+[
+"DIGHA GAON",
+1036
+],
+[
+"AIRAVALI",
+1039
+],
+[
+"RABADA",
+1042
+],
+[
+"GHANSOLI",
+1045
+],
+[
+"KOPAR KHAIRNA",
+1049
+],
+[
+"TURBHE",
+1053
+],
+[
+"SANPADA",
+1057
+]
+]
+},
+{
+"page": 4,
+"number": "99249",
+"head": [
+"(Thane",
+"TNU",
+"49",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1039
+],
+[
+"DIGHA GAON",
+1042
+],
+[
+"AIRAVALI",
+1045
+],
+[
+"RABADA",
+1048
+],
+[
+"GHANSOLI",
+1051
+],
+[
+"KOPAR KHAIRNA",
+1055
+],
+[
+"VASHI",
+1059
+],
+[
+"JUINAGAR",
+1066
+]
+]
+},
+{
+"page": 4,
+"number": "99043",
+"head": [
+"to",
+"TPL",
+"43"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1048
+],
+[
+"DIGHA GAON",
+1051
+],
+[
+"AIRAVALI",
+1054
+],
+[
+"RABADA",
+1057
+],
+[
+"GHANSOLI",
+1060
+],
+[
+"KOPAR KHAIRNA",
+1064
+],
+[
+"VASHI",
+1068
+],
+[
+"JUINAGAR",
+1072
+],
+[
+"NERUL",
+1076
+],
+[
+"SEAWOODS DARAWE",
+1080
+],
+[
+"BELAPUR",
+1084
+],
+[
+"KHARGHAR",
+1087
+],
+[
+"MANSAROVAR",
+1090
+],
+[
+"KHANDESHWAR",
+1095
+]
+]
+},
+{
+"page": 4,
+"number": "99481",
+"head": [
+"Vashi/Panvel)",
+"TV",
+"81"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1053
+],
+[
+"DIGHA GAON",
+1056
+],
+[
+"AIRAVALI",
+1059
+],
+[
+"RABADA",
+1062
+],
+[
+"GHANSOLI",
+1065
+],
+[
+"KOPAR KHAIRNA",
+1069
+],
+[
+"TURBHE",
+1073
+],
+[
+"SANPADA",
+1077
+]
+]
+},
+{
+"page": 4,
+"number": "99251",
+"head": [
+"TNU",
+"51"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1059
+],
+[
+"DIGHA GAON",
+1062
+],
+[
+"AIRAVALI",
+1065
+],
+[
+"RABADA",
+1068
+],
+[
+"GHANSOLI",
+1071
+],
+[
+"KOPAR KHAIRNA",
+1075
+],
+[
+"VASHI",
+1079
+],
+[
+"JUINAGAR",
+1084
+]
+]
+},
+{
+"page": 4,
+"number": "99483",
+"head": [
+"W.e.f.13-01-2024.",
+"TV",
+"83"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1071
+],
+[
+"DIGHA GAON",
+1074
+],
+[
+"AIRAVALI",
+1077
+],
+[
+"RABADA",
+1080
+],
+[
+"GHANSOLI",
+1083
+],
+[
+"KOPAR KHAIRNA",
+1087
+],
+[
+"TURBHE",
+1091
+],
+[
+"SANPADA",
+1095
+]
+]
+},
+{
+"page": 4,
+"number": "99045",
+"head": [
+"TPL",
+"45"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1079
+],
+[
+"DIGHA GAON",
+1082
+],
+[
+"AIRAVALI",
+1085
+],
+[
+"RABADA",
+1088
+],
+[
+"GHANSOLI",
+1091
+],
+[
+"KOPAR KHAIRNA",
+1095
+],
+[
+"VASHI",
+1099
+],
+[
+"JUINAGAR",
+1103
+],
+[
+"NERUL",
+1107
+],
+[
+"SEAWOODS DARAWE",
+1111
+],
+[
+"BELAPUR",
+1115
+],
+[
+"KHARGHAR",
+1118
+],
+[
+"MANSAROVAR",
+1121
+],
+[
+"KHANDESHWAR",
+1126
+]
+]
+},
+{
+"page": 4,
+"number": "99485",
+"head": [
+"TV",
+"85"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1091
+],
+[
+"DIGHA GAON",
+1094
+],
+[
+"AIRAVALI",
+1097
+],
+[
+"RABADA",
+1100
+],
+[
+"GHANSOLI",
+1103
+],
+[
+"KOPAR KHAIRNA",
+1107
+],
+[
+"TURBHE",
+1111
+],
+[
+"SANPADA",
+1115
+]
+]
+},
+{
+"page": 4,
+"number": "99047",
+"head": [
+"TPL",
+"47"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1095
+],
+[
+"DIGHA GAON",
+1098
+],
+[
+"AIRAVALI",
+1101
+],
+[
+"RABADA",
+1104
+],
+[
+"GHANSOLI",
+1107
+],
+[
+"KOPAR KHAIRNA",
+1111
+],
+[
+"VASHI",
+1115
+],
+[
+"JUINAGAR",
+1119
+],
+[
+"NERUL",
+1123
+],
+[
+"SEAWOODS DARAWE",
+1126
+],
+[
+"BELAPUR",
+1130
+],
+[
+"KHARGHAR",
+1133
+],
+[
+"MANSAROVAR",
+1136
+],
+[
+"KHANDESHWAR",
+1141
+]
+]
+},
+{
+"page": 4,
+"number": "99253",
+"head": [
+"TNU",
+"53"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1102
+],
+[
+"DIGHA GAON",
+1105
+],
+[
+"AIRAVALI",
+1108
+],
+[
+"RABADA",
+1111
+],
+[
+"GHANSOLI",
+1114
+],
+[
+"KOPAR KHAIRNA",
+1118
+],
+[
+"VASHI",
+1122
+],
+[
+"JUINAGAR",
+1127
+]
+]
+},
+{
+"page": 4,
+"number": "99487",
+"head": [
+"TV",
+"87",
+"$"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1109
+],
+[
+"DIGHA GAON",
+1112
+],
+[
+"AIRAVALI",
+1115
+],
+[
+"RABADA",
+1118
+],
+[
+"GHANSOLI",
+1121
+],
+[
+"KOPAR KHAIRNA",
+1125
+],
+[
+"TURBHE",
+1129
+],
+[
+"SANPADA",
+1133
+]
+]
+}
+]
+},
+{
+"page": 5,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [
+"\" $ TNA end 3 Coaches reserved for \"Ladies only\"."
+],
+"trains": [
+{
+"page": 5,
+"number": "99255",
+"head": [
+"TNU",
+"5",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1114
+],
+[
+"DIGHA GAON",
+1117
+],
+[
+"AIRAVALI",
+1120
+],
+[
+"RABADA",
+1123
+],
+[
+"GHANSOLI",
+1126
+],
+[
+"KOPAR KHAIRNA",
+1130
+],
+[
+"VASHI",
+1134
+],
+[
+"JUINAGAR",
+1139
+]
+]
+},
+{
+"page": 5,
+"number": "99049",
+"head": [
+"TPL",
+"49",
+"$"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1119
+],
+[
+"DIGHA GAON",
+1122
+],
+[
+"AIRAVALI",
+1125
+],
+[
+"RABADA",
+1128
+],
+[
+"GHANSOLI",
+1131
+],
+[
+"KOPAR KHAIRNA",
+1135
+],
+[
+"VASHI",
+1139
+],
+[
+"JUINAGAR",
+1143
+],
+[
+"NERUL",
+1147
+],
+[
+"SEAWOODS DARAWE",
+1151
+],
+[
+"BELAPUR",
+1155
+],
+[
+"KHARGHAR",
+1158
+],
+[
+"MANSAROVAR",
+1161
+],
+[
+"KHANDESHWAR",
+1166
+]
+]
+},
+{
+"page": 5,
+"number": "99489",
+"head": [
+"TV",
+"89"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1127
+],
+[
+"DIGHA GAON",
+1130
+],
+[
+"AIRAVALI",
+1133
+],
+[
+"RABADA",
+1136
+],
+[
+"GHANSOLI",
+1139
+],
+[
+"KOPAR KHAIRNA",
+1143
+],
+[
+"TURBHE",
+1147
+],
+[
+"SANPADA",
+1151
+]
+]
+},
+{
+"page": 5,
+"number": "99257",
+"head": [
+"TNU",
+"57"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1134
+],
+[
+"DIGHA GAON",
+1137
+],
+[
+"AIRAVALI",
+1140
+],
+[
+"RABADA",
+1143
+],
+[
+"GHANSOLI",
+1146
+],
+[
+"KOPAR KHAIRNA",
+1150
+],
+[
+"VASHI",
+1154
+],
+[
+"JUINAGAR",
+1159
+]
+]
+},
+{
+"page": 5,
+"number": "99491",
+"head": [
+"Trans",
+"TV",
+"91"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1144
+],
+[
+"DIGHA GAON",
+1147
+],
+[
+"AIRAVALI",
+1150
+],
+[
+"RABADA",
+1153
+],
+[
+"GHANSOLI",
+1156
+],
+[
+"KOPAR KHAIRNA",
+1160
+],
+[
+"TURBHE",
+1164
+],
+[
+"SANPADA",
+1168
+]
+]
+},
+{
+"page": 5,
+"number": "99051",
+"head": [
+"Harbour",
+"TPL",
+"51"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1159
+],
+[
+"DIGHA GAON",
+1162
+],
+[
+"AIRAVALI",
+1165
+],
+[
+"RABADA",
+1168
+],
+[
+"GHANSOLI",
+1171
+],
+[
+"KOPAR KHAIRNA",
+1175
+],
+[
+"VASHI",
+1179
+],
+[
+"JUINAGAR",
+1183
+],
+[
+"NERUL",
+1187
+],
+[
+"SEAWOODS DARAWE",
+1191
+],
+[
+"BELAPUR",
+1195
+],
+[
+"KHARGHAR",
+1198
+],
+[
+"MANSAROVAR",
+1201
+],
+[
+"KHANDESHWAR",
+1206
+]
+]
+},
+{
+"page": 5,
+"number": "99493",
+"head": [
+"Line",
+"TV",
+"93"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1164
+],
+[
+"DIGHA GAON",
+1167
+],
+[
+"AIRAVALI",
+1170
+],
+[
+"RABADA",
+1173
+],
+[
+"GHANSOLI",
+1176
+],
+[
+"KOPAR KHAIRNA",
+1180
+],
+[
+"TURBHE",
+1184
+],
+[
+"SANPADA",
+1188
+]
+]
+},
+{
+"page": 5,
+"number": "99259",
+"head": [
+"Public",
+"TNU",
+"59"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1169
+],
+[
+"DIGHA GAON",
+1172
+],
+[
+"AIRAVALI",
+1175
+],
+[
+"RABADA",
+1178
+],
+[
+"GHANSOLI",
+1181
+],
+[
+"KOPAR KHAIRNA",
+1185
+],
+[
+"VASHI",
+1189
+],
+[
+"JUINAGAR",
+1194
+]
+]
+},
+{
+"page": 5,
+"number": "99495",
+"head": [
+"Time",
+"Table",
+"TV",
+"95"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1179
+],
+[
+"DIGHA GAON",
+1182
+],
+[
+"AIRAVALI",
+1185
+],
+[
+"RABADA",
+1188
+],
+[
+"GHANSOLI",
+1191
+],
+[
+"KOPAR KHAIRNA",
+1195
+],
+[
+"TURBHE",
+1199
+],
+[
+"SANPADA",
+1204
+]
+]
+},
+{
+"page": 5,
+"number": "99261",
+"head": [
+"(Thane",
+"TNU",
+"61"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1183
+],
+[
+"DIGHA GAON",
+1186
+],
+[
+"AIRAVALI",
+1189
+],
+[
+"RABADA",
+1192
+],
+[
+"GHANSOLI",
+1195
+],
+[
+"KOPAR KHAIRNA",
+1199
+],
+[
+"VASHI",
+1203
+],
+[
+"JUINAGAR",
+1208
+]
+]
+},
+{
+"page": 5,
+"number": "99053",
+"head": [
+"to",
+"TPL",
+"53",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1193
+],
+[
+"DIGHA GAON",
+1196
+],
+[
+"AIRAVALI",
+1199
+],
+[
+"RABADA",
+1202
+],
+[
+"GHANSOLI",
+1205
+],
+[
+"KOPAR KHAIRNA",
+1209
+],
+[
+"VASHI",
+1213
+],
+[
+"JUINAGAR",
+1218
+],
+[
+"NERUL",
+1222
+],
+[
+"SEAWOODS DARAWE",
+1226
+],
+[
+"BELAPUR",
+1230
+],
+[
+"KHARGHAR",
+1233
+],
+[
+"MANSAROVAR",
+1236
+],
+[
+"KHANDESHWAR",
+1242
+]
+]
+},
+{
+"page": 5,
+"number": "99497",
+"head": [
+"Vashi/Panvel)",
+"TV",
+"97"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1199
+],
+[
+"DIGHA GAON",
+1202
+],
+[
+"AIRAVALI",
+1205
+],
+[
+"RABADA",
+1208
+],
+[
+"GHANSOLI",
+1211
+],
+[
+"KOPAR KHAIRNA",
+1215
+],
+[
+"TURBHE",
+1219
+],
+[
+"SANPADA",
+1223
+]
+]
+},
+{
+"page": 5,
+"number": "99055",
+"head": [
+"TPL",
+"5"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1204
+],
+[
+"DIGHA GAON",
+1207
+],
+[
+"AIRAVALI",
+1210
+],
+[
+"RABADA",
+1213
+],
+[
+"GHANSOLI",
+1216
+],
+[
+"KOPAR KHAIRNA",
+1220
+],
+[
+"VASHI",
+1224
+],
+[
+"JUINAGAR",
+1228
+],
+[
+"NERUL",
+1232
+],
+[
+"SEAWOODS DARAWE",
+1236
+],
+[
+"BELAPUR",
+1240
+],
+[
+"KHARGHAR",
+1243
+],
+[
+"MANSAROVAR",
+1246
+],
+[
+"KHANDESHWAR",
+1251
+]
+]
+},
+{
+"page": 5,
+"number": "99499",
+"head": [
+"W.e.f.13-01-2024.",
+"TV",
+"9"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1210
+],
+[
+"DIGHA GAON",
+1213
+],
+[
+"AIRAVALI",
+1216
+],
+[
+"RABADA",
+1219
+],
+[
+"GHANSOLI",
+1222
+],
+[
+"KOPAR KHAIRNA",
+1226
+],
+[
+"TURBHE",
+1230
+],
+[
+"SANPADA",
+1235
+]
+]
+},
+{
+"page": 5,
+"number": "99057",
+"head": [
+"TPL",
+"57"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1220
+],
+[
+"DIGHA GAON",
+1223
+],
+[
+"AIRAVALI",
+1226
+],
+[
+"RABADA",
+1229
+],
+[
+"GHANSOLI",
+1232
+],
+[
+"KOPAR KHAIRNA",
+1236
+],
+[
+"VASHI",
+1240
+],
+[
+"JUINAGAR",
+1244
+],
+[
+"NERUL",
+1248
+],
+[
+"SEAWOODS DARAWE",
+1252
+],
+[
+"BELAPUR",
+1256
+],
+[
+"KHARGHAR",
+1259
+],
+[
+"MANSAROVAR",
+1262
+],
+[
+"KHANDESHWAR",
+1267
+]
+]
+},
+{
+"page": 5,
+"number": "99263",
+"head": [
+"TNU",
+"63"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1225
+],
+[
+"DIGHA GAON",
+1228
+],
+[
+"AIRAVALI",
+1231
+],
+[
+"RABADA",
+1234
+],
+[
+"GHANSOLI",
+1237
+],
+[
+"KOPAR KHAIRNA",
+1241
+],
+[
+"VASHI",
+1245
+],
+[
+"JUINAGAR",
+1250
+]
+]
+},
+{
+"page": 5,
+"number": "99501",
+"head": [
+"TV",
+"101"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1233
+],
+[
+"DIGHA GAON",
+1236
+],
+[
+"AIRAVALI",
+1239
+],
+[
+"RABADA",
+1242
+],
+[
+"GHANSOLI",
+1245
+],
+[
+"KOPAR KHAIRNA",
+1249
+],
+[
+"TURBHE",
+1253
+],
+[
+"SANPADA",
+1257
+]
+]
+},
+{
+"page": 5,
+"number": "99265",
+"head": [
+"TNU",
+"65"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1238
+],
+[
+"DIGHA GAON",
+1241
+],
+[
+"AIRAVALI",
+1244
+],
+[
+"RABADA",
+1247
+],
+[
+"GHANSOLI",
+1250
+],
+[
+"KOPAR KHAIRNA",
+1254
+],
+[
+"VASHI",
+1258
+],
+[
+"JUINAGAR",
+1263
+]
+]
+},
+{
+"page": 5,
+"number": "99503",
+"head": [
+"TV",
+"103"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1248
+],
+[
+"DIGHA GAON",
+1251
+],
+[
+"AIRAVALI",
+1254
+],
+[
+"RABADA",
+1257
+],
+[
+"GHANSOLI",
+1260
+],
+[
+"KOPAR KHAIRNA",
+1264
+],
+[
+"TURBHE",
+1268
+],
+[
+"SANPADA",
+1272
+]
+]
+}
+]
+},
+{
+"page": 6,
+"labels_from_ref": false,
+"header_line": "Trans Harbour Line Public Time Table (Thane to Vashi/Panvel) W.e.f.13-01-2024.",
+"footnotes": [],
+"trains": [
+{
+"page": 6,
+"number": "99059",
+"head": [
+"TPL",
+"59"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1255
+],
+[
+"DIGHA GAON",
+1258
+],
+[
+"AIRAVALI",
+1261
+],
+[
+"RABADA",
+1264
+],
+[
+"GHANSOLI",
+1267
+],
+[
+"KOPAR KHAIRNA",
+1271
+],
+[
+"VASHI",
+1275
+],
+[
+"JUINAGAR",
+1279
+],
+[
+"NERUL",
+1283
+],
+[
+"SEAWOODS DARAWE",
+1287
+],
+[
+"BELAPUR",
+1291
+],
+[
+"KHARGHAR",
+1294
+],
+[
+"MANSAROVAR",
+1297
+],
+[
+"KHANDESHWAR",
+1302
+]
+]
+},
+{
+"page": 6,
+"number": "99505",
+"head": [
+"TV",
+"105"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1265
+],
+[
+"DIGHA GAON",
+1268
+],
+[
+"AIRAVALI",
+1271
+],
+[
+"RABADA",
+1274
+],
+[
+"GHANSOLI",
+1277
+],
+[
+"KOPAR KHAIRNA",
+1281
+],
+[
+"TURBHE",
+1285
+],
+[
+"SANPADA",
+1289
+]
+]
+},
+{
+"page": 6,
+"number": "99061",
+"head": [
+"TPL",
+"61"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1276
+],
+[
+"DIGHA GAON",
+1279
+],
+[
+"AIRAVALI",
+1282
+],
+[
+"RABADA",
+1285
+],
+[
+"GHANSOLI",
+1288
+],
+[
+"KOPAR KHAIRNA",
+1292
+],
+[
+"VASHI",
+1296
+],
+[
+"JUINAGAR",
+1300
+],
+[
+"NERUL",
+1303
+],
+[
+"SEAWOODS DARAWE",
+1307
+],
+[
+"BELAPUR",
+1311
+],
+[
+"KHARGHAR",
+1314
+],
+[
+"MANSAROVAR",
+1317
+],
+[
+"KHANDESHWAR",
+1322
+]
+]
+},
+{
+"page": 6,
+"number": "99507",
+"head": [
+"Trans",
+"TV",
+"107"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1285
+],
+[
+"DIGHA GAON",
+1288
+],
+[
+"AIRAVALI",
+1291
+],
+[
+"RABADA",
+1294
+],
+[
+"GHANSOLI",
+1297
+],
+[
+"KOPAR KHAIRNA",
+1301
+],
+[
+"TURBHE",
+1305
+],
+[
+"SANPADA",
+1309
+]
+]
+},
+{
+"page": 6,
+"number": "99267",
+"head": [
+"Harbour",
+"TNU",
+"67"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1295
+],
+[
+"DIGHA GAON",
+1298
+],
+[
+"AIRAVALI",
+1301
+],
+[
+"RABADA",
+1304
+],
+[
+"GHANSOLI",
+1307
+],
+[
+"KOPAR KHAIRNA",
+1311
+],
+[
+"VASHI",
+1316
+],
+[
+"JUINAGAR",
+1322
+]
+]
+},
+{
+"page": 6,
+"number": "99063",
+"head": [
+"Line",
+"TPL",
+"63"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1301
+],
+[
+"DIGHA GAON",
+1304
+],
+[
+"AIRAVALI",
+1307
+],
+[
+"RABADA",
+1310
+],
+[
+"GHANSOLI",
+1313
+],
+[
+"KOPAR KHAIRNA",
+1317
+],
+[
+"VASHI",
+1321
+],
+[
+"JUINAGAR",
+1325
+],
+[
+"NERUL",
+1329
+],
+[
+"SEAWOODS DARAWE",
+1333
+],
+[
+"BELAPUR",
+1337
+],
+[
+"KHARGHAR",
+1340
+],
+[
+"MANSAROVAR",
+1343
+],
+[
+"KHANDESHWAR",
+1348
+]
+]
+},
+{
+"page": 6,
+"number": "99509",
+"head": [
+"Public",
+"TV",
+"109"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1306
+],
+[
+"DIGHA GAON",
+1309
+],
+[
+"AIRAVALI",
+1312
+],
+[
+"RABADA",
+1315
+],
+[
+"GHANSOLI",
+1318
+],
+[
+"KOPAR KHAIRNA",
+1322
+],
+[
+"TURBHE",
+1326
+],
+[
+"SANPADA",
+1330
+]
+]
+},
+{
+"page": 6,
+"number": "99065",
+"head": [
+"Time",
+"TPL",
+"65",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1317
+],
+[
+"DIGHA GAON",
+1320
+],
+[
+"AIRAVALI",
+1323
+],
+[
+"RABADA",
+1326
+],
+[
+"GHANSOLI",
+1329
+],
+[
+"KOPAR KHAIRNA",
+1333
+],
+[
+"VASHI",
+1337
+],
+[
+"JUINAGAR",
+1343
+],
+[
+"NERUL",
+1347
+],
+[
+"SEAWOODS DARAWE",
+1351
+],
+[
+"BELAPUR",
+1355
+],
+[
+"KHARGHAR",
+1358
+],
+[
+"MANSAROVAR",
+1361
+],
+[
+"KHANDESHWAR",
+1366
+]
+]
+},
+{
+"page": 6,
+"number": "99511",
+"head": [
+"Table",
+"TV",
+"111"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1326
+],
+[
+"DIGHA GAON",
+1329
+],
+[
+"AIRAVALI",
+1332
+],
+[
+"RABADA",
+1335
+],
+[
+"GHANSOLI",
+1338
+],
+[
+"KOPAR KHAIRNA",
+1342
+],
+[
+"TURBHE",
+1346
+],
+[
+"SANPADA",
+1351
+]
+]
+},
+{
+"page": 6,
+"number": "99067",
+"head": [
+"(Thane",
+"to",
+"TPL",
+"67"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1340
+],
+[
+"DIGHA GAON",
+1343
+],
+[
+"AIRAVALI",
+1346
+],
+[
+"RABADA",
+1349
+],
+[
+"GHANSOLI",
+1352
+],
+[
+"KOPAR KHAIRNA",
+1356
+],
+[
+"VASHI",
+1360
+],
+[
+"JUINAGAR",
+1364
+],
+[
+"NERUL",
+1368
+],
+[
+"SEAWOODS DARAWE",
+1372
+],
+[
+"BELAPUR",
+1376
+],
+[
+"KHARGHAR",
+1379
+],
+[
+"MANSAROVAR",
+1382
+],
+[
+"KHANDESHWAR",
+1387
+]
+]
+},
+{
+"page": 6,
+"number": "99513",
+"head": [
+"TV",
+"113"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1350
+],
+[
+"DIGHA GAON",
+1353
+],
+[
+"AIRAVALI",
+1356
+],
+[
+"RABADA",
+1359
+],
+[
+"GHANSOLI",
+1362
+],
+[
+"KOPAR KHAIRNA",
+1366
+],
+[
+"TURBHE",
+1370
+],
+[
+"SANPADA",
+1374
+]
+]
+},
+{
+"page": 6,
+"number": "99515",
+"head": [
+"Vashi/Panvel)",
+"TV",
+"115"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1370
+],
+[
+"DIGHA GAON",
+1373
+],
+[
+"AIRAVALI",
+1376
+],
+[
+"RABADA",
+1379
+],
+[
+"GHANSOLI",
+1382
+],
+[
+"KOPAR KHAIRNA",
+1386
+],
+[
+"TURBHE",
+1390
+],
+[
+"SANPADA",
+1394
+]
+]
+},
+{
+"page": 6,
+"number": "99069",
+"head": [
+"TPL",
+"69"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1380
+],
+[
+"DIGHA GAON",
+1383
+],
+[
+"AIRAVALI",
+1386
+],
+[
+"RABADA",
+1389
+],
+[
+"GHANSOLI",
+1392
+],
+[
+"KOPAR KHAIRNA",
+1396
+],
+[
+"VASHI",
+1400
+],
+[
+"JUINAGAR",
+1404
+],
+[
+"NERUL",
+1408
+],
+[
+"SEAWOODS DARAWE",
+1412
+],
+[
+"BELAPUR",
+1416
+],
+[
+"KHARGHAR",
+1419
+],
+[
+"MANSAROVAR",
+1422
+],
+[
+"KHANDESHWAR",
+1427
+]
+]
+},
+{
+"page": 6,
+"number": "99517",
+"head": [
+"W.e.f.13-01-2024.",
+"TV",
+"117"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1394
+],
+[
+"DIGHA GAON",
+1397
+],
+[
+"AIRAVALI",
+1400
+],
+[
+"RABADA",
+1403
+],
+[
+"GHANSOLI",
+1406
+],
+[
+"KOPAR KHAIRNA",
+1410
+],
+[
+"TURBHE",
+1414
+],
+[
+"SANPADA",
+1418
+]
+]
+},
+{
+"page": 6,
+"number": "99071",
+"head": [
+"TPL",
+"71"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1399
+],
+[
+"DIGHA GAON",
+1402
+],
+[
+"AIRAVALI",
+1405
+],
+[
+"RABADA",
+1408
+],
+[
+"GHANSOLI",
+1411
+],
+[
+"KOPAR KHAIRNA",
+1415
+],
+[
+"VASHI",
+1419
+],
+[
+"JUINAGAR",
+1423
+],
+[
+"NERUL",
+1427
+],
+[
+"SEAWOODS DARAWE",
+1431
+],
+[
+"BELAPUR",
+1435
+],
+[
+"KHARGHAR",
+1438
+],
+[
+"MANSAROVAR",
+1441
+],
+[
+"KHANDESHWAR",
+1446
+]
+]
+},
+{
+"page": 6,
+"number": "99073",
+"head": [
+"TPL",
+"73"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1417
+],
+[
+"DIGHA GAON",
+1420
+],
+[
+"AIRAVALI",
+1423
+],
+[
+"RABADA",
+1426
+],
+[
+"GHANSOLI",
+1429
+],
+[
+"KOPAR KHAIRNA",
+1433
+],
+[
+"VASHI",
+1437
+],
+[
+"JUINAGAR",
+1441
+],
+[
+"NERUL",
+1445
+],
+[
+"SEAWOODS DARAWE",
+1449
+],
+[
+"BELAPUR",
+1453
+],
+[
+"KHARGHAR",
+1456
+],
+[
+"MANSAROVAR",
+1459
+],
+[
+"KHANDESHWAR",
+1464
+]
+]
+},
+{
+"page": 6,
+"number": "99519",
+"head": [
+"TV",
+"119"
+],
+"notes": [],
+"stops": [
+[
+"THANE",
+1430
+],
+[
+"DIGHA GAON",
+1433
+],
+[
+"AIRAVALI",
+1436
+],
+[
+"RABADA",
+1439
+],
+[
+"GHANSOLI",
+1442
+],
+[
+"KOPAR KHAIRNA",
+1446
+],
+[
+"TURBHE",
+1450
+],
+[
+"SANPADA",
+1454
+]
+]
+}
+]
+}
+]
+}

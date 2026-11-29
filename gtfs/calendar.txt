@@ -1,0 +1,6 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+DAILY,1,1,1,1,1,1,1,20261128,20270531
+MON_SAT,1,1,1,1,1,1,0,20261128,20270531
+MON_FRI,1,1,1,1,1,0,0,20261128,20270531
+SAT_SUN,0,0,0,0,0,1,1,20261128,20270531
+SUN,0,0,0,0,0,0,1,20261128,20270531

@@ -19,6 +19,8 @@ OSM_PICK = {  # station_code -> OSM element (ambiguous or untagged matches)
     'PNVL': 'node/2630075009', 'JOS': 'node/12189363305', 'KHAG': 'node/12189351682',
     'MANR': 'node/1435294693', 'KNDS': 'node/1645802025', 'VDLR': 'way/1343435452',
     'SWDV': 'node/12189351683', 'URAN': 'node/5442005137',
+    # OSM station node named "Ranjanpada"; its stop_position carries ref=SEMK (Shematikhar in the Port line PTT).
+    'SEMK': 'node/7555912829',
 }
 
 def norm(s):
