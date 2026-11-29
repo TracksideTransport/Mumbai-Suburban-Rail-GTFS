@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Read-only OpenStreetMap downloads via the Overpass API (no OSM edits):
   data/osm/stations_overpass.json.gz  railway stations/halts (stop coordinates)
+  data/osm/stations_south_overpass.json.gz  stations south of 18.70° N (Vasai Road–Roha line)
   data/osm/rail_overpass.json.gz      railway=rail ways with geometry (shapes)
-Usage: python3 scripts/fetch_osm.py [stations|rail]  (FORCE=1 to refetch).
+Usage: python3 scripts/fetch_osm.py [stations|stations_south|rail]  (FORCE=1 to refetch).
 Data © OpenStreetMap contributors, ODbL 1.0.
 """
 import gzip, json, os, sys, time, urllib.parse, urllib.request
@@ -13,6 +14,9 @@ BBOX = '18.70,72.65,20.10,73.55'
 QUERIES = {
     'stations': (f'[out:json][timeout:120];(node["railway"~"station|halt"]({BBOX});way["railway"~"station|halt"]({BBOX});'
                  f'node["public_transport"="station"]["train"="yes"]({BBOX}););out center tags;'),
+    # south of the main extract: Vasai Road–Roha line stations (Pen – Roha)
+    'stations_south': ('[out:json][timeout:120];(node["railway"~"station|halt"](18.35,72.65,18.70,73.55);'
+                       'way["railway"~"station|halt"](18.35,72.65,18.70,73.55););out center tags;'),
     'rail': (f'[out:json][timeout:300];way["railway"="rail"]({BBOX});out tags geom;'),
 }
 for name in (sys.argv[1:] or QUERIES):

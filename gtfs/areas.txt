@@ -1,40 +1,116 @@
 area_id,area_name
+area_ABH,Ambarnath
+area_ABY,Ambivli
 area_ADH,Andheri
+area_AIRL,Airoli
+area_ASO,Asangaon
+area_ATG,Atgaon
 area_BA,Bandra
+area_BEPR,CBD Belapur
+area_BMDR,Bamandongri
+area_BND,Bhandup
 area_BSR,Vasai Road
 area_BUD,Badlapur
 area_BVI,Borivali
+area_BVS,Bhivpuri Road
+area_BY,Byculla
 area_BYR,Bhayandar
 area_CCG,Churchgate
+area_CHF,Chunabhatti
+area_CHG,Chinchpokli
 area_CLA,Kurla
+area_CMBR,Chembur
+area_CRD,Currey Road
 area_CSMT,Chhatrapati Shivaji Maharaj Terminus
+area_CTGN,Cotton Green
 area_CYR,Charni Road
 area_DDR,Dadar
 area_DI,Dombivli
 area_DIC,Dahisar
+area_DIGH,Digha Gaon
 area_DIVA,Diva Junction
+area_DKRD,Dockyard Road
+area_DLV,Dolavli
 area_DR,Dadar
+area_DRGI,Dronagiri
 area_GC,Ghatkopar
 area_GMN,Goregaon
+area_GNSL,Ghansoli
+area_GTBN,Guru Tegh Bahadur Nagar
 area_GTR,Grant Road
+area_GV,Govandi
+area_JNJ,Juinagar
 area_JOS,Jogeshwari
+area_KARP,Kharkopar
+area_KCE,King's Circle
+area_KDV,Khadavli
+area_KE,Khardi
+area_KHAG,Kharghar
 area_KHAR,Khar Road
+area_KHPI,Khopoli
 area_KILE,Kandivli
+area_KJRD,Kanjur Marg
+area_KJT,Karjat
+area_KLVA,Kalwa
+area_KLY,Kelavli
+area_KNDS,Khandeshwar
+area_KOPR,Kopar
+area_KPHN,Koparkhairane
+area_KSRA,Kasara
 area_KYN,Kalyan Junction
+area_LWJ,Lowjee
+area_MANR,Mansarovar
+area_MBQ,Mumbra
 area_MDD,Malad
 area_MEL,Marine Lines
 area_MIRA,Mira Road
+area_MLND,Mulund
 area_MM,Mahim Junction
 area_MMCT,Mumbai Central
+area_MNKD,Mankhurd
 area_MRU,Matunga Road
+area_MSD,Masjid
+area_MTN,Matunga
 area_MX,Mahalaxmi
+area_NESA,Nhava Sheva
+area_NEU,Nerul
+area_NHU,Nahur
 area_NIG,Naigaon
+area_NRL,Neral Junction
 area_NSP,Nallasopara
+area_OMB,Umbermali
 area_PBHD,Prabhadevi
+area_PDI,Palasdhari
 area_PL,Lower Parel
+area_PNVL,Panvel
+area_PR,Parel
+area_RABE,Rabale
 area_RMAR,Ram Mandir
+area_RRD,Reay Road
+area_SEMK,Shematikhar
+area_SHAD,Shahad
+area_SHLU,Shelu
+area_SION,Sion
+area_SNCR,Sanpada
+area_SNRD,Sandhurst Road
 area_STC,Santacruz
+area_SVE,Sewri
+area_SWDV,Seawoods-Darave-Karave
+area_THK,Thakurli
+area_THS,Thansit
+area_TKNG,Tilak Nagar
 area_TLA,Titwala
 area_TNA,Thane
+area_TRGR,Targhar
+area_TUH,Turbhe
+area_ULNR,Ulhasnagar
+area_URAN,Uran
+area_VDLR,Wadala Road
+area_VGI,Vangani
+area_VK,Vikhroli
+area_VLDI,Vithalwadi
 area_VLP,Vile Parle
 area_VR,Virar
+area_VSD,Vasind
+area_VSH,Vashi
+area_VVH,Vidyavihar

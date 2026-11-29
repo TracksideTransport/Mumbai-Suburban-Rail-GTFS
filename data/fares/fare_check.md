@@ -42,6 +42,9 @@ tariff reproduces **every** class given for that pair exactly. Blank = class not
 | `CSMT` | `KYN` | 105 | 100 |  | 51–55 | 54 | accepted |
 | `CSMT` | `TLA` | 115 | 105 |  | 61–65 |  | accepted |
 | `CSMT` | `BUD` | 120 | 105 |  | 66–70 |  | accepted |
-| `CSMT` | `PNVL` | 110 | 100 |  | — |  | REJECTED: no tariff slab gives these amounts (Navi Mumbai section: CIDCO surcharge not modelled) |
+| `CSMT` | `PNVL` | 110 | 100 |  | — |  | REJECTED: no tariff slab gives these amounts (Navi Mumbai: includes CIDCO surcharge; checked in compute_pair_fares.py) |
+| `CSMT` | `PNVL` | 110 | 100 | 20 | — |  | REJECTED: no tariff slab gives these amounts (Navi Mumbai: includes CIDCO surcharge; checked in compute_pair_fares.py) |
+| `PNVL` | `VSH` | 70 | 65 | 15 | — |  | REJECTED: no tariff slab gives these amounts (Navi Mumbai: includes CIDCO surcharge; checked in compute_pair_fares.py) |
+| `CSMT` | `VSH` |  |  | 15 | 31–55 |  | accepted |
 
-37 of 38 published pairs accepted; 204 directed fare rows go into the GTFS.
+38 of 41 published pairs accepted; 206 directed fare rows go into the GTFS.

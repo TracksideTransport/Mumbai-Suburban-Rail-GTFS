@@ -1,8 +1,8 @@
 route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
-WR_WESTERN,WR,,Western line,Churchgate – Virar (– Dahanu Road),2,1E5AA8,FFFFFF
-WR_WESTERN_AC,WR,,Western line AC local,"Churchgate – Virar, air-conditioned EMU (AC fares)",2,0D47A1,FFFFFF
-CR_CENTRAL,CR,,Central line,CSMT – Kalyan – Kasara / Khopoli,2,D32F2F,FFFFFF
-CR_CENTRAL_AC,CR,,Central line AC local,"CSMT – Kalyan – Kasara / Khopoli, air-conditioned EMU (AC fares)",2,8E0000,FFFFFF
-CR_HARBOUR,CR,,Harbour line,CSMT – Panvel; CSMT / Panvel – Bandra – Goregaon,2,6A1B9A,FFFFFF
-CR_TRANSHARBOUR,CR,,Trans-Harbour line,Thane – Vashi / Nerul / Panvel,2,00897B,FFFFFF
-CR_PORT,CR,,Port line,Nerul / CBD Belapur – Uran,2,F9A825,FFFFFF
+WR_WESTERN,WR,,Western line,Churchgate – Virar (– Dahanu Road),2,EF4A27,FFFFFF
+WR_WESTERN_AC,WR,,Western line AC local,"Churchgate – Virar, air-conditioned EMU (AC fares)",2,EF4A27,FFFFFF
+CR_CENTRAL,CR,,Central line,CSMT – Kalyan – Kasara / Khopoli,2,34B556,FFFFFF
+CR_CENTRAL_AC,CR,,Central line AC local,"CSMT – Kalyan – Kasara / Khopoli, air-conditioned EMU (AC fares)",2,34B556,FFFFFF
+CR_HARBOUR,CR,,Harbour line,CSMT – Panvel; CSMT / Panvel – Bandra – Goregaon,2,5664AE,FFFFFF
+CR_TRANSHARBOUR,CR,,Trans-Harbour line,Thane – Vashi / Nerul / Panvel,2,EBAB27,000000
+CR_PORT,CR,,Port line,Nerul / CBD Belapur – Uran,2,F06291,000000

@@ -28,7 +28,7 @@ Central Railway has changed some services since (e.g. new AC locals), so CR trip
 
 `scripts/parse_timetables.py` reads the PDFs by word coordinates (pdfplumber): each train is a column headed by its five-digit
 number; station labels are on the left (or in the middle for side-by-side tables, or carried over from the previous page when a page
-prints none); times are matched to the nearest column. Times after midnight roll over past `24:00:00`. Text printed in a column is kept
+prints none); times are matched to the nearest column. Where a sheet prints a row's times a few points above its station label (Trans-Harbour), the two lines are joined. Times after midnight roll over past `24:00:00`. Text printed in a column is kept
 as notes; text below the last time row is kept as page footnotes, tied to trains by the marker (`#`, `*`) in their header. Output:
 `data/timetables/parsed/<id>.json`.
 

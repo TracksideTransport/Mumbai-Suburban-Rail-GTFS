@@ -74,7 +74,18 @@ def parse_pdf(path):
                     pending = None; in_body = False
                     has_labels = any(re.search(r'[A-Za-z]{3}', w['text']) and lo <= w['cx'] <= hi_x for t, l in lines[hi+1:end] for w in l)
                     rows_seen = []; note_words = []; last_time_y = -1
-                    for t, l in lines[hi+1:end]:
+                    # Some sheets (Trans-Harbour) print each row's times a few points ABOVE its station label:
+                    # join a times-only line with a label-only line that follows within 7 pt.
+                    body = [(t, list(l)) for t, l in lines[hi+1:end]]
+                    is_lab = lambda l: any(lo <= w['cx'] <= hi_x and re.search(r'[A-Za-z]{2}', w['text']) for w in l)
+                    is_tim = lambda l: any(TIME.match(w['text']) for w in l)
+                    merged = []
+                    for t, l in body:
+                        if merged and is_lab(l) and not is_tim(l) and t - merged[-1][0] <= 7 and is_tim(merged[-1][1]) and not is_lab(merged[-1][1]):
+                            merged[-1] = (t, merged[-1][1] + l)
+                        else:
+                            merged.append((t, l))
+                    for t, l in merged:
                         if any(TIME.match(w['text']) for w in l): last_time_y = t
                         label = [w for w in l if lo <= w['cx'] <= hi_x and not TIME.match(w['text'])]
                         if not has_labels and ref_rows:

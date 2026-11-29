@@ -8,7 +8,8 @@ Rules (all cited in data/fares/fare_rules_official.md):
   first class  : basic (CC 11/2022 = CC 24/2025) + MUTP; + GST 5%; rounded UP to next Rs 5 (note 5.1)
   AC EMU       : basic (CC 11/2022 = CC 24/2025) + MUTP at first-class rate (CC 11/2022 para 4);
                  + GST 5%; rounded up to next Rs 5
-CIDCO surcharge (Navi Mumbai sections) is NOT modelled: amounts unknown.
+This script checks published fares against the plain tariff (no CIDCO); Navi Mumbai pairs are checked,
+with the CIDCO surcharge, by compute_pair_fares.py.
 
 Outputs:
   data/fares/slab_fares.csv   sold fare per distance slab and class (tariff, all slabs)
@@ -73,7 +74,7 @@ for p in pub:
     note = ''
     if not ok:
         res = 'REJECTED: no tariff slab gives these amounts'
-        if p['to_code'] in ('PNVL',): note = ' (Navi Mumbai section: CIDCO surcharge not modelled)'
+        if p['to_code'] in ('PNVL', 'VSH') or p['from_code'] in ('PNVL',): note = ' (Navi Mumbai: includes CIDCO surcharge; checked in compute_pair_fares.py)'
     elif not contiguous:
         res = 'REJECTED: ambiguous slab'
     elif kw is not None and not (ok[0]['slab_from_km'] - 1 <= kw <= ok[-1]['slab_to_km'] + 1):
