@@ -3,15 +3,18 @@
 
 Rules (documented in docs/timetables.md):
 * Days: column notes as printed. "NOT ON SUN" (incl. "& HOLIDAY") -> MON_SAT; "SUN ONLY"/"ON SUN" -> SUN;
-  "NOT ON SAT & SUN" -> MON_FRI; "ON SAT & SUN NON AC" -> AC trip MON_FRI plus non-AC trip SAT_SUN;
-  no note -> DAILY. Holidays are not modelled.
+  "ON SAT & SUN" -> SAT_SUN; "NOT ON SAT & SUN" -> MON_FRI; "ON SAT & SUN NON AC" -> AC trip MON_FRI plus
+  non-AC trip SAT_SUN; no note -> DAILY. CR holidays: scripts/build_gtfs.py (calendar_dates).
 * AC: WR "Air Condition"/"AC" note; CR "AC" in the column header. Page footnotes are applied to the
   trains whose header carries their marker (#, *).
 * Ladies specials are left out (not open to all riders); where printed "On Sun General" only the Sunday
   general run is kept.
-* Trans-Harbour trains (codes TPL/TNU/TV) printed in the Harbour sheets: DN columns duplicate the
-  Trans-Harbour PTT and are dropped; UP columns are the only source for that direction (Panvel->Nerul
-  part only) and are kept as partial Trans-Harbour trips.
+* Trans-Harbour trains (codes TPL/TNU/TV) printed in the Harbour sheets duplicate the Trans-Harbour PTT
+  (which has both directions) and are dropped.
+* CR Main line AC: the AC services list (w.e.f. 16.04.2025) is newer than the Main line sheets; a train in
+  it is AC, and one marked "AC#" runs AC on Monday-Friday and non-AC on Saturday/Sunday/nominated holidays.
+* WR trains to/from Dahanu Road: the main WR sheets stop at Virar; the Virar-Dahanu Road part comes from
+  the Dahanu Road services sheet (same train numbers).
 * Stops whose station has no coordinates are dropped; a stop whose time runs backwards, or a jump
   between stations not adjacent on any line (topology check), truncates/drops as logged in
   data/timetables/exceptions.csv.
@@ -37,22 +40,41 @@ for k, v in sec.items():
 
 THL_CODES = {'TPL', 'TNU', 'TV'}
 ROUTE = {'WR': 'WR_WESTERN', 'CR_MAIN': 'CR_CENTRAL', 'CR_HB': 'CR_HARBOUR', 'CR_THL': 'CR_TRANSHARBOUR', 'CR_PORT': 'CR_PORT'}
-AC_ROUTE = {'WR_WESTERN': 'WR_WESTERN_AC', 'CR_CENTRAL': 'CR_CENTRAL_AC'}
+AC_ROUTE = {'WR_WESTERN': 'WR_WESTERN_AC', 'CR_CENTRAL': 'CR_CENTRAL_AC', 'CR_HARBOUR': 'CR_HARBOUR_AC'}
+
+def columns(sid):
+    d = json.load(open(P('data', 'timetables', 'parsed', sid + '.json')))
+    return {tr['number']: tr for tb in d['tables'] for tr in tb['trains']}
+# AC services lists: (line, number) -> True if "AC#" (CR: AC Mon-Fri only)
+AC_LIST = {}
+for s in SOURCES:
+    if s['role'] == 'ac_overlay':
+        for n, tr in columns(s['id']).items(): AC_LIST[(s['line'], n)] = s['line'] == 'CR_MAIN' and any('#' in h for h in tr['head'] + tr['notes'])
+# WR Dahanu Road sheet: number -> [(label, minutes)]
+DRD_EXT = {}
+for s in SOURCES:
+    if s['role'] == 'drd_ext':
+        for n, tr in columns(s['id']).items(): DRD_EXT[n] = tr['stops']
 DEST = {'DRD': 'Dahanu Road'}
 
 def services(text, ac):
     """-> list of (service_id, is_ac)"""
     t = re.sub(r'[^A-Z& ]', ' ', text.upper()); t = re.sub(r'\s+', ' ', t)
-    if 'SAT & SUN NON AC' in t or 'SAT SUN NON AC' in t:
+    w = t.split()
+    weekend = 'SUN' in w or 'SU' in w
+    # "ON SAT & SUN NON AC" / "*NON AC SA & SU" (also printed without "ON SAT"): AC Mon-Fri, ordinary at weekends
+    if ac and 'NON AC' in t and weekend:
         return [('MON_FRI', True), ('SAT_SUN', False)]
     if 'NOT ON SAT & SUN' in t: return [('MON_FRI', ac)]
-    if 'NOT' in t.split() and 'SUN' in t.split(): return [('MON_SAT', ac)]
-    if 'SUN' in t.split(): return [('SUN', ac)]
+    if 'NOT' in w and weekend: return [('MON_SAT', ac)]
+    if 'SAT & SUN' in t or 'SA & SU' in t: return [('SAT_SUN', ac)]
+    if weekend: return [('SUN', ac)]
     return [('DAILY', ac)]
 
 trips, stop_times, exc = [], [], []
 seen_ids = collections.Counter()
 for s in SOURCES:
+    if s['role'] != 'trips': continue
     d = json.load(open(P('data', 'timetables', 'parsed', s['id'] + '.json')))
     western = s['agency'] == 'WR'
     cols = collections.OrderedDict()
@@ -74,9 +96,8 @@ for s in SOURCES:
         up = text.upper()
         route = ROUTE[s['line']]
         thl = bool(THL_CODES & set(head)) and s['line'] == 'CR_HB'
-        if thl and s['direction'] == 0:
-            exc.append(dict(source=s['id'], train=num, action='dropped', reason='Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)')); continue
-        if thl: route = 'CR_TRANSHARBOUR'
+        if thl:
+            exc.append(dict(source=s['id'], train=num, action='dropped', reason='Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)')); continue
         if 'LADIES' in up or 'L/SPL' in up or ('SPL' in head and 'L' in head):
             if 'GEN' in up:
                 svc = [('SUN', False)]
@@ -86,9 +107,22 @@ for s in SOURCES:
             words = re.findall(r'[A-Z]+', up)
             ac = ('AIR' in words) or ('AC' in words and 'NON' not in words) or ('AC' in head) or any(f.upper() == 'AC' for f in tr['foot'])
             svc = services(text, ac)
+            hashed = AC_LIST.get((s['line'], num))
+            if hashed is not None and not ac:
+                svc = services(text, True)
+                if hashed and svc == [('DAILY', True)]: svc = [('MON_FRI', True), ('SAT_SUN', False)]
+                exc.append(dict(source=s['id'], train=num, action='made AC', reason='in the AC services list' + (' as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)' if hashed else '')))
+            elif hashed is None and ac and any(k[0] == s['line'] for k in AC_LIST):
+                exc.append(dict(source=s['id'], train=num, action='note', reason='AC in the full sheet but not in the AC services list (kept AC)'))
+        if western and num in DRD_EXT:
+            have = {label_code(l, True) for l, _ in stops}
+            extra = [(l, m) for l, m in DRD_EXT[num] if label_code(l, True) not in have]
+            if extra:
+                stops = sorted(stops + extra, key=lambda x: x[1])
+                exc.append(dict(source='wr_drd', train=num, action='extended', reason=f'{len(extra)} Virar-Dahanu Road stops from the Dahanu Road sheet'))
         cand = []
         for lab, m in stops:
-            c = label_code(lab, western)
+            c = label_code(lab, western) or (lab.strip().upper() if lab.strip().upper() in stations else None)  # THL sheet prints codes
             if c is None: raise SystemExit(f'unmapped label {lab!r} in {s["id"]}')
             if c not in has_xy:
                 exc.append(dict(source=s['id'], train=num, action='stop dropped', reason=f'{c} has no coordinates')); continue
@@ -109,15 +143,19 @@ for s in SOURCES:
         if len(st) < 2:
             exc.append(dict(source=s['id'], train=num, action='dropped', reason='fewer than two usable stops')); continue
         direction = s['direction']
-        if direction is None: direction = 1 if st[0][0] == 'URAN' else 0
-        dest = next((DEST[h] for h in head if h in DEST), None)
-        headsign = 'Thane' if thl else (dest or stations[st[-1][0]]['name'])
+        if direction is None:
+            direction = (1 if st[0][0] == 'URAN' else 0) if s['line'] == 'CR_PORT' else (1 if int(num[:5]) % 2 == 0 else 0)
+        # the header code is the destination in DN sheets (the origin in UP sheets)
+        dest = next((DEST[h] for h in head if h in DEST), None) if direction == 0 else None
+        headsign = dest or stations[st[-1][0]]['name']
         for sid, is_ac in svc:
             r = AC_ROUTE[route] if is_ac and route in AC_ROUTE else route
             tid = f'{r}_{num}_{sid}'
             seen_ids[tid] += 1
             if seen_ids[tid] > 1: tid += f'_{seen_ids[tid]}'
-            trips.append(dict(route_id=r, service_id=sid, trip_id=tid, trip_headsign=headsign, trip_short_name=num,
+            # CR AC# trains run non-AC on nominated holidays too: own service ids, with holiday exceptions (build_gtfs.py)
+            svc_id = f'CR_{sid}' if s['agency'] == 'CR' and sid in ('MON_FRI', 'SAT_SUN') else sid
+            trips.append(dict(route_id=r, service_id=svc_id, trip_id=tid, trip_headsign=headsign, trip_short_name=num,
                               direction_id=direction, source=s['id'], ac=int(is_ac)))
             for i, (c, m) in enumerate(st, 1):
                 t = f'{m // 60:02d}:{m % 60:02d}:00'

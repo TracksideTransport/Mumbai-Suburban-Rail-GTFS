@@ -1,0 +1,5501 @@
+{
+"source": "wr_ac_dn",
+"file": "1788159762760-DN AC TRAINS PTT 79 W.E.F. 01.09.2026.pdf",
+"tables": [
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 0,
+"number": "94001",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"BORIVALI",
+307
+],
+[
+"Dahisar",
+311
+],
+[
+"Mira Road",
+316
+],
+[
+"Bhayandar",
+321
+],
+[
+"Naigaon",
+327
+],
+[
+"Vasai Road",
+332
+],
+[
+"Nallasopara",
+337
+],
+[
+"VIRAR",
+345
+]
+]
+},
+{
+"page": 0,
+"number": "94003",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"Mahalakshmi",
+335
+],
+[
+"Lower Parel",
+339
+],
+[
+"Prabhadevi",
+342
+],
+[
+"DADAR",
+345
+],
+[
+"Matunga Road",
+347
+],
+[
+"Mahim Jn.",
+350
+],
+[
+"BANDRA",
+354
+],
+[
+"Khar Road",
+357
+],
+[
+"Santa Cruz",
+359
+],
+[
+"Vile Parle",
+362
+],
+[
+"ANDHERI",
+368
+],
+[
+"Jogeshwari",
+372
+],
+[
+"Ram Mandir",
+375
+],
+[
+"Goregaon",
+377
+],
+[
+"Malad",
+381
+],
+[
+"Kandivli",
+384
+],
+[
+"BORIVALI",
+390
+]
+]
+},
+{
+"page": 0,
+"number": "94005",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+340
+],
+[
+"Marine Lines",
+343
+],
+[
+"Charni Road",
+345
+],
+[
+"Grant Road",
+348
+],
+[
+"M'BAI CENTRAL (L)",
+350
+],
+[
+"Mahalakshmi",
+353
+],
+[
+"Lower Parel",
+356
+],
+[
+"Prabhadevi",
+359
+],
+[
+"DADAR",
+361
+],
+[
+"Matunga Road",
+363
+],
+[
+"Mahim Jn.",
+366
+],
+[
+"BANDRA",
+371
+],
+[
+"Khar Road",
+374
+],
+[
+"Santa Cruz",
+376
+],
+[
+"Vile Parle",
+379
+],
+[
+"ANDHERI",
+384
+],
+[
+"Jogeshwari",
+387
+],
+[
+"Ram Mandir",
+390
+],
+[
+"Goregaon",
+392
+],
+[
+"Malad",
+396
+],
+[
+"Kandivli",
+399
+],
+[
+"BORIVALI",
+405
+]
+]
+},
+{
+"page": 0,
+"number": "94007",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+374
+],
+[
+"Marine Lines",
+377
+],
+[
+"Charni Road",
+379
+],
+[
+"Grant Road",
+382
+],
+[
+"M'BAI CENTRAL (L)",
+384
+],
+[
+"Mahalakshmi",
+387
+],
+[
+"Lower Parel",
+390
+],
+[
+"Prabhadevi",
+393
+],
+[
+"DADAR",
+395
+],
+[
+"Matunga Road",
+397
+],
+[
+"Mahim Jn.",
+400
+],
+[
+"BANDRA",
+404
+],
+[
+"Khar Road",
+407
+],
+[
+"Santa Cruz",
+409
+],
+[
+"Vile Parle",
+412
+],
+[
+"ANDHERI",
+417
+],
+[
+"Jogeshwari",
+420
+],
+[
+"Ram Mandir",
+423
+],
+[
+"Goregaon",
+425
+],
+[
+"Malad",
+429
+],
+[
+"Kandivli",
+432
+],
+[
+"BORIVALI",
+439
+]
+]
+},
+{
+"page": 0,
+"number": "94009",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"Air",
+"Condition"
+],
+"stops": [
+[
+"Mahalakshmi",
+399
+],
+[
+"Lower Parel",
+402
+],
+[
+"Prabhadevi",
+405
+],
+[
+"DADAR",
+407
+],
+[
+"Matunga Road",
+409
+],
+[
+"Mahim Jn.",
+412
+],
+[
+"BANDRA",
+416
+],
+[
+"Khar Road",
+419
+],
+[
+"Santa Cruz",
+421
+],
+[
+"Vile Parle",
+424
+],
+[
+"ANDHERI",
+430
+],
+[
+"Jogeshwari",
+434
+],
+[
+"Ram Mandir",
+437
+],
+[
+"Goregaon",
+439
+],
+[
+"Malad",
+443
+],
+[
+"Kandivli",
+446
+],
+[
+"BORIVALI",
+454
+]
+]
+},
+{
+"page": 0,
+"number": "94011",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"Air",
+"Condition"
+],
+"stops": [
+[
+"BORIVALI",
+457
+],
+[
+"Bhayandar",
+472
+]
+]
+},
+{
+"page": 0,
+"number": "94013",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"Bhayandar",
+447
+],
+[
+"VIRAR",
+472
+]
+]
+},
+{
+"page": 0,
+"number": "94015",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+395
+],
+[
+"Marine Lines",
+399
+],
+[
+"Charni Road",
+401
+],
+[
+"Grant Road",
+404
+],
+[
+"M'BAI CENTRAL (L)",
+406
+],
+[
+"Mahalakshmi",
+409
+],
+[
+"Lower Parel",
+412
+],
+[
+"Prabhadevi",
+415
+],
+[
+"DADAR",
+417
+],
+[
+"Matunga Road",
+419
+],
+[
+"Mahim Jn.",
+422
+],
+[
+"BANDRA",
+426
+],
+[
+"Khar Road",
+429
+],
+[
+"Santa Cruz",
+432
+],
+[
+"Vile Parle",
+435
+],
+[
+"ANDHERI",
+440
+],
+[
+"Jogeshwari",
+443
+],
+[
+"Ram Mandir",
+446
+],
+[
+"Goregaon",
+448
+],
+[
+"Malad",
+452
+],
+[
+"Kandivli",
+455
+],
+[
+"BORIVALI",
+461
+]
+]
+},
+{
+"page": 0,
+"number": "94017",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"Mahalakshmi",
+417
+],
+[
+"Lower Parel",
+420
+],
+[
+"Prabhadevi",
+423
+],
+[
+"DADAR",
+425
+],
+[
+"Matunga Road",
+427
+],
+[
+"Mahim Jn.",
+430
+],
+[
+"BANDRA",
+433
+],
+[
+"Khar Road",
+436
+],
+[
+"Santa Cruz",
+439
+],
+[
+"Vile Parle",
+442
+],
+[
+"ANDHERI",
+447
+],
+[
+"Jogeshwari",
+450
+],
+[
+"Ram Mandir",
+453
+],
+[
+"Goregaon",
+455
+],
+[
+"Malad",
+459
+],
+[
+"Kandivli",
+462
+],
+[
+"BORIVALI",
+467
+],
+[
+"Dahisar",
+471
+],
+[
+"Mira Road",
+476
+],
+[
+"Bhayandar",
+481
+],
+[
+"Naigaon",
+486
+],
+[
+"Vasai Road",
+491
+],
+[
+"Nallasopara",
+496
+],
+[
+"VIRAR",
+503
+]
+]
+},
+{
+"page": 0,
+"number": "94019",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+415
+],
+[
+"Marine Lines",
+418
+],
+[
+"Charni Road",
+420
+],
+[
+"Grant Road",
+423
+],
+[
+"M'BAI CENTRAL (L)",
+425
+],
+[
+"Mahalakshmi",
+428
+],
+[
+"Lower Parel",
+431
+],
+[
+"Prabhadevi",
+434
+],
+[
+"DADAR",
+436
+],
+[
+"Matunga Road",
+438
+],
+[
+"Mahim Jn.",
+441
+],
+[
+"BANDRA",
+445
+],
+[
+"Khar Road",
+448
+],
+[
+"Santa Cruz",
+450
+],
+[
+"Vile Parle",
+453
+],
+[
+"ANDHERI",
+459
+],
+[
+"Jogeshwari",
+462
+],
+[
+"Ram Mandir",
+465
+],
+[
+"Goregaon",
+467
+],
+[
+"Malad",
+471
+],
+[
+"Kandivli",
+474
+],
+[
+"BORIVALI",
+480
+]
+]
+},
+{
+"page": 0,
+"number": "94021",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+423
+],
+[
+"Marine Lines",
+426
+],
+[
+"Charni Road",
+428
+],
+[
+"Grant Road",
+431
+],
+[
+"M'BAI CENTRAL (L)",
+433
+],
+[
+"DADAR",
+440
+],
+[
+"BANDRA",
+445
+],
+[
+"ANDHERI",
+453
+],
+[
+"BORIVALI",
+465
+],
+[
+"Bhayandar",
+479
+],
+[
+"Vasai Road",
+490
+],
+[
+"VIRAR",
+503
+]
+]
+},
+{
+"page": 0,
+"number": "94023",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+449
+],
+[
+"Marine Lines",
+452
+],
+[
+"Charni Road",
+454
+],
+[
+"Grant Road",
+457
+],
+[
+"M'BAI CENTRAL (L)",
+459
+],
+[
+"DADAR",
+466
+],
+[
+"BANDRA",
+472
+],
+[
+"ANDHERI",
+480
+],
+[
+"BORIVALI",
+496
+]
+]
+},
+{
+"page": 0,
+"number": "94025",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+456
+],
+[
+"Marine Lines",
+459
+],
+[
+"Charni Road",
+461
+],
+[
+"Grant Road",
+464
+],
+[
+"M'BAI CENTRAL (L)",
+466
+],
+[
+"DADAR",
+473
+],
+[
+"BANDRA",
+479
+],
+[
+"ANDHERI",
+487
+],
+[
+"BORIVALI",
+501
+],
+[
+"Dahisar",
+505
+],
+[
+"Mira Road",
+510
+],
+[
+"Bhayandar",
+515
+],
+[
+"Naigaon",
+521
+],
+[
+"Vasai Road",
+526
+],
+[
+"Nallasopara",
+531
+],
+[
+"VIRAR",
+538
+]
+]
+}
+]
+},
+{
+"page": 1,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 1,
+"number": "94027",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+474
+],
+[
+"Marine Lines",
+477
+],
+[
+"Charni Road",
+479
+],
+[
+"Grant Road",
+482
+],
+[
+"M'BAI CENTRAL (L)",
+484
+],
+[
+"DADAR",
+491
+],
+[
+"BANDRA",
+496
+],
+[
+"ANDHERI",
+504
+],
+[
+"BORIVALI",
+520
+],
+[
+"Dahisar",
+524
+],
+[
+"Mira Road",
+529
+],
+[
+"Bhayandar",
+533
+],
+[
+"Naigaon",
+539
+],
+[
+"Vasai Road",
+544
+],
+[
+"Nallasopara",
+549
+],
+[
+"VIRAR",
+555
+]
+]
+},
+{
+"page": 1,
+"number": "94029",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+507
+],
+[
+"Marine Lines",
+510
+],
+[
+"Charni Road",
+512
+],
+[
+"Grant Road",
+515
+],
+[
+"M'BAI CENTRAL (L)",
+517
+],
+[
+"DADAR",
+524
+],
+[
+"BANDRA",
+529
+],
+[
+"ANDHERI",
+538
+],
+[
+"BORIVALI",
+553
+],
+[
+"Dahisar",
+558
+],
+[
+"Mira Road",
+563
+],
+[
+"Bhayandar",
+568
+],
+[
+"Naigaon",
+574
+],
+[
+"Vasai Road",
+580
+],
+[
+"Nallasopara",
+585
+],
+[
+"VIRAR",
+591
+]
+]
+},
+{
+"page": 1,
+"number": "94031",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+526
+],
+[
+"M'BAI CENTRAL (L)",
+534
+],
+[
+"DADAR",
+541
+],
+[
+"BANDRA",
+546
+],
+[
+"ANDHERI",
+555
+],
+[
+"BORIVALI",
+570
+]
+]
+},
+{
+"page": 1,
+"number": "94033",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+533
+],
+[
+"M'BAI CENTRAL (L)",
+542
+],
+[
+"DADAR",
+549
+],
+[
+"BANDRA",
+554
+],
+[
+"ANDHERI",
+562
+],
+[
+"BORIVALI",
+576
+],
+[
+"Dahisar",
+580
+],
+[
+"Mira Road",
+585
+],
+[
+"Bhayandar",
+590
+],
+[
+"Naigaon",
+596
+],
+[
+"Vasai Road",
+601
+],
+[
+"Nallasopara",
+606
+],
+[
+"VIRAR",
+612
+]
+]
+},
+{
+"page": 1,
+"number": "94037",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+563
+],
+[
+"Marine Lines",
+566
+],
+[
+"Charni Road",
+568
+],
+[
+"Grant Road",
+571
+],
+[
+"M'BAI CENTRAL (L)",
+573
+],
+[
+"DADAR",
+580
+],
+[
+"BANDRA",
+585
+],
+[
+"ANDHERI",
+594
+],
+[
+"BORIVALI",
+607
+]
+]
+},
+{
+"page": 1,
+"number": "94039",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+567
+],
+[
+"M'BAI CENTRAL (L)",
+575
+],
+[
+"DADAR",
+583
+],
+[
+"BANDRA",
+588
+],
+[
+"ANDHERI",
+597
+],
+[
+"BORIVALI",
+611
+],
+[
+"Bhayandar",
+621
+],
+[
+"Vasai Road",
+631
+],
+[
+"VIRAR",
+644
+]
+]
+},
+{
+"page": 1,
+"number": "94041",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+570
+],
+[
+"M'BAI CENTRAL (L)",
+578
+],
+[
+"DADAR",
+586
+],
+[
+"BANDRA",
+591
+],
+[
+"ANDHERI",
+600
+],
+[
+"BORIVALI",
+615
+],
+[
+"Bhayandar",
+629
+],
+[
+"Vasai Road",
+640
+],
+[
+"VIRAR",
+652
+]
+]
+},
+{
+"page": 1,
+"number": "94043",
+"head": [
+"ADH",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+596
+],
+[
+"Marine Lines",
+599
+],
+[
+"Charni Road",
+601
+],
+[
+"Grant Road",
+604
+],
+[
+"M'BAI CENTRAL (L)",
+606
+],
+[
+"Mahalakshmi",
+609
+],
+[
+"Lower Parel",
+612
+],
+[
+"Prabhadevi",
+615
+],
+[
+"DADAR",
+618
+],
+[
+"Matunga Road",
+620
+],
+[
+"Mahim Jn.",
+623
+],
+[
+"BANDRA",
+627
+],
+[
+"Khar Road",
+630
+],
+[
+"Santa Cruz",
+633
+],
+[
+"Vile Parle",
+636
+],
+[
+"ANDHERI",
+641
+]
+]
+},
+{
+"page": 1,
+"number": "94045",
+"head": [
+"GMN",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+624
+],
+[
+"Marine Lines",
+627
+],
+[
+"Charni Road",
+629
+],
+[
+"Grant Road",
+632
+],
+[
+"M'BAI CENTRAL (L)",
+634
+],
+[
+"Mahalakshmi",
+637
+],
+[
+"Lower Parel",
+640
+],
+[
+"Prabhadevi",
+643
+],
+[
+"DADAR",
+645
+],
+[
+"Matunga Road",
+647
+],
+[
+"Mahim Jn.",
+650
+],
+[
+"BANDRA",
+654
+],
+[
+"Khar Road",
+657
+],
+[
+"Santa Cruz",
+660
+],
+[
+"Vile Parle",
+663
+],
+[
+"ANDHERI",
+669
+],
+[
+"Jogeshwari",
+672
+],
+[
+"Ram Mandir",
+675
+],
+[
+"Goregaon",
+680
+]
+]
+},
+{
+"page": 1,
+"number": "94047",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+632
+],
+[
+"M'BAI CENTRAL (L)",
+642
+],
+[
+"DADAR",
+649
+],
+[
+"BANDRA",
+654
+],
+[
+"ANDHERI",
+663
+],
+[
+"BORIVALI",
+678
+]
+]
+},
+{
+"page": 1,
+"number": "94049",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+636
+],
+[
+"M'BAI CENTRAL (L)",
+646
+],
+[
+"DADAR",
+653
+],
+[
+"BANDRA",
+658
+],
+[
+"ANDHERI",
+667
+],
+[
+"BORIVALI",
+681
+],
+[
+"Dahisar",
+686
+],
+[
+"Mira Road",
+691
+],
+[
+"Bhayandar",
+698
+]
+]
+},
+{
+"page": 1,
+"number": "94051",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+653
+],
+[
+"M'BAI CENTRAL (L)",
+663
+],
+[
+"DADAR",
+670
+],
+[
+"BANDRA",
+676
+],
+[
+"ANDHERI",
+686
+],
+[
+"BORIVALI",
+699
+],
+[
+"Dahisar",
+702
+],
+[
+"Mira Road",
+706
+],
+[
+"Bhayandar",
+711
+],
+[
+"Naigaon",
+717
+],
+[
+"Vasai Road",
+722
+],
+[
+"Nallasopara",
+727
+],
+[
+"VIRAR",
+734
+]
+]
+},
+{
+"page": 1,
+"number": "94053",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+675
+],
+[
+"Marine Lines",
+678
+],
+[
+"Charni Road",
+680
+],
+[
+"Grant Road",
+683
+],
+[
+"M'BAI CENTRAL (L)",
+685
+],
+[
+"DADAR",
+692
+],
+[
+"BANDRA",
+698
+],
+[
+"ANDHERI",
+707
+],
+[
+"BORIVALI",
+721
+],
+[
+"Dahisar",
+725
+],
+[
+"Mira Road",
+730
+],
+[
+"Bhayandar",
+735
+],
+[
+"Naigaon",
+741
+],
+[
+"Vasai Road",
+746
+],
+[
+"Nallasopara",
+751
+],
+[
+"VIRAR",
+758
+]
+]
+}
+]
+},
+{
+"page": 2,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 2,
+"number": "94055",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+690
+],
+[
+"Marine Lines",
+693
+],
+[
+"Charni Road",
+695
+],
+[
+"Grant Road",
+698
+],
+[
+"M'BAI CENTRAL (L)",
+700
+],
+[
+"DADAR",
+707
+],
+[
+"BANDRA",
+713
+],
+[
+"ANDHERI",
+723
+],
+[
+"BORIVALI",
+736
+],
+[
+"Dahisar",
+740
+],
+[
+"Mira Road",
+745
+],
+[
+"Bhayandar",
+751
+]
+]
+},
+{
+"page": 2,
+"number": "94057",
+"head": [
+"BCL",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+695
+],
+[
+"Marine Lines",
+698
+],
+[
+"Charni Road",
+700
+],
+[
+"Grant Road",
+703
+],
+[
+"M'BAI CENTRAL (L)",
+705
+]
+]
+},
+{
+"page": 2,
+"number": "94059",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+708
+],
+[
+"Marine Lines",
+711
+],
+[
+"Charni Road",
+713
+],
+[
+"Grant Road",
+716
+],
+[
+"M'BAI CENTRAL (L)",
+718
+],
+[
+"DADAR",
+725
+],
+[
+"BANDRA",
+730
+],
+[
+"ANDHERI",
+738
+],
+[
+"BORIVALI",
+750
+],
+[
+"Dahisar",
+755
+],
+[
+"Mira Road",
+760
+],
+[
+"Bhayandar",
+765
+],
+[
+"Naigaon",
+771
+],
+[
+"Vasai Road",
+776
+],
+[
+"Nallasopara",
+781
+],
+[
+"VIRAR",
+789
+]
+]
+},
+{
+"page": 2,
+"number": "94063",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+736
+],
+[
+"Marine Lines",
+739
+],
+[
+"Charni Road",
+741
+],
+[
+"Grant Road",
+744
+],
+[
+"M'BAI CENTRAL (L)",
+746
+],
+[
+"DADAR",
+753
+],
+[
+"BANDRA",
+758
+],
+[
+"ANDHERI",
+766
+],
+[
+"BORIVALI",
+781
+],
+[
+"Bhayandar",
+789
+],
+[
+"Vasai Road",
+797
+],
+[
+"VIRAR",
+807
+]
+]
+},
+{
+"page": 2,
+"number": "94065",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+749
+],
+[
+"Marine Lines",
+752
+],
+[
+"Charni Road",
+754
+],
+[
+"Grant Road",
+757
+],
+[
+"M'BAI CENTRAL (L)",
+759
+],
+[
+"DADAR",
+766
+],
+[
+"BANDRA",
+772
+],
+[
+"ANDHERI",
+783
+],
+[
+"BORIVALI",
+798
+],
+[
+"Bhayandar",
+807
+],
+[
+"Vasai Road",
+816
+],
+[
+"VIRAR",
+826
+]
+]
+},
+{
+"page": 2,
+"number": "94067",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+754
+],
+[
+"Marine Lines",
+757
+],
+[
+"Charni Road",
+759
+],
+[
+"Grant Road",
+762
+],
+[
+"M'BAI CENTRAL (L)",
+764
+],
+[
+"DADAR",
+771
+],
+[
+"BANDRA",
+777
+],
+[
+"ANDHERI",
+787
+],
+[
+"BORIVALI",
+801
+],
+[
+"Dahisar",
+807
+],
+[
+"Mira Road",
+812
+],
+[
+"Bhayandar",
+817
+],
+[
+"Naigaon",
+823
+],
+[
+"Vasai Road",
+828
+],
+[
+"Nallasopara",
+833
+],
+[
+"VIRAR",
+839
+]
+]
+},
+{
+"page": 2,
+"number": "94069",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+765
+],
+[
+"Marine Lines",
+768
+],
+[
+"Charni Road",
+770
+],
+[
+"Grant Road",
+773
+],
+[
+"M'BAI CENTRAL (L)",
+775
+],
+[
+"Mahalakshmi",
+778
+],
+[
+"Lower Parel",
+781
+],
+[
+"Prabhadevi",
+784
+],
+[
+"DADAR",
+786
+],
+[
+"Matunga Road",
+788
+],
+[
+"Mahim Jn.",
+791
+],
+[
+"BANDRA",
+795
+],
+[
+"Khar Road",
+798
+],
+[
+"Santa Cruz",
+801
+],
+[
+"Vile Parle",
+804
+],
+[
+"ANDHERI",
+809
+],
+[
+"Jogeshwari",
+812
+],
+[
+"Ram Mandir",
+815
+],
+[
+"Goregaon",
+817
+],
+[
+"Malad",
+821
+],
+[
+"Kandivli",
+824
+],
+[
+"BORIVALI",
+830
+]
+]
+},
+{
+"page": 2,
+"number": "94071",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+788
+],
+[
+"Marine Lines",
+791
+],
+[
+"Charni Road",
+793
+],
+[
+"Grant Road",
+796
+],
+[
+"M'BAI CENTRAL (L)",
+798
+],
+[
+"Mahalakshmi",
+801
+],
+[
+"Lower Parel",
+804
+],
+[
+"Prabhadevi",
+807
+],
+[
+"DADAR",
+809
+],
+[
+"Matunga Road",
+811
+],
+[
+"Mahim Jn.",
+814
+],
+[
+"BANDRA",
+818
+],
+[
+"Khar Road",
+821
+],
+[
+"Santa Cruz",
+824
+],
+[
+"Vile Parle",
+827
+],
+[
+"ANDHERI",
+832
+],
+[
+"Jogeshwari",
+835
+],
+[
+"Ram Mandir",
+838
+],
+[
+"Goregaon",
+840
+],
+[
+"Malad",
+844
+],
+[
+"Kandivli",
+847
+],
+[
+"BORIVALI",
+853
+],
+[
+"Dahisar",
+858
+],
+[
+"Mira Road",
+863
+],
+[
+"Bhayandar",
+868
+],
+[
+"Naigaon",
+874
+],
+[
+"Vasai Road",
+880
+],
+[
+"Nallasopara",
+885
+],
+[
+"VIRAR",
+892
+]
+]
+},
+{
+"page": 2,
+"number": "94073",
+"head": [
+"BSR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+796
+],
+[
+"Marine Lines",
+799
+],
+[
+"Charni Road",
+801
+],
+[
+"Grant Road",
+804
+],
+[
+"M'BAI CENTRAL (L)",
+806
+],
+[
+"DADAR",
+813
+],
+[
+"BANDRA",
+818
+],
+[
+"ANDHERI",
+826
+],
+[
+"BORIVALI",
+841
+],
+[
+"Dahisar",
+846
+],
+[
+"Mira Road",
+851
+],
+[
+"Bhayandar",
+856
+],
+[
+"Naigaon",
+862
+],
+[
+"Vasai Road",
+867
+]
+]
+},
+{
+"page": 2,
+"number": "94075",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+833
+],
+[
+"Marine Lines",
+836
+],
+[
+"Charni Road",
+839
+],
+[
+"Grant Road",
+841
+],
+[
+"M'BAI CENTRAL (L)",
+844
+],
+[
+"DADAR",
+852
+],
+[
+"BANDRA",
+858
+],
+[
+"ANDHERI",
+868
+],
+[
+"BORIVALI",
+881
+],
+[
+"Bhayandar",
+890
+],
+[
+"Vasai Road",
+898
+],
+[
+"VIRAR",
+908
+]
+]
+},
+{
+"page": 2,
+"number": "94077",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+835
+],
+[
+"Marine Lines",
+838
+],
+[
+"Charni Road",
+840
+],
+[
+"Grant Road",
+843
+],
+[
+"M'BAI CENTRAL (L)",
+845
+],
+[
+"Mahalakshmi",
+848
+],
+[
+"Lower Parel",
+851
+],
+[
+"Prabhadevi",
+853
+],
+[
+"DADAR",
+855
+],
+[
+"Matunga Road",
+858
+],
+[
+"Mahim Jn.",
+862
+],
+[
+"BANDRA",
+865
+],
+[
+"Khar Road",
+868
+],
+[
+"Santa Cruz",
+871
+],
+[
+"Vile Parle",
+876
+],
+[
+"ANDHERI",
+879
+],
+[
+"Jogeshwari",
+882
+],
+[
+"Ram Mandir",
+885
+],
+[
+"Goregaon",
+887
+],
+[
+"Malad",
+891
+],
+[
+"Kandivli",
+894
+],
+[
+"BORIVALI",
+900
+],
+[
+"Dahisar",
+905
+],
+[
+"Mira Road",
+910
+],
+[
+"Bhayandar",
+917
+]
+]
+},
+{
+"page": 2,
+"number": "94079",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+850
+],
+[
+"Marine Lines",
+853
+],
+[
+"Charni Road",
+855
+],
+[
+"Grant Road",
+858
+],
+[
+"M'BAI CENTRAL (L)",
+860
+],
+[
+"DADAR",
+867
+],
+[
+"BANDRA",
+873
+],
+[
+"ANDHERI",
+882
+],
+[
+"BORIVALI",
+893
+],
+[
+"Dahisar",
+898
+],
+[
+"Mira Road",
+902
+],
+[
+"Bhayandar",
+907
+],
+[
+"Naigaon",
+913
+],
+[
+"Vasai Road",
+918
+],
+[
+"Nallasopara",
+924
+],
+[
+"VIRAR",
+934
+]
+]
+},
+{
+"page": 2,
+"number": "94081",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"ANDHERI",
+927
+],
+[
+"Jogeshwari",
+931
+],
+[
+"Ram Mandir",
+934
+],
+[
+"Goregaon",
+936
+],
+[
+"Malad",
+940
+],
+[
+"Kandivli",
+943
+],
+[
+"BORIVALI",
+949
+],
+[
+"Dahisar",
+954
+],
+[
+"Mira Road",
+958
+],
+[
+"Bhayandar",
+964
+]
+]
+}
+]
+},
+{
+"page": 3,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 3,
+"number": "94083",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+893
+],
+[
+"Marine Lines",
+896
+],
+[
+"Charni Road",
+898
+],
+[
+"Grant Road",
+901
+],
+[
+"M'BAI CENTRAL (L)",
+903
+],
+[
+"DADAR",
+910
+],
+[
+"BANDRA",
+916
+],
+[
+"ANDHERI",
+924
+],
+[
+"BORIVALI",
+938
+],
+[
+"Dahisar",
+942
+],
+[
+"Mira Road",
+946
+],
+[
+"Bhayandar",
+951
+],
+[
+"Naigaon",
+957
+],
+[
+"Vasai Road",
+961
+],
+[
+"Nallasopara",
+966
+],
+[
+"VIRAR",
+975
+]
+]
+},
+{
+"page": 3,
+"number": "94085",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"BORIVALI",
+944
+],
+[
+"Dahisar",
+950
+],
+[
+"Mira Road",
+955
+],
+[
+"Bhayandar",
+960
+],
+[
+"Naigaon",
+966
+],
+[
+"Vasai Road",
+971
+],
+[
+"Nallasopara",
+976
+],
+[
+"VIRAR",
+985
+]
+]
+},
+{
+"page": 3,
+"number": "94087",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+905
+],
+[
+"Marine Lines",
+908
+],
+[
+"Charni Road",
+910
+],
+[
+"Grant Road",
+913
+],
+[
+"M'BAI CENTRAL (L)",
+915
+],
+[
+"Mahalakshmi",
+918
+],
+[
+"Lower Parel",
+921
+],
+[
+"Prabhadevi",
+924
+],
+[
+"DADAR",
+927
+],
+[
+"Matunga Road",
+930
+],
+[
+"Mahim Jn.",
+933
+],
+[
+"BANDRA",
+938
+],
+[
+"Khar Road",
+941
+],
+[
+"Santa Cruz",
+943
+],
+[
+"Vile Parle",
+946
+],
+[
+"ANDHERI",
+951
+],
+[
+"Jogeshwari",
+955
+],
+[
+"Ram Mandir",
+958
+],
+[
+"Goregaon",
+960
+],
+[
+"Malad",
+964
+],
+[
+"Kandivli",
+967
+],
+[
+"BORIVALI",
+973
+]
+]
+},
+{
+"page": 3,
+"number": "94089",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+907
+],
+[
+"Marine Lines",
+910
+],
+[
+"Charni Road",
+912
+],
+[
+"Grant Road",
+915
+],
+[
+"M'BAI CENTRAL (L)",
+917
+],
+[
+"DADAR",
+924
+],
+[
+"BANDRA",
+930
+],
+[
+"ANDHERI",
+939
+],
+[
+"BORIVALI",
+953
+],
+[
+"Dahisar",
+957
+],
+[
+"Mira Road",
+962
+],
+[
+"Bhayandar",
+967
+],
+[
+"Naigaon",
+973
+],
+[
+"Vasai Road",
+978
+],
+[
+"Nallasopara",
+983
+],
+[
+"VIRAR",
+990
+]
+]
+},
+{
+"page": 3,
+"number": "94091",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+926
+],
+[
+"Marine Lines",
+929
+],
+[
+"Charni Road",
+931
+],
+[
+"Grant Road",
+934
+],
+[
+"M'BAI CENTRAL (L)",
+936
+],
+[
+"DADAR",
+944
+],
+[
+"BANDRA",
+949
+],
+[
+"ANDHERI",
+957
+],
+[
+"BORIVALI",
+969
+],
+[
+"Dahisar",
+973
+],
+[
+"Mira Road",
+978
+],
+[
+"Bhayandar",
+983
+],
+[
+"Naigaon",
+989
+],
+[
+"Vasai Road",
+993
+],
+[
+"Nallasopara",
+998
+],
+[
+"VIRAR",
+1005
+]
+]
+},
+{
+"page": 3,
+"number": "94093",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"CHURCHGATE",
+932
+],
+[
+"Marine Lines",
+935
+],
+[
+"Charni Road",
+937
+],
+[
+"Grant Road",
+940
+],
+[
+"M'BAI CENTRAL (L)",
+942
+],
+[
+"DADAR",
+950
+],
+[
+"BANDRA",
+955
+],
+[
+"ANDHERI",
+963
+],
+[
+"BORIVALI",
+977
+],
+[
+"Dahisar",
+983
+],
+[
+"Mira Road",
+988
+],
+[
+"Bhayandar",
+995
+]
+]
+},
+{
+"page": 3,
+"number": "94095",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"Mahalakshmi",
+990
+],
+[
+"Lower Parel",
+993
+],
+[
+"Prabhadevi",
+996
+],
+[
+"DADAR",
+998
+],
+[
+"Matunga Road",
+1000
+],
+[
+"Mahim Jn.",
+1003
+],
+[
+"BANDRA",
+1007
+],
+[
+"Khar Road",
+1010
+],
+[
+"Santa Cruz",
+1013
+],
+[
+"Vile Parle",
+1016
+],
+[
+"ANDHERI",
+1021
+],
+[
+"Jogeshwari",
+1024
+],
+[
+"Ram Mandir",
+1027
+],
+[
+"Goregaon",
+1029
+],
+[
+"Malad",
+1033
+],
+[
+"Kandivli",
+1036
+],
+[
+"BORIVALI",
+1043
+]
+]
+},
+{
+"page": 3,
+"number": "94097",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+999
+],
+[
+"Marine Lines",
+1002
+],
+[
+"Charni Road",
+1004
+],
+[
+"Grant Road",
+1007
+],
+[
+"M'BAI CENTRAL (L)",
+1009
+],
+[
+"DADAR",
+1016
+],
+[
+"BANDRA",
+1021
+],
+[
+"ANDHERI",
+1030
+],
+[
+"BORIVALI",
+1044
+],
+[
+"Dahisar",
+1050
+],
+[
+"Mira Road",
+1055
+],
+[
+"Bhayandar",
+1060
+],
+[
+"Naigaon",
+1066
+],
+[
+"Vasai Road",
+1071
+],
+[
+"Nallasopara",
+1076
+],
+[
+"VIRAR",
+1084
+]
+]
+},
+{
+"page": 3,
+"number": "94099",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"ANDHERI",
+1045
+],
+[
+"BORIVALI",
+1059
+],
+[
+"Dahisar",
+1064
+],
+[
+"Mira Road",
+1069
+],
+[
+"Bhayandar",
+1074
+],
+[
+"Naigaon",
+1080
+],
+[
+"Vasai Road",
+1085
+],
+[
+"Nallasopara",
+1091
+],
+[
+"VIRAR",
+1100
+]
+]
+},
+{
+"page": 3,
+"number": "94101",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1023
+],
+[
+"Marine Lines",
+1026
+],
+[
+"Charni Road",
+1028
+],
+[
+"Grant Road",
+1031
+],
+[
+"M'BAI CENTRAL (L)",
+1035
+],
+[
+"DADAR",
+1043
+],
+[
+"BANDRA",
+1048
+],
+[
+"ANDHERI",
+1056
+],
+[
+"BORIVALI",
+1069
+],
+[
+"Dahisar",
+1074
+],
+[
+"Mira Road",
+1079
+],
+[
+"Bhayandar",
+1084
+],
+[
+"Naigaon",
+1090
+],
+[
+"Vasai Road",
+1095
+],
+[
+"Nallasopara",
+1100
+],
+[
+"VIRAR",
+1107
+]
+]
+},
+{
+"page": 3,
+"number": "94103",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1035
+],
+[
+"Marine Lines",
+1038
+],
+[
+"Charni Road",
+1040
+],
+[
+"Grant Road",
+1043
+],
+[
+"M'BAI CENTRAL (L)",
+1045
+],
+[
+"DADAR",
+1053
+],
+[
+"BANDRA",
+1060
+],
+[
+"ANDHERI",
+1068
+],
+[
+"BORIVALI",
+1082
+]
+]
+},
+{
+"page": 3,
+"number": "94105",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1048
+],
+[
+"Marine Lines",
+1051
+],
+[
+"Charni Road",
+1053
+],
+[
+"Grant Road",
+1056
+],
+[
+"M'BAI CENTRAL (L)",
+1058
+],
+[
+"DADAR",
+1065
+],
+[
+"BANDRA",
+1070
+],
+[
+"ANDHERI",
+1078
+],
+[
+"BORIVALI",
+1100
+]
+]
+},
+{
+"page": 3,
+"number": "94107",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1070
+],
+[
+"Marine Lines",
+1073
+],
+[
+"Charni Road",
+1075
+],
+[
+"Grant Road",
+1078
+],
+[
+"M'BAI CENTRAL (L)",
+1080
+],
+[
+"DADAR",
+1088
+],
+[
+"BANDRA",
+1093
+],
+[
+"ANDHERI",
+1103
+],
+[
+"BORIVALI",
+1118
+]
+]
+}
+]
+},
+{
+"page": 4,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"* 94113 Will Not",
+"Halt at Borivali"
+],
+"trains": [
+{
+"page": 4,
+"number": "94109",
+"head": [
+"GMN",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1077
+],
+[
+"Marine Lines",
+1080
+],
+[
+"Charni Road",
+1082
+],
+[
+"Grant Road",
+1085
+],
+[
+"M'BAI CENTRAL (L)",
+1087
+],
+[
+"Mahalakshmi",
+1090
+],
+[
+"Lower Parel",
+1093
+],
+[
+"Prabhadevi",
+1096
+],
+[
+"DADAR",
+1098
+],
+[
+"Matunga Road",
+1100
+],
+[
+"Mahim Jn.",
+1103
+],
+[
+"BANDRA",
+1107
+],
+[
+"Khar Road",
+1110
+],
+[
+"Santa Cruz",
+1113
+],
+[
+"Vile Parle",
+1116
+],
+[
+"ANDHERI",
+1121
+],
+[
+"Jogeshwari",
+1125
+],
+[
+"Ram Mandir",
+1128
+],
+[
+"Goregaon",
+1131
+]
+]
+},
+{
+"page": 4,
+"number": "94111",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1086
+],
+[
+"Marine Lines",
+1089
+],
+[
+"Charni Road",
+1091
+],
+[
+"Grant Road",
+1094
+],
+[
+"M'BAI CENTRAL (L)",
+1096
+],
+[
+"DADAR",
+1103
+],
+[
+"BANDRA",
+1109
+],
+[
+"ANDHERI",
+1118
+],
+[
+"BORIVALI",
+1132
+],
+[
+"Dahisar",
+1141
+],
+[
+"Mira Road",
+1146
+],
+[
+"Bhayandar",
+1153
+]
+]
+},
+{
+"page": 4,
+"number": "94113",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"P*"
+],
+"stops": [
+[
+"CHURCHGATE",
+1102
+],
+[
+"Marine Lines",
+1105
+],
+[
+"Charni Road",
+1107
+],
+[
+"Grant Road",
+1110
+],
+[
+"M'BAI CENTRAL (L)",
+1112
+],
+[
+"DADAR",
+1119
+],
+[
+"BANDRA",
+1125
+],
+[
+"ANDHERI",
+1134
+],
+[
+"Dahisar",
+1152
+],
+[
+"Mira Road",
+1157
+],
+[
+"Bhayandar",
+1162
+],
+[
+"Naigaon",
+1168
+],
+[
+"Vasai Road",
+1173
+],
+[
+"Nallasopara",
+1179
+],
+[
+"VIRAR",
+1186
+]
+]
+},
+{
+"page": 4,
+"number": "94115",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1108
+],
+[
+"Marine Lines",
+1111
+],
+[
+"Charni Road",
+1113
+],
+[
+"Grant Road",
+1116
+],
+[
+"M'BAI CENTRAL (L)",
+1118
+],
+[
+"DADAR",
+1125
+],
+[
+"BANDRA",
+1131
+],
+[
+"ANDHERI",
+1140
+],
+[
+"BORIVALI",
+1156
+],
+[
+"Dahisar",
+1161
+],
+[
+"Mira Road",
+1166
+],
+[
+"Bhayandar",
+1171
+],
+[
+"Naigaon",
+1176
+],
+[
+"Vasai Road",
+1181
+],
+[
+"Nallasopara",
+1186
+],
+[
+"VIRAR",
+1196
+]
+]
+},
+{
+"page": 4,
+"number": "94117",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1118
+],
+[
+"Marine Lines",
+1121
+],
+[
+"Charni Road",
+1123
+],
+[
+"Grant Road",
+1126
+],
+[
+"M'BAI CENTRAL (L)",
+1128
+],
+[
+"Mahalakshmi",
+1131
+],
+[
+"Lower Parel",
+1134
+],
+[
+"Prabhadevi",
+1137
+],
+[
+"DADAR",
+1139
+],
+[
+"Matunga Road",
+1141
+],
+[
+"Mahim Jn.",
+1144
+],
+[
+"BANDRA",
+1148
+],
+[
+"Khar Road",
+1152
+],
+[
+"Santa Cruz",
+1156
+],
+[
+"Vile Parle",
+1160
+],
+[
+"ANDHERI",
+1165
+],
+[
+"Jogeshwari",
+1169
+],
+[
+"Ram Mandir",
+1172
+],
+[
+"Goregaon",
+1174
+],
+[
+"Malad",
+1178
+],
+[
+"Kandivli",
+1181
+],
+[
+"BORIVALI",
+1187
+],
+[
+"Dahisar",
+1191
+],
+[
+"Mira Road",
+1196
+],
+[
+"Bhayandar",
+1203
+]
+]
+},
+{
+"page": 4,
+"number": "94119",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1140
+],
+[
+"Marine Lines",
+1143
+],
+[
+"Charni Road",
+1145
+],
+[
+"Grant Road",
+1148
+],
+[
+"M'BAI CENTRAL (L)",
+1150
+],
+[
+"DADAR",
+1158
+],
+[
+"BANDRA",
+1163
+],
+[
+"ANDHERI",
+1171
+],
+[
+"BORIVALI",
+1184
+],
+[
+"Dahisar",
+1189
+],
+[
+"Mira Road",
+1194
+],
+[
+"Bhayandar",
+1199
+],
+[
+"Naigaon",
+1205
+],
+[
+"Vasai Road",
+1210
+],
+[
+"Nallasopara",
+1215
+],
+[
+"VIRAR",
+1222
+]
+]
+},
+{
+"page": 4,
+"number": "94121",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"DADAR",
+1178
+],
+[
+"BANDRA",
+1185
+],
+[
+"ANDHERI",
+1194
+],
+[
+"BORIVALI",
+1212
+],
+[
+"Dahisar",
+1216
+],
+[
+"Mira Road",
+1221
+],
+[
+"Bhayandar",
+1227
+]
+]
+},
+{
+"page": 4,
+"number": "94123",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"20;02"
+],
+"stops": [
+[
+"BANDRA",
+1192
+],
+[
+"Khar Road",
+1196
+],
+[
+"Santa Cruz",
+1199
+],
+[
+"ANDHERI",
+1207
+],
+[
+"Jogeshwari",
+1210
+],
+[
+"Ram Mandir",
+1213
+],
+[
+"Goregaon",
+1215
+],
+[
+"Malad",
+1220
+],
+[
+"Kandivli",
+1223
+],
+[
+"BORIVALI",
+1228
+],
+[
+"Dahisar",
+1233
+],
+[
+"Mira Road",
+1238
+],
+[
+"Bhayandar",
+1243
+]
+]
+},
+{
+"page": 4,
+"number": "94125",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1165
+],
+[
+"Marine Lines",
+1168
+],
+[
+"Charni Road",
+1170
+],
+[
+"Grant Road",
+1173
+],
+[
+"M'BAI CENTRAL (L)",
+1175
+],
+[
+"DADAR",
+1182
+],
+[
+"BANDRA",
+1188
+],
+[
+"ANDHERI",
+1197
+],
+[
+"Jogeshwari",
+1201
+],
+[
+"Goregaon",
+1206
+],
+[
+"Malad",
+1210
+],
+[
+"Kandivli",
+1213
+],
+[
+"BORIVALI",
+1219
+]
+]
+},
+{
+"page": 4,
+"number": "94127",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1183
+],
+[
+"Marine Lines",
+1186
+],
+[
+"Charni Road",
+1188
+],
+[
+"Grant Road",
+1191
+],
+[
+"M'BAI CENTRAL (L)",
+1193
+],
+[
+"DADAR",
+1201
+],
+[
+"BANDRA",
+1206
+],
+[
+"ANDHERI",
+1215
+],
+[
+"BORIVALI",
+1232
+],
+[
+"Dahisar",
+1236
+],
+[
+"Mira Road",
+1241
+],
+[
+"Bhayandar",
+1246
+],
+[
+"Naigaon",
+1252
+],
+[
+"Vasai Road",
+1257
+],
+[
+"Nallasopara",
+1262
+],
+[
+"VIRAR",
+1269
+]
+]
+},
+{
+"page": 4,
+"number": "94129",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1198
+],
+[
+"Marine Lines",
+1201
+],
+[
+"Charni Road",
+1203
+],
+[
+"Grant Road",
+1206
+],
+[
+"M'BAI CENTRAL (L)",
+1208
+],
+[
+"DADAR",
+1215
+],
+[
+"BANDRA",
+1221
+],
+[
+"ANDHERI",
+1231
+],
+[
+"BORIVALI",
+1245
+],
+[
+"Dahisar",
+1249
+],
+[
+"Mira Road",
+1254
+],
+[
+"Bhayandar",
+1259
+],
+[
+"Naigaon",
+1265
+],
+[
+"Vasai Road",
+1270
+],
+[
+"Nallasopara",
+1275
+],
+[
+"VIRAR",
+1281
+]
+]
+},
+{
+"page": 4,
+"number": "94131",
+"head": [
+"GMN",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1204
+],
+[
+"Marine Lines",
+1207
+],
+[
+"Charni Road",
+1209
+],
+[
+"Grant Road",
+1212
+],
+[
+"M'BAI CENTRAL (L)",
+1214
+],
+[
+"Mahalakshmi",
+1217
+],
+[
+"Lower Parel",
+1220
+],
+[
+"Prabhadevi",
+1223
+],
+[
+"DADAR",
+1225
+],
+[
+"Matunga Road",
+1227
+],
+[
+"Mahim Jn.",
+1230
+],
+[
+"BANDRA",
+1234
+],
+[
+"Khar Road",
+1237
+],
+[
+"Santa Cruz",
+1240
+],
+[
+"Vile Parle",
+1243
+],
+[
+"ANDHERI",
+1250
+],
+[
+"Jogeshwari",
+1254
+],
+[
+"Ram Mandir",
+1257
+],
+[
+"Goregaon",
+1262
+]
+]
+},
+{
+"page": 4,
+"number": "94133",
+"head": [
+"NSP",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1227
+],
+[
+"Marine Lines",
+1230
+],
+[
+"Charni Road",
+1232
+],
+[
+"Grant Road",
+1235
+],
+[
+"M'BAI CENTRAL (L)",
+1237
+],
+[
+"DADAR",
+1244
+],
+[
+"BANDRA",
+1249
+],
+[
+"ANDHERI",
+1258
+],
+[
+"BORIVALI",
+1274
+],
+[
+"Dahisar",
+1279
+],
+[
+"Mira Road",
+1284
+],
+[
+"Bhayandar",
+1289
+],
+[
+"Naigaon",
+1294
+],
+[
+"Vasai Road",
+1299
+],
+[
+"Nallasopara",
+1305
+]
+]
+}
+]
+},
+{
+"page": 5,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"NON AC",
+"ON SAT & SUN"
+],
+"trains": [
+{
+"page": 5,
+"number": "94135",
+"head": [
+"BSR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"ANDHERI",
+1268
+],
+[
+"Jogeshwari",
+1272
+],
+[
+"Ram Mandir",
+1275
+],
+[
+"Goregaon",
+1277
+],
+[
+"Malad",
+1281
+],
+[
+"Kandivli",
+1284
+],
+[
+"BORIVALI",
+1290
+],
+[
+"Dahisar",
+1294
+],
+[
+"Mira Road",
+1299
+],
+[
+"Bhayandar",
+1305
+],
+[
+"Naigaon",
+1311
+],
+[
+"Vasai Road",
+1318
+]
+]
+},
+{
+"page": 5,
+"number": "94137",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"DADAR",
+1279
+],
+[
+"BANDRA",
+1286
+],
+[
+"ANDHERI",
+1295
+],
+[
+"BORIVALI",
+1312
+],
+[
+"Dahisar",
+1318
+],
+[
+"Mira Road",
+1323
+],
+[
+"Bhayandar",
+1328
+],
+[
+"Naigaon",
+1334
+],
+[
+"Vasai Road",
+1340
+],
+[
+"Nallasopara",
+1345
+],
+[
+"VIRAR",
+1352
+]
+]
+},
+{
+"page": 5,
+"number": "94139",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1283
+],
+[
+"Marine Lines",
+1286
+],
+[
+"Charni Road",
+1288
+],
+[
+"Grant Road",
+1291
+],
+[
+"M'BAI CENTRAL (L)",
+1293
+],
+[
+"Mahalakshmi",
+1296
+],
+[
+"Lower Parel",
+1299
+],
+[
+"Prabhadevi",
+1302
+],
+[
+"DADAR",
+1304
+],
+[
+"Matunga Road",
+1306
+],
+[
+"Mahim Jn.",
+1309
+],
+[
+"BANDRA",
+1313
+],
+[
+"Khar Road",
+1316
+],
+[
+"Santa Cruz",
+1318
+],
+[
+"Vile Parle",
+1321
+],
+[
+"ANDHERI",
+1327
+],
+[
+"Jogeshwari",
+1330
+],
+[
+"Ram Mandir",
+1333
+],
+[
+"Goregaon",
+1335
+],
+[
+"Malad",
+1339
+],
+[
+"Kandivli",
+1342
+],
+[
+"BORIVALI",
+1348
+],
+[
+"Dahisar",
+1352
+],
+[
+"Mira Road",
+1357
+],
+[
+"Bhayandar",
+1363
+]
+]
+},
+{
+"page": 5,
+"number": "94141",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1299
+],
+[
+"Marine Lines",
+1302
+],
+[
+"Charni Road",
+1304
+],
+[
+"Grant Road",
+1307
+],
+[
+"M'BAI CENTRAL (L)",
+1309
+],
+[
+"Mahalakshmi",
+1312
+],
+[
+"Lower Parel",
+1315
+],
+[
+"Prabhadevi",
+1318
+],
+[
+"DADAR",
+1320
+],
+[
+"Matunga Road",
+1322
+],
+[
+"Mahim Jn.",
+1325
+],
+[
+"BANDRA",
+1329
+],
+[
+"Khar Road",
+1332
+],
+[
+"Santa Cruz",
+1334
+],
+[
+"Vile Parle",
+1337
+],
+[
+"ANDHERI",
+1343
+],
+[
+"Jogeshwari",
+1347
+],
+[
+"Ram Mandir",
+1350
+],
+[
+"Goregaon",
+1352
+],
+[
+"Malad",
+1356
+],
+[
+"Kandivli",
+1359
+],
+[
+"BORIVALI",
+1366
+]
+]
+},
+{
+"page": 5,
+"number": "94143",
+"head": [
+"MDD",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1311
+],
+[
+"Marine Lines",
+1314
+],
+[
+"Charni Road",
+1316
+],
+[
+"Grant Road",
+1319
+],
+[
+"M'BAI CENTRAL (L)",
+1321
+],
+[
+"DADAR",
+1328
+],
+[
+"BANDRA",
+1334
+],
+[
+"ANDHERI",
+1342
+],
+[
+"Malad",
+1354
+]
+]
+},
+{
+"page": 5,
+"number": "94145",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+1317
+],
+[
+"Marine Lines",
+1320
+],
+[
+"Charni Road",
+1322
+],
+[
+"Grant Road",
+1325
+],
+[
+"M'BAI CENTRAL (L)",
+1327
+],
+[
+"DADAR",
+1334
+],
+[
+"BANDRA",
+1340
+],
+[
+"ANDHERI",
+1349
+],
+[
+"BORIVALI",
+1365
+],
+[
+"Dahisar",
+1370
+],
+[
+"Mira Road",
+1375
+],
+[
+"Bhayandar",
+1380
+],
+[
+"Naigaon",
+1386
+],
+[
+"Vasai Road",
+1391
+],
+[
+"Nallasopara",
+1396
+],
+[
+"VIRAR",
+1402
+]
+]
+},
+{
+"page": 5,
+"number": "94147",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
+],
+"stops": [
+[
+"BORIVALI",
+1399
+],
+[
+"Dahisar",
+1404
+],
+[
+"Mira Road",
+1409
+],
+[
+"Bhayandar",
+1414
+],
+[
+"Naigaon",
+1420
+],
+[
+"Vasai Road",
+1425
+],
+[
+"Nallasopara",
+1430
+],
+[
+"VIRAR",
+1436
+]
+]
+},
+{
+"page": 5,
+"number": "94149",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"ANDHERI",
+1435
+],
+[
+"BORIVALI",
+1450
+],
+[
+"Dahisar",
+1453
+],
+[
+"Mira Road",
+1458
+],
+[
+"Bhayandar",
+1465
+]
+]
+},
+{
+"page": 5,
+"number": "94151",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+13
+],
+[
+"Marine Lines",
+16
+],
+[
+"Charni Road",
+18
+],
+[
+"Grant Road",
+21
+],
+[
+"M'BAI CENTRAL (L)",
+23
+],
+[
+"Mahalakshmi",
+26
+],
+[
+"Lower Parel",
+29
+],
+[
+"Prabhadevi",
+32
+],
+[
+"DADAR",
+34
+],
+[
+"Matunga Road",
+36
+],
+[
+"Mahim Jn.",
+39
+],
+[
+"BANDRA",
+44
+],
+[
+"Khar Road",
+47
+],
+[
+"Santa Cruz",
+49
+],
+[
+"Vile Parle",
+52
+],
+[
+"ANDHERI",
+57
+],
+[
+"Jogeshwari",
+60
+],
+[
+"Ram Mandir",
+63
+],
+[
+"Goregaon",
+65
+],
+[
+"Malad",
+69
+],
+[
+"Kandivli",
+72
+],
+[
+"BORIVALI",
+78
+],
+[
+"Dahisar",
+82
+],
+[
+"Mira Road",
+87
+],
+[
+"Bhayandar",
+93
+]
+]
+}
+]
+}
+]
+}

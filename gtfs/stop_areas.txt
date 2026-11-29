@@ -9,6 +9,7 @@ area_BA,BA
 area_BEPR,BEPR
 area_BMDR,BMDR
 area_BND,BND
+area_BOR,BOR
 area_BSR,BSR
 area_BUD,BUD
 area_BVI,BVI
@@ -32,6 +33,7 @@ area_DIVA,DIVA
 area_DKRD,DKRD
 area_DLV,DLV
 area_DR,DR
+area_DRD,DRD
 area_DRGI,DRGI
 area_GC,GC
 area_GMN,GMN
@@ -51,6 +53,7 @@ area_KHPI,KHPI
 area_KILE,KILE
 area_KJRD,KJRD
 area_KJT,KJT
+area_KLV,KLV
 area_KLVA,KLVA
 area_KLY,KLY
 area_KNDS,KNDS
@@ -82,11 +85,13 @@ area_OMB,OMB
 area_PBHD,PBHD
 area_PDI,PDI
 area_PL,PL
+area_PLG,PLG
 area_PNVL,PNVL
 area_PR,PR
 area_RABE,RABE
 area_RMAR,RMAR
 area_RRD,RRD
+area_SAH,SAH
 area_SEMK,SEMK
 area_SHAD,SHAD
 area_SHLU,SHLU
@@ -104,13 +109,16 @@ area_TNA,TNA
 area_TRGR,TRGR
 area_TUH,TUH
 area_ULNR,ULNR
+area_UOI,UOI
 area_URAN,URAN
 area_VDLR,VDLR
 area_VGI,VGI
+area_VGN,VGN
 area_VK,VK
 area_VLDI,VLDI
 area_VLP,VLP
 area_VR,VR
 area_VSD,VSD
 area_VSH,VSH
+area_VTN,VTN
 area_VVH,VVH

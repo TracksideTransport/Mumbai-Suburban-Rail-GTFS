@@ -9,6 +9,7 @@ area_BA,Bandra
 area_BEPR,CBD Belapur
 area_BMDR,Bamandongri
 area_BND,Bhandup
+area_BOR,Boisar
 area_BSR,Vasai Road
 area_BUD,Badlapur
 area_BVI,Borivali
@@ -32,6 +33,7 @@ area_DIVA,Diva Junction
 area_DKRD,Dockyard Road
 area_DLV,Dolavli
 area_DR,Dadar
+area_DRD,Dahanu Road
 area_DRGI,Dronagiri
 area_GC,Ghatkopar
 area_GMN,Goregaon
@@ -51,6 +53,7 @@ area_KHPI,Khopoli
 area_KILE,Kandivli
 area_KJRD,Kanjur Marg
 area_KJT,Karjat
+area_KLV,Kelve Road
 area_KLVA,Kalwa
 area_KLY,Kelavli
 area_KNDS,Khandeshwar
@@ -82,11 +85,13 @@ area_OMB,Umbermali
 area_PBHD,Prabhadevi
 area_PDI,Palasdhari
 area_PL,Lower Parel
+area_PLG,Palghar
 area_PNVL,Panvel
 area_PR,Parel
 area_RABE,Rabale
 area_RMAR,Ram Mandir
 area_RRD,Reay Road
+area_SAH,Saphale
 area_SEMK,Shematikhar
 area_SHAD,Shahad
 area_SHLU,Shelu
@@ -104,13 +109,16 @@ area_TNA,Thane
 area_TRGR,Targhar
 area_TUH,Turbhe
 area_ULNR,Ulhasnagar
+area_UOI,Umroli
 area_URAN,Uran
 area_VDLR,Wadala Road
 area_VGI,Vangani
+area_VGN,Vangaon
 area_VK,Vikhroli
 area_VLDI,Vithalwadi
 area_VLP,Vile Parle
 area_VR,Virar
 area_VSD,Vasind
 area_VSH,Vashi
+area_VTN,Vaitarna
 area_VVH,Vidyavihar

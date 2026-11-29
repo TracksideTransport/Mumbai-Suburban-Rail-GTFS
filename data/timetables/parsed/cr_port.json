@@ -1,6 +1,6 @@
 {
 "source": "cr_port",
-"file": "1770378300167-PORT LINE PTT WEF 15.12.2025.pdf",
+"file": "1781160975368-PORT LINE PTT WEF 15.12.2025.pdf",
 "tables": [
 {
 "page": 0,
@@ -15,6 +15,8 @@
 "number": "99701",
 "head": [
 "UBR",
+"1",
+"UNU",
 "1"
 ],
 "notes": [],
@@ -60,10 +62,7 @@
 {
 "page": 0,
 "number": "99601",
-"head": [
-"UNU",
-"1"
-],
+"head": [],
 "notes": [],
 "stops": [
 [
@@ -113,6 +112,8 @@
 "number": "99703",
 "head": [
 "UBR",
+"3",
+"UNU",
 "3"
 ],
 "notes": [],
@@ -158,10 +159,7 @@
 {
 "page": 0,
 "number": "99603",
-"head": [
-"UNU",
-"3"
-],
+"head": [],
 "notes": [],
 "stops": [
 [
@@ -1251,6 +1249,8 @@
 "number": "99702",
 "head": [
 "UBR",
+"2",
+"UNU",
 "2"
 ],
 "notes": [],
@@ -1296,10 +1296,7 @@
 {
 "page": 0,
 "number": "99602",
-"head": [
-"UNU",
-"2"
-],
+"head": [],
 "notes": [],
 "stops": [
 [

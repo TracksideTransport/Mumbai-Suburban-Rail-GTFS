@@ -3,7 +3,7 @@
 > **UNOFFICIAL.** Fares are computed from the official Railway Board tariff; they are not an official fare list.
 > Confirm at the booking office, an ATVM or the UTS app before travelling.
 
-The feed prices **every pair of the 115 stations it serves** (13092 directed pairs; pairs over 150 km, where the
+The feed prices **every pair of the 123 stations it serves** (14694 directed pairs; pairs over 150 km, where the
 transcribed tariff ends, are left out) for single journeys in second class, first class and AC local. Fare amounts are
 what the tariff charges for the pair's chargeable distance; the only estimated input is the **chargeable distance**.
 
@@ -44,7 +44,7 @@ Published pair fares (`data/fares/published_fares.csv`, 41 rows: Churchgate char
 Among the scale / offset / rounding variants tried (scale 0.98–1.03, offset −0.5 to +0.5 km, ceil / round / floor), this one was chosen
 because it reproduces all published pair fares and has the best agreement with the reference distances.
 
-**Slab edges.** 3930 of 13092 pairs are flagged `near_slab_edge` in `data/fares/pair_fares.csv`: one km more or less would change the fare in the
+**Slab edges.** 4430 of 14694 pairs are flagged `near_slab_edge` in `data/fares/pair_fares.csv`: one km more or less would change the fare in the
 listed classes. Those fares are the best estimate but may differ from the ticket by one slab.
 
 ## 3. CIDCO surcharge (Navi Mumbai)
@@ -67,11 +67,11 @@ combination was checked on the published 2026 fares `CSMT`–`PNVL` (₹20 / ₹
 
 | CIDCO case | pairs |
 |---|---|
-| A (across creek to Vashi–Belapur) | 1116 |
-| B (across creek beyond Belapur) | 1232 |
+| A (across creek to Vashi–Belapur) | 1276 |
+| B (across creek beyond Belapur) | 1394 |
 | C (within Navi Mumbai) | 506 |
-| T (across Thane creek, Trans-Harbour) | 1884 |
-| none | 8354 |
+| T (across Thane creek, Trans-Harbour) | 1916 |
+| none | 9602 |
 
 ## 4. In the GTFS
 

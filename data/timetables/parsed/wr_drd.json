@@ -1,0 +1,2819 @@
+{
+"source": "wr_drd",
+"file": "1788159851897-DAHANU ROAD SERVICES PTT W.E.F. 01.09.2026.pdf",
+"tables": [
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"W.E.F 01.09.2026"
+],
+"trains": [
+{
+"page": 0,
+"number": "93001",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+290
+],
+[
+"VAITARNA",
+301
+],
+[
+"SAPHALE",
+309
+],
+[
+"KELVE ROAD",
+316
+],
+[
+"PALGHAR",
+332
+],
+[
+"UMROLI",
+338
+],
+[
+"BOISAR",
+344
+],
+[
+"VANGAON",
+352
+],
+[
+"DAHANU ROAD",
+375
+]
+]
+},
+{
+"page": 0,
+"number": "93201",
+"head": [
+"VR-DRD",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+335
+],
+[
+"VAITARNA",
+346
+],
+[
+"SAPHALE",
+354
+],
+[
+"KELVE ROAD",
+360
+],
+[
+"PALGHAR",
+368
+],
+[
+"UMROLI",
+375
+],
+[
+"BOISAR",
+381
+],
+[
+"VANGAON",
+388
+],
+[
+"DAHANU ROAD",
+410
+]
+]
+},
+{
+"page": 0,
+"number": "93005",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+303
+],
+[
+"MARINE LINES",
+306
+],
+[
+"CHARNI ROAD",
+308
+],
+[
+"GRANT ROAD",
+311
+],
+[
+"MUM'AI CENTRAL(L)",
+313
+],
+[
+"DADAR",
+320
+],
+[
+"BANDRA",
+327
+],
+[
+"ANDHERI",
+336
+],
+[
+"BORIVALI",
+349
+],
+[
+"BHAYANDER",
+358
+],
+[
+"VASAI ROAD",
+365
+],
+[
+"VIRAR",
+375
+],
+[
+"VAITARNA",
+385
+],
+[
+"SAPHALE",
+393
+],
+[
+"KELVE ROAD",
+400
+],
+[
+"PALGHAR",
+416
+],
+[
+"UMROLI",
+422
+],
+[
+"BOISAR",
+428
+],
+[
+"VANGAON",
+437
+],
+[
+"DAHANU ROAD",
+458
+]
+]
+},
+{
+"page": 0,
+"number": "93007",
+"head": [
+"CCG-DRD",
+"CCG-DRD",
+"CCG-DRD",
+"CCG-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+352
+],
+[
+"MARINE LINES",
+355
+],
+[
+"CHARNI ROAD",
+357
+],
+[
+"GRANT ROAD",
+360
+],
+[
+"MUM'AI CENTRAL(L)",
+365
+],
+[
+"DADAR",
+373
+],
+[
+"BANDRA",
+378
+],
+[
+"ANDHERI",
+386
+],
+[
+"BORIVALI",
+399
+],
+[
+"BHAYANDER",
+407
+],
+[
+"VASAI ROAD",
+414
+],
+[
+"VIRAR",
+424
+],
+[
+"VAITARNA",
+434
+],
+[
+"SAPHALE",
+442
+],
+[
+"KELVE ROAD",
+449
+],
+[
+"PALGHAR",
+464
+],
+[
+"UMROLI",
+470
+],
+[
+"BOISAR",
+476
+],
+[
+"VANGAON",
+484
+],
+[
+"DAHANU ROAD",
+505
+]
+]
+},
+{
+"page": 0,
+"number": "93009",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+431
+],
+[
+"MARINE LINES",
+434
+],
+[
+"CHARNI ROAD",
+436
+],
+[
+"GRANT ROAD",
+439
+],
+[
+"MUM'AI CENTRAL(L)",
+442
+],
+[
+"DADAR",
+449
+],
+[
+"BANDRA",
+455
+],
+[
+"ANDHERI",
+465
+],
+[
+"BORIVALI",
+478
+],
+[
+"BHAYANDER",
+488
+],
+[
+"VASAI ROAD",
+498
+],
+[
+"VIRAR",
+509
+],
+[
+"VAITARNA",
+521
+],
+[
+"SAPHALE",
+529
+],
+[
+"KELVE ROAD",
+535
+],
+[
+"PALGHAR",
+543
+],
+[
+"UMROLI",
+550
+],
+[
+"BOISAR",
+556
+],
+[
+"VANGAON",
+564
+],
+[
+"DAHANU ROAD",
+590
+]
+]
+},
+{
+"page": 0,
+"number": "93011",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+462
+],
+[
+"MARINE LINES",
+465
+],
+[
+"CHARNI ROAD",
+467
+],
+[
+"GRANT ROAD",
+470
+],
+[
+"MUM'AI CENTRAL(L)",
+472
+],
+[
+"DADAR",
+479
+],
+[
+"BANDRA",
+484
+],
+[
+"ANDHERI",
+492
+],
+[
+"BORIVALI",
+505
+],
+[
+"BHAYANDER",
+519
+],
+[
+"VASAI ROAD",
+529
+],
+[
+"VIRAR",
+541
+],
+[
+"VAITARNA",
+550
+],
+[
+"SAPHALE",
+558
+],
+[
+"KELVE ROAD",
+564
+],
+[
+"PALGHAR",
+572
+],
+[
+"UMROLI",
+578
+],
+[
+"BOISAR",
+584
+],
+[
+"VANGAON",
+592
+],
+[
+"DAHANU ROAD",
+615
+]
+]
+},
+{
+"page": 0,
+"number": "93013",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+570
+],
+[
+"VAITARNA",
+581
+],
+[
+"SAPHALE",
+589
+],
+[
+"KELVE ROAD",
+596
+],
+[
+"PALGHAR",
+612
+],
+[
+"UMROLI",
+618
+],
+[
+"BOISAR",
+624
+],
+[
+"VANGAON",
+632
+],
+[
+"DAHANU ROAD",
+650
+]
+]
+},
+{
+"page": 0,
+"number": "93015",
+"head": [
+"CCG-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+529
+],
+[
+"MARINE LINES",
+532
+],
+[
+"CHARNI ROAD",
+534
+],
+[
+"GRANT ROAD",
+537
+],
+[
+"MUM'AI CENTRAL(L)",
+539
+],
+[
+"DADAR",
+546
+],
+[
+"BANDRA",
+551
+],
+[
+"ANDHERI",
+559
+],
+[
+"BORIVALI",
+572
+],
+[
+"BHAYANDER",
+586
+],
+[
+"VASAI ROAD",
+597
+],
+[
+"VIRAR",
+607
+],
+[
+"VAITARNA",
+616
+],
+[
+"SAPHALE",
+624
+],
+[
+"KELVE ROAD",
+631
+],
+[
+"PALGHAR",
+640
+],
+[
+"UMROLI",
+646
+],
+[
+"BOISAR",
+652
+],
+[
+"VANGAON",
+660
+],
+[
+"DAHANU ROAD",
+685
+]
+]
+},
+{
+"page": 0,
+"number": "93017",
+"head": [
+"BVI-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"BORIVALI",
+626
+],
+[
+"BHAYANDER",
+641
+],
+[
+"VASAI ROAD",
+653
+],
+[
+"VIRAR",
+665
+],
+[
+"VAITARNA",
+675
+],
+[
+"SAPHALE",
+683
+],
+[
+"KELVE ROAD",
+689
+],
+[
+"PALGHAR",
+697
+],
+[
+"UMROLI",
+703
+],
+[
+"BOISAR",
+711
+],
+[
+"VANGAON",
+720
+],
+[
+"DAHANU ROAD",
+740
+]
+]
+},
+{
+"page": 0,
+"number": "93203",
+"head": [
+"CCG-DRD",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+603
+],
+[
+"MARINE LINES",
+606
+],
+[
+"CHARNI ROAD",
+608
+],
+[
+"GRANT ROAD",
+611
+],
+[
+"MUM'AI CENTRAL(L)",
+613
+],
+[
+"DADAR",
+620
+],
+[
+"BANDRA",
+625
+],
+[
+"ANDHERI",
+633
+],
+[
+"BORIVALI",
+647
+],
+[
+"BHAYANDER",
+661
+],
+[
+"VASAI ROAD",
+673
+],
+[
+"VIRAR",
+685
+],
+[
+"VAITARNA",
+696
+],
+[
+"SAPHALE",
+704
+],
+[
+"KELVE ROAD",
+711
+],
+[
+"PALGHAR",
+719
+],
+[
+"UMROLI",
+725
+],
+[
+"BOISAR",
+731
+],
+[
+"VANGAON",
+739
+],
+[
+"DAHANU ROAD",
+760
+]
+]
+},
+{
+"page": 0,
+"number": "93021",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+720
+],
+[
+"VAITARNA",
+731
+],
+[
+"SAPHALE",
+739
+],
+[
+"KELVE ROAD",
+746
+],
+[
+"PALGHAR",
+760
+],
+[
+"UMROLI",
+766
+],
+[
+"BOISAR",
+774
+],
+[
+"VANGAON",
+796
+],
+[
+"DAHANU ROAD",
+814
+]
+]
+},
+{
+"page": 0,
+"number": "93023",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+740
+],
+[
+"VAITARNA",
+750
+],
+[
+"SAPHALE",
+758
+],
+[
+"KELVE ROAD",
+764
+],
+[
+"PALGHAR",
+786
+],
+[
+"UMROLI",
+792
+],
+[
+"BOISAR",
+799
+],
+[
+"VANGAON",
+813
+],
+[
+"DAHANU ROAD",
+829
+]
+]
+},
+{
+"page": 0,
+"number": "93025",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+800
+],
+[
+"VAITARNA",
+811
+],
+[
+"SAPHALE",
+818
+],
+[
+"KELVE ROAD",
+824
+],
+[
+"PALGHAR",
+832
+],
+[
+"UMROLI",
+837
+],
+[
+"BOISAR",
+843
+],
+[
+"VANGAON",
+851
+],
+[
+"DAHANU ROAD",
+866
+]
+]
+},
+{
+"page": 0,
+"number": "93205",
+"head": [
+"VR-DRD",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+900
+],
+[
+"VAITARNA",
+911
+],
+[
+"SAPHALE",
+919
+],
+[
+"KELVE ROAD",
+925
+],
+[
+"PALGHAR",
+933
+],
+[
+"UMROLI",
+939
+],
+[
+"BOISAR",
+957
+],
+[
+"VANGAON",
+965
+],
+[
+"DAHANU ROAD",
+980
+]
+]
+},
+{
+"page": 0,
+"number": "93029",
+"head": [
+"CCG-DRD",
+"CCG-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+945
+],
+[
+"VAITARNA",
+957
+],
+[
+"SAPHALE",
+965
+],
+[
+"KELVE ROAD",
+971
+],
+[
+"PALGHAR",
+979
+],
+[
+"UMROLI",
+985
+],
+[
+"BOISAR",
+992
+],
+[
+"VANGAON",
+1012
+],
+[
+"DAHANU ROAD",
+1028
+]
+]
+},
+{
+"page": 0,
+"number": "93031",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+918
+],
+[
+"MARINE LINES",
+921
+],
+[
+"CHARNI ROAD",
+923
+],
+[
+"GRANT ROAD",
+926
+],
+[
+"MUM'AI CENTRAL(L)",
+928
+],
+[
+"DADAR",
+935
+],
+[
+"BANDRA",
+940
+],
+[
+"ANDHERI",
+948
+],
+[
+"BORIVALI",
+963
+],
+[
+"BHAYANDER",
+972
+],
+[
+"VASAI ROAD",
+981
+],
+[
+"VIRAR",
+989
+],
+[
+"VAITARNA",
+999
+],
+[
+"SAPHALE",
+1007
+],
+[
+"KELVE ROAD",
+1015
+],
+[
+"PALGHAR",
+1038
+],
+[
+"UMROLI",
+1044
+],
+[
+"BOISAR",
+1050
+],
+[
+"VANGAON",
+1058
+],
+[
+"DAHANU ROAD",
+1080
+]
+]
+},
+{
+"page": 0,
+"number": "93033",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+1098
+],
+[
+"VAITARNA",
+1108
+],
+[
+"SAPHALE",
+1115
+],
+[
+"KELVE ROAD",
+1121
+],
+[
+"PALGHAR",
+1135
+],
+[
+"UMROLI",
+1141
+],
+[
+"BOISAR",
+1147
+],
+[
+"VANGAON",
+1155
+],
+[
+"DAHANU ROAD",
+1170
+]
+]
+},
+{
+"page": 0,
+"number": "93035",
+"head": [
+"DDR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DADAR",
+1080
+],
+[
+"BANDRA",
+1086
+],
+[
+"ANDHERI",
+1094
+],
+[
+"BORIVALI",
+1108
+],
+[
+"DAHISAR",
+1114
+],
+[
+"MIRA ROAD",
+1118
+],
+[
+"BHAYANDER",
+1123
+],
+[
+"NAIGAON",
+1129
+],
+[
+"VASAI ROAD",
+1135
+],
+[
+"NALLASOPARA",
+1141
+],
+[
+"VIRAR",
+1147
+],
+[
+"VAITARNA",
+1157
+],
+[
+"SAPHALE",
+1165
+],
+[
+"KELVE ROAD",
+1171
+],
+[
+"PALGHAR",
+1179
+],
+[
+"UMROLI",
+1185
+],
+[
+"BOISAR",
+1191
+],
+[
+"VANGAON",
+1200
+],
+[
+"DAHANU ROAD",
+1220
+]
+]
+},
+{
+"page": 0,
+"number": "93037",
+"head": [
+"VR-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+1230
+],
+[
+"VAITARNA",
+1241
+],
+[
+"SAPHALE",
+1249
+],
+[
+"KELVE ROAD",
+1255
+],
+[
+"PALGHAR",
+1278
+],
+[
+"UMROLI",
+1284
+],
+[
+"BOISAR",
+1290
+],
+[
+"VANGAON",
+1298
+],
+[
+"DAHANU ROAD",
+1315
+]
+]
+},
+{
+"page": 0,
+"number": "93207",
+"head": [
+"VR-DRD",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"VIRAR",
+1265
+],
+[
+"VAITARNA",
+1276
+],
+[
+"SAPHALE",
+1284
+],
+[
+"KELVE ROAD",
+1291
+],
+[
+"PALGHAR",
+1300
+],
+[
+"UMROLI",
+1306
+],
+[
+"BOISAR",
+1313
+],
+[
+"VANGAON",
+1321
+],
+[
+"DAHANU ROAD",
+1336
+]
+]
+},
+{
+"page": 0,
+"number": "93041",
+"head": [
+"CCG-DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHUCHGATE",
+1220
+],
+[
+"MARINE LINES",
+1223
+],
+[
+"CHARNI ROAD",
+1225
+],
+[
+"GRANT ROAD",
+1228
+],
+[
+"MUM'AI CENTRAL(L)",
+1230
+],
+[
+"DADAR",
+1237
+],
+[
+"BANDRA",
+1242
+],
+[
+"ANDHERI",
+1251
+],
+[
+"BORIVALI",
+1266
+],
+[
+"BHAYANDER",
+1277
+],
+[
+"VASAI ROAD",
+1289
+],
+[
+"VIRAR",
+1301
+],
+[
+"VAITARNA",
+1311
+],
+[
+"SAPHALE",
+1319
+],
+[
+"KELVE ROAD",
+1326
+],
+[
+"PALGHAR",
+1340
+],
+[
+"UMROLI",
+1346
+],
+[
+"BOISAR",
+1353
+],
+[
+"VANGAON",
+1368
+],
+[
+"DAHANU ROAD",
+1385
+]
+]
+}
+]
+},
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "VANGAON 05:52:00 06:28:00 07:17:00 08:04:00 09:24:00 09:52:00 10:32:00 11:00:00 ",
+"footnotes": [],
+"trains": [
+{
+"page": 0,
+"number": "93002",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+275
+],
+[
+"VANGAON",
+290
+],
+[
+"BOISAR",
+304
+],
+[
+"UMROLI",
+310
+],
+[
+"PALGHAR",
+316
+],
+[
+"KEVE ROAD",
+324
+],
+[
+"SAPHALE",
+330
+],
+[
+"VAITARNA",
+337
+],
+[
+"VIRAR",
+347
+],
+[
+"VASAI ROAD",
+357
+],
+[
+"BHAYANDER",
+365
+],
+[
+"BORIVALI",
+378
+],
+[
+"ANDHERI",
+390
+],
+[
+"BANDRA",
+398
+],
+[
+"DADAR",
+404
+],
+[
+"MUMBAI CENTRAL",
+411
+],
+[
+"GRANT ROAD",
+413
+],
+[
+"CHERNI ROAD",
+415
+],
+[
+"MERINE LINE",
+418
+],
+[
+"CHURCHGATE",
+425
+]
+]
+},
+{
+"page": 0,
+"number": "93004",
+"head": [
+"DRD-CCGDRD-CCG",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+352
+],
+[
+"VANGAON",
+366
+],
+[
+"BOISAR",
+374
+],
+[
+"UMROLI",
+380
+],
+[
+"PALGHAR",
+387
+],
+[
+"KEVE ROAD",
+406
+],
+[
+"SAPHALE",
+412
+],
+[
+"VAITARNA",
+420
+],
+[
+"VIRAR",
+430
+],
+[
+"VASAI ROAD",
+438
+],
+[
+"BHAYANDER",
+446
+],
+[
+"BORIVALI",
+454
+],
+[
+"ANDHERI",
+468
+],
+[
+"BANDRA",
+477
+],
+[
+"DADAR",
+483
+],
+[
+"MUMBAI CENTRAL",
+490
+],
+[
+"GRANT ROAD",
+492
+],
+[
+"CHERNI ROAD",
+494
+],
+[
+"MERINE LINE",
+497
+],
+[
+"CHURCHGATE",
+503
+]
+]
+},
+{
+"page": 0,
+"number": "93006",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+420
+],
+[
+"VANGAON",
+434
+],
+[
+"BOISAR",
+442
+],
+[
+"UMROLI",
+448
+],
+[
+"PALGHAR",
+454
+],
+[
+"KEVE ROAD",
+462
+],
+[
+"SAPHALE",
+468
+],
+[
+"VAITARNA",
+475
+],
+[
+"VIRAR",
+490
+]
+]
+},
+{
+"page": 0,
+"number": "93202",
+"head": [
+"DRD-CCG",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+437
+],
+[
+"VANGAON",
+454
+],
+[
+"BOISAR",
+475
+],
+[
+"UMROLI",
+481
+],
+[
+"PALGHAR",
+487
+],
+[
+"KEVE ROAD",
+495
+],
+[
+"SAPHALE",
+501
+],
+[
+"VAITARNA",
+508
+],
+[
+"VIRAR",
+520
+],
+[
+"VASAI ROAD",
+528
+],
+[
+"BHAYANDER",
+535
+],
+[
+"BORIVALI",
+545
+],
+[
+"ANDHERI",
+558
+],
+[
+"BANDRA",
+568
+],
+[
+"DADAR",
+574
+],
+[
+"MUMBAI CENTRAL",
+581
+],
+[
+"GRANT ROAD",
+583
+],
+[
+"CHERNI ROAD",
+585
+],
+[
+"MERINE LINE",
+588
+],
+[
+"CHURCHGATE",
+596
+]
+]
+},
+{
+"page": 0,
+"number": "93010",
+"head": [
+"DRD-BVI",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+515
+],
+[
+"VANGAON",
+530
+],
+[
+"BOISAR",
+538
+],
+[
+"UMROLI",
+544
+],
+[
+"PALGHAR",
+550
+],
+[
+"KEVE ROAD",
+558
+],
+[
+"SAPHALE",
+564
+],
+[
+"VAITARNA",
+574
+],
+[
+"VIRAR",
+589
+],
+[
+"VASAI ROAD",
+599
+],
+[
+"BHAYANDER",
+608
+],
+[
+"BORIVALI",
+621
+]
+]
+},
+{
+"page": 0,
+"number": "93012",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+577
+],
+[
+"VANGAON",
+590
+],
+[
+"BOISAR",
+598
+],
+[
+"UMROLI",
+604
+],
+[
+"PALGHAR",
+610
+],
+[
+"KEVE ROAD",
+620
+],
+[
+"SAPHALE",
+632
+],
+[
+"VAITARNA",
+640
+],
+[
+"VIRAR",
+655
+]
+]
+},
+{
+"page": 0,
+"number": "93014",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+622
+],
+[
+"VANGAON",
+636
+],
+[
+"BOISAR",
+644
+],
+[
+"UMROLI",
+650
+],
+[
+"PALGHAR",
+656
+],
+[
+"KEVE ROAD",
+664
+],
+[
+"SAPHALE",
+670
+],
+[
+"VAITARNA",
+678
+],
+[
+"VIRAR",
+690
+]
+]
+},
+{
+"page": 0,
+"number": "93016",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+635
+],
+[
+"VANGAON",
+649
+],
+[
+"BOISAR",
+657
+],
+[
+"UMROLI",
+663
+],
+[
+"PALGHAR",
+669
+],
+[
+"KEVE ROAD",
+677
+],
+[
+"SAPHALE",
+683
+],
+[
+"VAITARNA",
+690
+],
+[
+"VIRAR",
+705
+]
+]
+},
+{
+"page": 0,
+"number": "93018",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+690
+],
+[
+"VANGAON",
+705
+],
+[
+"BOISAR",
+724
+],
+[
+"UMROLI",
+730
+],
+[
+"PALGHAR",
+736
+],
+[
+"KEVE ROAD",
+744
+],
+[
+"SAPHALE",
+750
+],
+[
+"VAITARNA",
+758
+],
+[
+"VIRAR",
+773
+]
+]
+},
+{
+"page": 0,
+"number": "93020",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+745
+],
+[
+"VANGAON",
+760
+],
+[
+"BOISAR",
+774
+],
+[
+"UMROLI",
+780
+],
+[
+"PALGHAR",
+786
+],
+[
+"KEVE ROAD",
+794
+],
+[
+"SAPHALE",
+800
+],
+[
+"VAITARNA",
+807
+],
+[
+"VIRAR",
+822
+]
+]
+},
+{
+"page": 0,
+"number": "93022",
+"head": [
+"DRD-CCG",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+772
+],
+[
+"VANGAON",
+787
+],
+[
+"BOISAR",
+795
+],
+[
+"UMROLI",
+801
+],
+[
+"PALGHAR",
+807
+],
+[
+"KEVE ROAD",
+815
+],
+[
+"SAPHALE",
+821
+],
+[
+"VAITARNA",
+828
+],
+[
+"VIRAR",
+837
+],
+[
+"VASAI ROAD",
+847
+],
+[
+"BHAYANDER",
+854
+],
+[
+"BORIVALI",
+864
+],
+[
+"ANDHERI",
+876
+],
+[
+"BANDRA",
+885
+],
+[
+"DADAR",
+891
+],
+[
+"MUMBAI CENTRAL",
+898
+],
+[
+"GRANT ROAD",
+900
+],
+[
+"CHERNI ROAD",
+902
+],
+[
+"MERINE LINE",
+905
+],
+[
+"CHURCHGATE",
+909
+]
+]
+},
+{
+"page": 0,
+"number": "93204",
+"head": [
+"DRD-VR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+800
+],
+[
+"VANGAON",
+815
+],
+[
+"BOISAR",
+823
+],
+[
+"UMROLI",
+829
+],
+[
+"PALGHAR",
+835
+],
+[
+"KEVE ROAD",
+843
+],
+[
+"SAPHALE",
+849
+],
+[
+"VAITARNA",
+857
+],
+[
+"VIRAR",
+875
+]
+]
+},
+{
+"page": 0,
+"number": "93026",
+"head": [
+"DRD-CCG",
+"DRD-DDR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+842
+],
+[
+"VANGAON",
+857
+],
+[
+"BOISAR",
+877
+],
+[
+"UMROLI",
+883
+],
+[
+"PALGHAR",
+889
+],
+[
+"KEVE ROAD",
+897
+],
+[
+"SAPHALE",
+903
+],
+[
+"VAITARNA",
+911
+],
+[
+"VIRAR",
+921
+],
+[
+"VASAI ROAD",
+932
+],
+[
+"BHAYANDER",
+940
+],
+[
+"BORIVALI",
+953
+],
+[
+"ANDHERI",
+969
+],
+[
+"BANDRA",
+979
+],
+[
+"DADAR",
+984
+],
+[
+"MUMBAI CENTRAL",
+991
+],
+[
+"GRANT ROAD",
+993
+],
+[
+"CHERNI ROAD",
+995
+],
+[
+"MERINE LINE",
+998
+],
+[
+"CHURCHGATE",
+1003
+]
+]
+},
+{
+"page": 0,
+"number": "93028",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+918
+],
+[
+"VANGAON",
+933
+],
+[
+"BOISAR",
+941
+],
+[
+"UMROLI",
+947
+],
+[
+"PALGHAR",
+956
+],
+[
+"KEVE ROAD",
+975
+],
+[
+"SAPHALE",
+981
+],
+[
+"VAITARNA",
+989
+],
+[
+"VIRAR",
+1000
+],
+[
+"VASAI ROAD",
+1012
+],
+[
+"BHAYANDER",
+1022
+],
+[
+"BORIVALI",
+1033
+],
+[
+"ANDHERI",
+1049
+],
+[
+"BANDRA",
+1059
+],
+[
+"DADAR",
+1066
+]
+]
+},
+{
+"page": 0,
+"number": "93030",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+965
+],
+[
+"VANGAON",
+980
+],
+[
+"BOISAR",
+988
+],
+[
+"UMROLI",
+994
+],
+[
+"PALGHAR",
+1000
+],
+[
+"KEVE ROAD",
+1008
+],
+[
+"SAPHALE",
+1014
+],
+[
+"VAITARNA",
+1022
+],
+[
+"VIRAR",
+1035
+]
+]
+},
+{
+"page": 0,
+"number": "93206",
+"head": [
+"DRD-VR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+1030
+],
+[
+"VANGAON",
+1045
+],
+[
+"BOISAR",
+1053
+],
+[
+"UMROLI",
+1059
+],
+[
+"PALGHAR",
+1065
+],
+[
+"KEVE ROAD",
+1073
+],
+[
+"SAPHALE",
+1079
+],
+[
+"VAITARNA",
+1087
+],
+[
+"VIRAR",
+1108
+]
+]
+},
+{
+"page": 0,
+"number": "93034",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+1065
+],
+[
+"VANGAON",
+1080
+],
+[
+"BOISAR",
+1088
+],
+[
+"UMROLI",
+1094
+],
+[
+"PALGHAR",
+1100
+],
+[
+"KEVE ROAD",
+1108
+],
+[
+"SAPHALE",
+1114
+],
+[
+"VAITARNA",
+1122
+],
+[
+"VIRAR",
+1135
+],
+[
+"VASAI ROAD",
+1149
+],
+[
+"BHAYANDER",
+1157
+],
+[
+"BORIVALI",
+1169
+],
+[
+"ANDHERI",
+1185
+],
+[
+"BANDRA",
+1194
+],
+[
+"DADAR",
+1200
+],
+[
+"MUMBAI CENTRAL",
+1207
+],
+[
+"CHURCHGATE",
+1216
+]
+]
+},
+{
+"page": 0,
+"number": "93036",
+"head": [
+"DRD-CCG",
+"DRD-CCG",
+"DRD-CCG",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+1145
+],
+[
+"VANGAON",
+1159
+],
+[
+"BOISAR",
+1167
+],
+[
+"UMROLI",
+1173
+],
+[
+"PALGHAR",
+1179
+],
+[
+"KEVE ROAD",
+1187
+],
+[
+"SAPHALE",
+1193
+],
+[
+"VAITARNA",
+1202
+],
+[
+"VIRAR",
+1216
+],
+[
+"VASAI ROAD",
+1224
+],
+[
+"BHAYANDER",
+1232
+],
+[
+"BORIVALI",
+1240
+],
+[
+"ANDHERI",
+1253
+],
+[
+"BANDRA",
+1262
+],
+[
+"DADAR",
+1268
+],
+[
+"MUMBAI CENTRAL",
+1275
+],
+[
+"GRANT ROAD",
+1277
+],
+[
+"CHERNI ROAD",
+1279
+],
+[
+"MERINE LINE",
+1282
+],
+[
+"CHURCHGATE",
+1287
+]
+]
+},
+{
+"page": 0,
+"number": "93038",
+"head": [
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+1185
+],
+[
+"VANGAON",
+1202
+],
+[
+"BOISAR",
+1216
+],
+[
+"UMROLI",
+1222
+],
+[
+"PALGHAR",
+1228
+],
+[
+"KEVE ROAD",
+1236
+],
+[
+"SAPHALE",
+1242
+],
+[
+"VAITARNA",
+1250
+],
+[
+"VIRAR",
+1260
+],
+[
+"VASAI ROAD",
+1268
+],
+[
+"BHAYANDER",
+1275
+],
+[
+"BORIVALI",
+1282
+],
+[
+"ANDHERI",
+1295
+],
+[
+"BANDRA",
+1304
+],
+[
+"DADAR",
+1310
+],
+[
+"MUMBAI CENTRAL",
+1317
+],
+[
+"GRANT ROAD",
+1319
+],
+[
+"CHERNI ROAD",
+1321
+],
+[
+"MERINE LINE",
+1324
+],
+[
+"CHURCHGATE",
+1328
+]
+]
+},
+{
+"page": 0,
+"number": "93040",
+"head": [
+"DRD-VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+1245
+],
+[
+"VANGAON",
+1262
+],
+[
+"BOISAR",
+1277
+],
+[
+"UMROLI",
+1283
+],
+[
+"PALGHAR",
+1289
+],
+[
+"KEVE ROAD",
+1297
+],
+[
+"SAPHALE",
+1303
+],
+[
+"VAITARNA",
+1311
+],
+[
+"VIRAR",
+1325
+]
+]
+},
+{
+"page": 0,
+"number": "93208",
+"head": [
+"DRD-VR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DAHANU ROAD",
+1365
+],
+[
+"VANGAON",
+1378
+],
+[
+"BOISAR",
+1385
+],
+[
+"UMROLI",
+1390
+],
+[
+"PALGHAR",
+1395
+],
+[
+"KEVE ROAD",
+1403
+],
+[
+"SAPHALE",
+1409
+],
+[
+"VAITARNA",
+1416
+],
+[
+"VIRAR",
+1430
+]
+]
+}
+]
+}
+]
+}

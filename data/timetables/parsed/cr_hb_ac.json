@@ -1,0 +1,2872 @@
+{
+"source": "cr_hb_ac",
+"file": "1777550442158-HB AC PTT WEF 01.05.2026 (1).pdf",
+"tables": [
+{
+"page": 0,
+"labels_from_ref": false,
+"header_line": "AC SERVICES ON HB LINE W.E.F 01 st MAY 2026",
+"footnotes": [
+"Services marked \"X\" will not run on Sundays/Nominated Holidays",
+"All of the above services running on Sunday/ Nominated Holidays will run",
+"with Non AC rake."
+],
+"trains": [
+{
+"page": 0,
+"number": "98009",
+"head": [
+"SERVICES",
+"PLVD",
+"1",
+"AC",
+"X"
+],
+"notes": [
+"R/O",
+"VVD",
+"2"
+],
+"stops": [
+[
+"Reay Road",
+296
+],
+[
+"Vadala Road",
+306
+],
+[
+"GTB Nagar",
+311
+],
+[
+"Chunabhatti",
+314
+],
+[
+"Kurla",
+317
+],
+[
+"Tilaknagar",
+320
+],
+[
+"Chembur",
+322
+],
+[
+"Govandi",
+325
+],
+[
+"Mankhurd",
+328
+],
+[
+"Vashi",
+337
+],
+[
+"Sanpada",
+339
+],
+[
+"Juinagar",
+342
+],
+[
+"Nerul",
+346
+],
+[
+"Seawoods Darave Karave",
+349
+],
+[
+"Belapur CBD",
+353
+],
+[
+"Kharghar",
+357
+],
+[
+"Mansarovar",
+360
+],
+[
+"Khandeshwar",
+363
+],
+[
+"Panvel",
+368
+]
+]
+},
+{
+"page": 0,
+"number": "98045",
+"head": [
+"ON",
+"HB",
+"PL",
+"39",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+437
+],
+[
+"Masjid",
+440
+],
+[
+"Sandhurst Road",
+443
+],
+[
+"Dockyard Road",
+445
+],
+[
+"Reay Road",
+447
+],
+[
+"Cotton Green",
+449
+],
+[
+"Sewri",
+452
+],
+[
+"Vadala Road",
+455
+],
+[
+"GTB Nagar",
+460
+],
+[
+"Chunabhatti",
+463
+],
+[
+"Kurla",
+466
+],
+[
+"Tilaknagar",
+469
+],
+[
+"Chembur",
+471
+],
+[
+"Govandi",
+474
+],
+[
+"Mankhurd",
+477
+],
+[
+"Vashi",
+486
+],
+[
+"Sanpada",
+488
+],
+[
+"Juinagar",
+491
+],
+[
+"Nerul",
+495
+],
+[
+"Seawoods Darave Karave",
+498
+],
+[
+"Belapur CBD",
+502
+],
+[
+"Kharghar",
+506
+],
+[
+"Mansarovar",
+509
+],
+[
+"Khandeshwar",
+512
+],
+[
+"Panvel",
+517
+]
+]
+},
+{
+"page": 0,
+"number": "98051",
+"head": [
+"LINE",
+"PL",
+"43",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+460
+],
+[
+"Masjid",
+463
+],
+[
+"Sandhurst Road",
+466
+],
+[
+"Dockyard Road",
+468
+],
+[
+"Reay Road",
+470
+],
+[
+"Cotton Green",
+472
+],
+[
+"Sewri",
+475
+],
+[
+"Vadala Road",
+478
+],
+[
+"GTB Nagar",
+483
+],
+[
+"Chunabhatti",
+486
+],
+[
+"Kurla",
+489
+],
+[
+"Tilaknagar",
+492
+],
+[
+"Chembur",
+494
+],
+[
+"Govandi",
+497
+],
+[
+"Mankhurd",
+500
+],
+[
+"Vashi",
+509
+],
+[
+"Sanpada",
+511
+],
+[
+"Juinagar",
+514
+],
+[
+"Nerul",
+518
+],
+[
+"Seawoods Darave Karave",
+521
+],
+[
+"Belapur CBD",
+525
+],
+[
+"Kharghar",
+529
+],
+[
+"Mansarovar",
+532
+],
+[
+"Khandeshwar",
+535
+],
+[
+"Panvel",
+540
+]
+]
+},
+{
+"page": 0,
+"number": "98083",
+"head": [
+"W.E.F",
+"01",
+"st",
+"PL",
+"69",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+610
+],
+[
+"Masjid",
+613
+],
+[
+"Sandhurst Road",
+616
+],
+[
+"Dockyard Road",
+618
+],
+[
+"Reay Road",
+620
+],
+[
+"Cotton Green",
+622
+],
+[
+"Sewri",
+625
+],
+[
+"Vadala Road",
+628
+],
+[
+"GTB Nagar",
+633
+],
+[
+"Chunabhatti",
+636
+],
+[
+"Kurla",
+639
+],
+[
+"Tilaknagar",
+642
+],
+[
+"Chembur",
+644
+],
+[
+"Govandi",
+647
+],
+[
+"Mankhurd",
+650
+],
+[
+"Vashi",
+659
+],
+[
+"Sanpada",
+661
+],
+[
+"Juinagar",
+664
+],
+[
+"Nerul",
+668
+],
+[
+"Seawoods Darave Karave",
+671
+],
+[
+"Belapur CBD",
+675
+],
+[
+"Kharghar",
+679
+],
+[
+"Mansarovar",
+682
+],
+[
+"Khandeshwar",
+685
+],
+[
+"Panvel",
+690
+]
+]
+},
+{
+"page": 0,
+"number": "98089",
+"head": [
+"MAY",
+"PL",
+"73",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+634
+],
+[
+"Masjid",
+637
+],
+[
+"Sandhurst Road",
+640
+],
+[
+"Dockyard Road",
+642
+],
+[
+"Reay Road",
+644
+],
+[
+"Cotton Green",
+646
+],
+[
+"Sewri",
+649
+],
+[
+"Vadala Road",
+652
+],
+[
+"GTB Nagar",
+657
+],
+[
+"Chunabhatti",
+660
+],
+[
+"Kurla",
+663
+],
+[
+"Tilaknagar",
+666
+],
+[
+"Chembur",
+668
+],
+[
+"Govandi",
+671
+],
+[
+"Mankhurd",
+674
+],
+[
+"Vashi",
+683
+],
+[
+"Sanpada",
+685
+],
+[
+"Juinagar",
+688
+],
+[
+"Nerul",
+692
+],
+[
+"Seawoods Darave Karave",
+695
+],
+[
+"Belapur CBD",
+699
+],
+[
+"Kharghar",
+703
+],
+[
+"Mansarovar",
+706
+],
+[
+"Khandeshwar",
+709
+],
+[
+"Panvel",
+714
+]
+]
+},
+{
+"page": 0,
+"number": "98119",
+"head": [
+"2026",
+"PLVD",
+"21",
+"AC"
+],
+"notes": [
+"R/O",
+"PLVD24"
+],
+"stops": [
+[
+"Reay Road",
+784
+],
+[
+"Vadala Road",
+797
+],
+[
+"GTB Nagar",
+802
+],
+[
+"Chunabhatti",
+805
+],
+[
+"Kurla",
+808
+],
+[
+"Tilaknagar",
+811
+],
+[
+"Chembur",
+813
+],
+[
+"Govandi",
+816
+],
+[
+"Mankhurd",
+819
+],
+[
+"Vashi",
+828
+],
+[
+"Sanpada",
+830
+],
+[
+"Juinagar",
+833
+],
+[
+"Nerul",
+837
+],
+[
+"Seawoods Darave Karave",
+841
+],
+[
+"Belapur CBD",
+845
+],
+[
+"Kharghar",
+849
+],
+[
+"Mansarovar",
+852
+],
+[
+"Khandeshwar",
+855
+],
+[
+"Panvel",
+860
+]
+]
+},
+{
+"page": 0,
+"number": "98339",
+"head": [
+"BR",
+"29",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+787
+],
+[
+"Masjid",
+790
+],
+[
+"Sandhurst Road",
+793
+],
+[
+"Dockyard Road",
+795
+],
+[
+"Reay Road",
+797
+],
+[
+"Cotton Green",
+799
+],
+[
+"Sewri",
+802
+],
+[
+"Vadala Road",
+805
+],
+[
+"GTB Nagar",
+810
+],
+[
+"Chunabhatti",
+813
+],
+[
+"Kurla",
+816
+],
+[
+"Tilaknagar",
+819
+],
+[
+"Chembur",
+821
+],
+[
+"Govandi",
+824
+],
+[
+"Mankhurd",
+827
+],
+[
+"Vashi",
+836
+],
+[
+"Sanpada",
+838
+],
+[
+"Juinagar",
+841
+],
+[
+"Nerul",
+845
+],
+[
+"Seawoods Darave Karave",
+849
+],
+[
+"Belapur CBD",
+853
+]
+]
+}
+]
+},
+{
+"page": 1,
+"labels_from_ref": false,
+"header_line": "AC SERVICES ON HB LINE W.E.F 01 st MAY 2026",
+"footnotes": [
+"Services marked \"X\" will not run on Sundays/Nominated Holidays",
+"All of the above services running on Sunday/ Nominated Holidays will run",
+"with Non AC rake."
+],
+"trains": [
+{
+"page": 1,
+"number": "98157",
+"head": [
+"SERVICES",
+"PL",
+"131",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+936
+],
+[
+"Masjid",
+939
+],
+[
+"Sandhurst Road",
+942
+],
+[
+"Dockyard Road",
+944
+],
+[
+"Reay Road",
+946
+],
+[
+"Cotton Green",
+948
+],
+[
+"Sewri",
+951
+],
+[
+"Vadala Road",
+954
+],
+[
+"GTB Nagar",
+959
+],
+[
+"Chunabhatti",
+962
+],
+[
+"Kurla",
+965
+],
+[
+"Tilaknagar",
+968
+],
+[
+"Chembur",
+970
+],
+[
+"Govandi",
+973
+],
+[
+"Mankhurd",
+976
+],
+[
+"Vashi",
+985
+],
+[
+"Sanpada",
+987
+],
+[
+"Juinagar",
+990
+],
+[
+"Nerul",
+994
+],
+[
+"Seawoods Darave Karave",
+997
+],
+[
+"Belapur CBD",
+1001
+],
+[
+"Kharghar",
+1005
+],
+[
+"Mansarovar",
+1008
+],
+[
+"Khandeshwar",
+1011
+],
+[
+"Panvel",
+1016
+]
+]
+},
+{
+"page": 1,
+"number": "98533",
+"head": [
+"ON",
+"HB",
+"V",
+"29",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+954
+],
+[
+"Masjid",
+957
+],
+[
+"Sandhurst Road",
+960
+],
+[
+"Dockyard Road",
+962
+],
+[
+"Reay Road",
+964
+],
+[
+"Cotton Green",
+966
+],
+[
+"Sewri",
+969
+],
+[
+"Vadala Road",
+972
+],
+[
+"GTB Nagar",
+977
+],
+[
+"Chunabhatti",
+980
+],
+[
+"Kurla",
+983
+],
+[
+"Tilaknagar",
+986
+],
+[
+"Chembur",
+988
+],
+[
+"Govandi",
+991
+],
+[
+"Mankhurd",
+994
+],
+[
+"Vashi",
+1003
+]
+]
+},
+{
+"page": 1,
+"number": "98181",
+"head": [
+"LINE",
+"PLVD",
+"35",
+"AC"
+],
+"notes": [
+"R/O",
+"VVD",
+"14"
+],
+"stops": [
+[
+"Reay Road",
+1046
+],
+[
+"Vadala Road",
+1050
+],
+[
+"GTB Nagar",
+1055
+],
+[
+"Chunabhatti",
+1058
+],
+[
+"Kurla",
+1061
+],
+[
+"Tilaknagar",
+1064
+],
+[
+"Chembur",
+1066
+],
+[
+"Govandi",
+1069
+],
+[
+"Mankhurd",
+1072
+],
+[
+"Vashi",
+1081
+],
+[
+"Sanpada",
+1083
+],
+[
+"Juinagar",
+1086
+],
+[
+"Nerul",
+1090
+],
+[
+"Seawoods Darave Karave",
+1093
+],
+[
+"Belapur CBD",
+1097
+],
+[
+"Kharghar",
+1101
+],
+[
+"Mansarovar",
+1104
+],
+[
+"Khandeshwar",
+1107
+],
+[
+"Panvel",
+1112
+]
+]
+},
+{
+"page": 1,
+"number": "98201",
+"head": [
+"W.E.F",
+"01",
+"st",
+"PL",
+"161",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+1113
+],
+[
+"Masjid",
+1116
+],
+[
+"Sandhurst Road",
+1119
+],
+[
+"Dockyard Road",
+1121
+],
+[
+"Reay Road",
+1123
+],
+[
+"Cotton Green",
+1125
+],
+[
+"Sewri",
+1128
+],
+[
+"Vadala Road",
+1131
+],
+[
+"GTB Nagar",
+1137
+],
+[
+"Chunabhatti",
+1140
+],
+[
+"Kurla",
+1143
+],
+[
+"Tilaknagar",
+1146
+],
+[
+"Chembur",
+1148
+],
+[
+"Govandi",
+1151
+],
+[
+"Mankhurd",
+1154
+],
+[
+"Vashi",
+1163
+],
+[
+"Sanpada",
+1165
+],
+[
+"Juinagar",
+1168
+],
+[
+"Nerul",
+1172
+],
+[
+"Seawoods Darave Karave",
+1175
+],
+[
+"Belapur CBD",
+1179
+],
+[
+"Kharghar",
+1183
+],
+[
+"Mansarovar",
+1186
+],
+[
+"Khandeshwar",
+1189
+],
+[
+"Panvel",
+1194
+]
+]
+},
+{
+"page": 1,
+"number": "98221",
+"head": [
+"MAY",
+"PL",
+"175",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+1200
+],
+[
+"Masjid",
+1203
+],
+[
+"Sandhurst Road",
+1206
+],
+[
+"Dockyard Road",
+1208
+],
+[
+"Reay Road",
+1210
+],
+[
+"Cotton Green",
+1212
+],
+[
+"Sewri",
+1215
+],
+[
+"Vadala Road",
+1218
+],
+[
+"GTB Nagar",
+1224
+],
+[
+"Chunabhatti",
+1227
+],
+[
+"Kurla",
+1230
+],
+[
+"Tilaknagar",
+1232
+],
+[
+"Chembur",
+1235
+],
+[
+"Govandi",
+1238
+],
+[
+"Mankhurd",
+1241
+],
+[
+"Vashi",
+1250
+],
+[
+"Sanpada",
+1252
+],
+[
+"Juinagar",
+1255
+],
+[
+"Nerul",
+1259
+],
+[
+"Seawoods Darave Karave",
+1262
+],
+[
+"Belapur CBD",
+1266
+],
+[
+"Kharghar",
+1270
+],
+[
+"Mansarovar",
+1273
+],
+[
+"Khandeshwar",
+1276
+],
+[
+"Panvel",
+1281
+]
+]
+},
+{
+"page": 1,
+"number": "98239",
+"head": [
+"2026",
+"PL",
+"187",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+1290
+],
+[
+"Masjid",
+1293
+],
+[
+"Sandhurst Road",
+1296
+],
+[
+"Dockyard Road",
+1298
+],
+[
+"Reay Road",
+1300
+],
+[
+"Cotton Green",
+1302
+],
+[
+"Sewri",
+1305
+],
+[
+"Vadala Road",
+1308
+],
+[
+"GTB Nagar",
+1313
+],
+[
+"Chunabhatti",
+1316
+],
+[
+"Kurla",
+1319
+],
+[
+"Tilaknagar",
+1322
+],
+[
+"Chembur",
+1324
+],
+[
+"Govandi",
+1327
+],
+[
+"Mankhurd",
+1330
+],
+[
+"Vashi",
+1339
+],
+[
+"Sanpada",
+1341
+],
+[
+"Juinagar",
+1344
+],
+[
+"Nerul",
+1348
+],
+[
+"Seawoods Darave Karave",
+1351
+],
+[
+"Belapur CBD",
+1355
+],
+[
+"Kharghar",
+1359
+],
+[
+"Mansarovar",
+1362
+],
+[
+"Khandeshwar",
+1365
+],
+[
+"Panvel",
+1370
+]
+]
+},
+{
+"page": 1,
+"number": "98573",
+"head": [
+"V",
+"69",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Mumbai CSMT",
+24
+],
+[
+"Masjid",
+27
+],
+[
+"Sandhurst Road",
+30
+],
+[
+"Dockyard Road",
+32
+],
+[
+"Reay Road",
+34
+],
+[
+"Cotton Green",
+36
+],
+[
+"Sewri",
+39
+],
+[
+"Vadala Road",
+42
+],
+[
+"GTB Nagar",
+47
+],
+[
+"Chunabhatti",
+50
+],
+[
+"Kurla",
+53
+],
+[
+"Tilaknagar",
+56
+],
+[
+"Chembur",
+58
+],
+[
+"Govandi",
+61
+],
+[
+"Mankhurd",
+64
+],
+[
+"Vashi",
+73
+]
+]
+}
+]
+},
+{
+"page": 2,
+"labels_from_ref": false,
+"header_line": "AC SERVICES ON HB LINE W.E.F 01 st MAY 2026",
+"footnotes": [
+"Services marked \"X\" will not run on Sundays/Nominated Holidays",
+"All of the above services running on Sunday/ Nominated Holidays will run",
+"with Non AC rake."
+],
+"trains": [
+{
+"page": 2,
+"number": "98506",
+"head": [
+"SERVICES",
+"VVD",
+"2",
+"AC",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"Vashi",
+255
+],
+[
+"Mankhurd",
+263
+],
+[
+"Govandi",
+266
+],
+[
+"Chembur",
+268
+],
+[
+"Tilaknagar",
+271
+],
+[
+"Kurla",
+274
+],
+[
+"Chunabhatti",
+277
+],
+[
+"GTB Nagar",
+280
+],
+[
+"Vadala Road",
+286
+]
+]
+},
+{
+"page": 2,
+"number": "98520",
+"head": [
+"ON",
+"HB",
+"V",
+"16",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Vashi",
+383
+],
+[
+"Mankhurd",
+391
+],
+[
+"Govandi",
+394
+],
+[
+"Chembur",
+396
+],
+[
+"Tilaknagar",
+399
+],
+[
+"Kurla",
+402
+],
+[
+"Chunabhatti",
+405
+],
+[
+"GTB Nagar",
+408
+],
+[
+"Vadala Road",
+414
+],
+[
+"Sewri",
+417
+],
+[
+"Cotton Green",
+420
+],
+[
+"Reay Road",
+422
+],
+[
+"Dockyard Road",
+425
+],
+[
+"Sandhurst Road",
+427
+],
+[
+"Masjid",
+429
+],
+[
+"Mumbai CSMT",
+433
+]
+]
+},
+{
+"page": 2,
+"number": "98020",
+"head": [
+"LINE",
+"PL",
+"20",
+"AC",
+"X"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+377
+],
+[
+"Khandeshwar",
+382
+],
+[
+"Mansarovar",
+385
+],
+[
+"Kharghar",
+388
+],
+[
+"Belapur CBD",
+392
+],
+[
+"Seawood Darave Karave",
+396
+],
+[
+"Nerul",
+399
+],
+[
+"Juinagar",
+402
+],
+[
+"Sanpada",
+405
+],
+[
+"Vashi",
+407
+],
+[
+"Mankhurd",
+415
+],
+[
+"Govandi",
+418
+],
+[
+"Chembur",
+420
+],
+[
+"Tilaknagar",
+423
+],
+[
+"Kurla",
+426
+],
+[
+"Chunabhatti",
+429
+],
+[
+"GTB Nagar",
+432
+],
+[
+"Vadala Road",
+438
+],
+[
+"Sewri",
+441
+],
+[
+"Cotton Green",
+444
+],
+[
+"Reay Road",
+446
+],
+[
+"Dockyard Road",
+449
+],
+[
+"Sandhurst Road",
+451
+],
+[
+"Masjid",
+453
+],
+[
+"Mumbai CSMT",
+456
+]
+]
+},
+{
+"page": 2,
+"number": "98052",
+"head": [
+"W.E.F",
+"01",
+"st",
+"PL",
+"42",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+525
+],
+[
+"Khandeshwar",
+530
+],
+[
+"Mansarovar",
+533
+],
+[
+"Kharghar",
+536
+],
+[
+"Belapur CBD",
+540
+],
+[
+"Seawood Darave Karave",
+544
+],
+[
+"Nerul",
+547
+],
+[
+"Juinagar",
+550
+],
+[
+"Sanpada",
+553
+],
+[
+"Vashi",
+556
+],
+[
+"Mankhurd",
+565
+],
+[
+"Govandi",
+568
+],
+[
+"Chembur",
+570
+],
+[
+"Tilaknagar",
+573
+],
+[
+"Kurla",
+576
+],
+[
+"Chunabhatti",
+579
+],
+[
+"GTB Nagar",
+582
+],
+[
+"Vadala Road",
+588
+],
+[
+"Sewri",
+591
+],
+[
+"Cotton Green",
+594
+],
+[
+"Reay Road",
+596
+],
+[
+"Dockyard Road",
+599
+],
+[
+"Sandhurst Road",
+601
+],
+[
+"Masjid",
+603
+],
+[
+"Mumbai CSMT",
+606
+]
+]
+},
+{
+"page": 2,
+"number": "98058",
+"head": [
+"MAY",
+"PL",
+"46",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+549
+],
+[
+"Khandeshwar",
+554
+],
+[
+"Mansarovar",
+557
+],
+[
+"Kharghar",
+560
+],
+[
+"Belapur CBD",
+564
+],
+[
+"Seawood Darave Karave",
+568
+],
+[
+"Nerul",
+571
+],
+[
+"Juinagar",
+574
+],
+[
+"Sanpada",
+577
+],
+[
+"Vashi",
+580
+],
+[
+"Mankhurd",
+589
+],
+[
+"Govandi",
+592
+],
+[
+"Chembur",
+594
+],
+[
+"Tilaknagar",
+597
+],
+[
+"Kurla",
+600
+],
+[
+"Chunabhatti",
+603
+],
+[
+"GTB Nagar",
+606
+],
+[
+"Vadala Road",
+612
+],
+[
+"Sewri",
+615
+],
+[
+"Cotton Green",
+618
+],
+[
+"Reay Road",
+620
+],
+[
+"Dockyard Road",
+623
+],
+[
+"Sandhurst Road",
+625
+],
+[
+"Masjid",
+627
+],
+[
+"Mumbai CSMT",
+630
+]
+]
+},
+{
+"page": 2,
+"number": "98092",
+"head": [
+"2026",
+"PL",
+"70",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+703
+],
+[
+"Khandeshwar",
+708
+],
+[
+"Mansarovar",
+711
+],
+[
+"Kharghar",
+714
+],
+[
+"Belapur CBD",
+718
+],
+[
+"Seawood Darave Karave",
+722
+],
+[
+"Nerul",
+725
+],
+[
+"Juinagar",
+728
+],
+[
+"Sanpada",
+731
+],
+[
+"Vashi",
+733
+],
+[
+"Mankhurd",
+741
+],
+[
+"Govandi",
+744
+],
+[
+"Chembur",
+746
+],
+[
+"Tilaknagar",
+749
+],
+[
+"Kurla",
+752
+],
+[
+"Chunabhatti",
+755
+],
+[
+"GTB Nagar",
+758
+],
+[
+"Vadala Road",
+764
+],
+[
+"Sewri",
+767
+],
+[
+"Cotton Green",
+770
+],
+[
+"Reay Road",
+772
+],
+[
+"Dockyard Road",
+775
+],
+[
+"Sandhurst Road",
+777
+],
+[
+"Masjid",
+779
+],
+[
+"Mumbai CSMT",
+782
+]
+]
+},
+{
+"page": 2,
+"number": "98096",
+"head": [
+"PLVD",
+"24",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+723
+],
+[
+"Khandeshwar",
+728
+],
+[
+"Mansarovar",
+731
+],
+[
+"Kharghar",
+734
+],
+[
+"Belapur CBD",
+738
+],
+[
+"Seawood Darave Karave",
+742
+],
+[
+"Nerul",
+745
+],
+[
+"Juinagar",
+748
+],
+[
+"Sanpada",
+751
+],
+[
+"Vashi",
+753
+],
+[
+"Mankhurd",
+761
+],
+[
+"Govandi",
+764
+],
+[
+"Chembur",
+766
+],
+[
+"Tilaknagar",
+769
+],
+[
+"Kurla",
+772
+],
+[
+"Chunabhatti",
+775
+],
+[
+"GTB Nagar",
+778
+],
+[
+"Vadala Road",
+784
+]
+]
+}
+]
+},
+{
+"page": 3,
+"labels_from_ref": false,
+"header_line": "AC SERVICES ON HB LINE W.E.F 01 st MAY 2026",
+"footnotes": [
+"Services marked \"X\" will not run on Sundays/Nominated Holidays",
+"All of the above services running on Sunday/ Nominated Holidays will run",
+"with Non AC rake."
+],
+"trains": [
+{
+"page": 3,
+"number": "98356",
+"head": [
+"SERVICES",
+"BR",
+"52",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Belapur CBD",
+868
+],
+[
+"Seawood Darave Karave",
+872
+],
+[
+"Nerul",
+875
+],
+[
+"Juinagar",
+878
+],
+[
+"Sanpada",
+881
+],
+[
+"Vashi",
+883
+],
+[
+"Mankhurd",
+891
+],
+[
+"Govandi",
+894
+],
+[
+"Chembur",
+896
+],
+[
+"Tilaknagar",
+899
+],
+[
+"Kurla",
+902
+],
+[
+"Chunabhatti",
+905
+],
+[
+"GTB Nagar",
+908
+],
+[
+"Vadala Road",
+914
+],
+[
+"Sewri",
+917
+],
+[
+"Cotton Green",
+920
+],
+[
+"Reay Road",
+922
+],
+[
+"Dockyard Road",
+925
+],
+[
+"Sandhurst Road",
+927
+],
+[
+"Masjid",
+929
+],
+[
+"Mumbai CSMT",
+932
+]
+]
+},
+{
+"page": 3,
+"number": "98128",
+"head": [
+"ON",
+"HB",
+"PL",
+"100",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+871
+],
+[
+"Khandeshwar",
+876
+],
+[
+"Mansarovar",
+879
+],
+[
+"Kharghar",
+882
+],
+[
+"Belapur CBD",
+886
+],
+[
+"Seawood Darave Karave",
+890
+],
+[
+"Nerul",
+893
+],
+[
+"Juinagar",
+896
+],
+[
+"Sanpada",
+899
+],
+[
+"Vashi",
+901
+],
+[
+"Mankhurd",
+909
+],
+[
+"Govandi",
+912
+],
+[
+"Chembur",
+914
+],
+[
+"Tilaknagar",
+917
+],
+[
+"Kurla",
+920
+],
+[
+"Chunabhatti",
+923
+],
+[
+"GTB Nagar",
+926
+],
+[
+"Vadala Road",
+932
+],
+[
+"Sewri",
+935
+],
+[
+"Cotton Green",
+938
+],
+[
+"Reay Road",
+940
+],
+[
+"Dockyard Road",
+943
+],
+[
+"Sandhurst Road",
+945
+],
+[
+"Masjid",
+947
+],
+[
+"Mumbai CSMT",
+950
+]
+]
+},
+{
+"page": 3,
+"number": "98558",
+"head": [
+"LINE",
+"VVD",
+"14",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Vashi",
+1015
+],
+[
+"Mankhurd",
+1023
+],
+[
+"Govandi",
+1026
+],
+[
+"Chembur",
+1028
+],
+[
+"Tilaknagar",
+1031
+],
+[
+"Kurla",
+1034
+],
+[
+"Chunabhatti",
+1037
+],
+[
+"GTB Nagar",
+1040
+],
+[
+"Vadala Road",
+1046
+]
+]
+},
+{
+"page": 3,
+"number": "98166",
+"head": [
+"W.E.F",
+"01",
+"st",
+"PL",
+"132",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+1027
+],
+[
+"Khandeshwar",
+1032
+],
+[
+"Mansarovar",
+1035
+],
+[
+"Kharghar",
+1038
+],
+[
+"Belapur CBD",
+1042
+],
+[
+"Seawood Darave Karave",
+1046
+],
+[
+"Nerul",
+1049
+],
+[
+"Juinagar",
+1052
+],
+[
+"Sanpada",
+1055
+],
+[
+"Vashi",
+1057
+],
+[
+"Mankhurd",
+1065
+],
+[
+"Govandi",
+1068
+],
+[
+"Chembur",
+1070
+],
+[
+"Tilaknagar",
+1073
+],
+[
+"Kurla",
+1076
+],
+[
+"Chunabhatti",
+1079
+],
+[
+"GTB Nagar",
+1082
+],
+[
+"Vadala Road",
+1088
+],
+[
+"Sewri",
+1091
+],
+[
+"Cotton Green",
+1094
+],
+[
+"Reay Road",
+1096
+],
+[
+"Dockyard Road",
+1099
+],
+[
+"Sandhurst Road",
+1101
+],
+[
+"Masjid",
+1103
+],
+[
+"Mumbai CSMT",
+1106
+]
+]
+},
+{
+"page": 3,
+"number": "98184",
+"head": [
+"MAY",
+"PL",
+"144",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+1117
+],
+[
+"Khandeshwar",
+1122
+],
+[
+"Mansarovar",
+1125
+],
+[
+"Kharghar",
+1128
+],
+[
+"Belapur CBD",
+1132
+],
+[
+"Seawood Darave Karave",
+1136
+],
+[
+"Nerul",
+1139
+],
+[
+"Juinagar",
+1142
+],
+[
+"Sanpada",
+1145
+],
+[
+"Vashi",
+1147
+],
+[
+"Mankhurd",
+1155
+],
+[
+"Govandi",
+1158
+],
+[
+"Chembur",
+1160
+],
+[
+"Tilaknagar",
+1163
+],
+[
+"Kurla",
+1166
+],
+[
+"Chunabhatti",
+1169
+],
+[
+"GTB Nagar",
+1172
+],
+[
+"Vadala Road",
+1178
+],
+[
+"Sewri",
+1181
+],
+[
+"Cotton Green",
+1184
+],
+[
+"Reay Road",
+1186
+],
+[
+"Dockyard Road",
+1189
+],
+[
+"Sandhurst Road",
+1191
+],
+[
+"Masjid",
+1193
+],
+[
+"Mumbai CSMT",
+1196
+]
+]
+},
+{
+"page": 3,
+"number": "98204",
+"head": [
+"2026",
+"PL",
+"162",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+1207
+],
+[
+"Khandeshwar",
+1212
+],
+[
+"Mansarovar",
+1215
+],
+[
+"Kharghar",
+1218
+],
+[
+"Belapur CBD",
+1222
+],
+[
+"Seawood Darave Karave",
+1226
+],
+[
+"Nerul",
+1229
+],
+[
+"Juinagar",
+1232
+],
+[
+"Sanpada",
+1235
+],
+[
+"Vashi",
+1237
+],
+[
+"Mankhurd",
+1245
+],
+[
+"Govandi",
+1248
+],
+[
+"Chembur",
+1250
+],
+[
+"Tilaknagar",
+1253
+],
+[
+"Kurla",
+1256
+],
+[
+"Chunabhatti",
+1259
+],
+[
+"GTB Nagar",
+1262
+],
+[
+"Vadala Road",
+1268
+],
+[
+"Sewri",
+1271
+],
+[
+"Cotton Green",
+1274
+],
+[
+"Reay Road",
+1276
+],
+[
+"Dockyard Road",
+1279
+],
+[
+"Sandhurst Road",
+1281
+],
+[
+"Masjid",
+1283
+],
+[
+"Mumbai CSMT",
+1286
+]
+]
+},
+{
+"page": 3,
+"number": "98242",
+"head": [
+"PL",
+"196",
+"AC"
+],
+"notes": [],
+"stops": [
+[
+"Panvel",
+1378
+],
+[
+"Khandeshwar",
+1383
+],
+[
+"Mansarovar",
+1386
+],
+[
+"Kharghar",
+1389
+],
+[
+"Belapur CBD",
+1393
+],
+[
+"Seawood Darave Karave",
+1397
+],
+[
+"Nerul",
+1400
+],
+[
+"Juinagar",
+1403
+],
+[
+"Sanpada",
+1406
+],
+[
+"Vashi",
+1408
+],
+[
+"Mankhurd",
+1416
+],
+[
+"Govandi",
+1419
+],
+[
+"Chembur",
+1421
+],
+[
+"Tilaknagar",
+1424
+],
+[
+"Kurla",
+1427
+],
+[
+"Chunabhatti",
+1430
+],
+[
+"GTB Nagar",
+1433
+],
+[
+"Vadala Road",
+1439
+],
+[
+"Sewri",
+1442
+],
+[
+"Cotton Green",
+1445
+],
+[
+"Reay Road",
+1447
+],
+[
+"Dockyard Road",
+1450
+],
+[
+"Sandhurst Road",
+1452
+],
+[
+"Masjid",
+1454
+],
+[
+"Mumbai CSMT",
+1457
+]
+]
+}
+]
+}
+]
+}

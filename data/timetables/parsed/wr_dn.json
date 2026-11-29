@@ -1,11 +1,11 @@
 {
 "source": "wr_dn",
-"file": "1772027210607-DN PTT W.E.F 19.02.2026.pdf",
+"file": "1788159627721-DN TRAINS PTT 79 W.E.F. 01.09.2026.pdf",
 "tables": [
 {
 "page": 0,
 "labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
+"header_line": "W.E.F 01.09.2026",
 "footnotes": [],
 "trains": [
 {
@@ -120,7 +120,7 @@
 304
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 309
 ],
 [
@@ -137,7 +137,12 @@
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "ANDHERI",
@@ -188,7 +193,7 @@
 311
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 316
 ],
 [
@@ -220,12 +225,56 @@
 319
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 324
 ],
 [
 "VIRAR",
 331
+]
+]
+},
+{
+"page": 0,
+"number": "90005",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"BORIVALI",
+296
+],
+[
+"Dahisar",
+300
+],
+[
+"Mira Road",
+305
+],
+[
+"Bhayandar",
+310
+],
+[
+"Naigaon",
+316
+],
+[
+"Vasai Road",
+321
+],
+[
+"Nallasopara",
+326
+],
+[
+"VIRAR",
+339
 ]
 ]
 },
@@ -288,7 +337,7 @@
 326
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 331
 ],
 [
@@ -299,10 +348,10 @@
 },
 {
 "page": 0,
-"number": "93003",
+"number": "93201",
 "head": [
 "DRD",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -316,50 +365,6 @@
 {
 "page": 0,
 "number": "90007",
-"head": [
-"VR",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"BORIVALI",
-296
-],
-[
-"Dahisar",
-300
-],
-[
-"Mira Road",
-305
-],
-[
-"Bhayandar",
-310
-],
-[
-"Naigaon",
-316
-],
-[
-"Vasai Road",
-321
-],
-[
-"Nalla Sopara",
-326
-],
-[
-"VIRAR",
-339
-]
-]
-},
-{
-"page": 0,
-"number": "90007A",
 "head": [
 "BYR",
 "12",
@@ -463,7 +468,7 @@
 332
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 337
 ],
 [
@@ -495,7 +500,7 @@
 336
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 341
 ],
 [
@@ -623,7 +628,7 @@
 345
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 350
 ],
 [
@@ -640,7 +645,12 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -673,7 +683,7 @@
 {
 "page": 1,
 "labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
+"header_line": "W.E.F 01.09.2026",
 "footnotes": [],
 "trains": [
 {
@@ -778,18 +788,68 @@
 },
 {
 "page": 1,
+"number": "98701",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+268
+],
+[
+"Mahim Jn.",
+293
+],
+[
+"BANDRA",
+297
+],
+[
+"Khar Road",
+301
+],
+[
+"Santa Cruz",
+304
+],
+[
+"Vile Parle",
+307
+],
+[
+"ANDHERI",
+311
+],
+[
+"Jogeshwari",
+315
+],
+[
+"Ram Mandir",
+318
+],
+[
+"Goregaon",
+322
+]
+]
+},
+{
+"page": 1,
 "number": "90017",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "BANDRA",
@@ -849,91 +909,91 @@
 "stops": [
 [
 "CHURCHGATE",
-278
+277
 ],
 [
 "Marine Lines",
-281
+280
 ],
 [
 "Charni Road",
-283
+282
 ],
 [
 "Grant Road",
-286
+285
 ],
 [
 "M'BAI CENTRAL (L)",
-288
+287
 ],
 [
 "Mahalakshmi",
-291
+290
 ],
 [
 "Lower Parel",
-294
+293
 ],
 [
 "Prabhadevi",
-297
+296
 ],
 [
 "DADAR",
-299
+298
 ],
 [
 "Matunga Road",
-301
+300
 ],
 [
 "Mahim Jn.",
-304
+303
 ],
 [
 "BANDRA",
-308
+307
 ],
 [
 "Khar Road",
-311
+310
 ],
 [
 "Santa Cruz",
-313
+312
 ],
 [
 "Vile Parle",
-316
+315
 ],
 [
 "ANDHERI",
-322
+321
 ],
 [
 "Jogeshwari",
-325
+324
 ],
 [
 "Ram Mandir",
-328
+327
 ],
 [
 "Goregaon",
-330
+329
 ],
 [
 "Malad",
-334
+333
 ],
 [
 "Kandivli",
-337
+336
 ],
 [
 "BORIVALI",
-344
+343
 ]
 ]
 },
@@ -1004,7 +1064,7 @@
 350
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 355
 ],
 [
@@ -1015,7 +1075,7 @@
 },
 {
 "page": 1,
-"number": "92007",
+"number": "92009",
 "head": [
 "VR",
 "15",
@@ -1036,7 +1096,7 @@
 357
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 362
 ],
 [
@@ -1057,91 +1117,91 @@
 "stops": [
 [
 "CHURCHGATE",
-286
+285
 ],
 [
 "Marine Lines",
-289
+288
 ],
 [
 "Charni Road",
-291
+290
 ],
 [
 "Grant Road",
-294
+293
 ],
 [
 "M'BAI CENTRAL (L)",
-296
+295
 ],
 [
 "Mahalakshmi",
-299
+298
 ],
 [
 "Lower Parel",
-302
+301
 ],
 [
 "Prabhadevi",
-305
+304
 ],
 [
 "DADAR",
-307
+306
 ],
 [
 "Matunga Road",
-309
+308
 ],
 [
 "Mahim Jn.",
-312
+311
 ],
 [
 "BANDRA",
-316
+315
 ],
 [
 "Khar Road",
-319
+318
 ],
 [
 "Santa Cruz",
-321
+320
 ],
 [
 "Vile Parle",
-324
+323
 ],
 [
 "ANDHERI",
-328
+327
 ],
 [
 "Jogeshwari",
-331
+330
 ],
 [
 "Ram Mandir",
-334
+333
 ],
 [
 "Goregaon",
-336
+335
 ],
 [
 "Malad",
-340
+339
 ],
 [
 "Kandivli",
-343
+342
 ],
 [
 "BORIVALI",
-349
+348
 ]
 ]
 },
@@ -1303,7 +1363,66 @@
 },
 {
 "page": 1,
-"number": "92009",
+"number": "98703",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"Ex",
+"CSMT",
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
+"stops": [
+[
+"Prabhadevi",
+296
+],
+[
+"Mahim Jn.",
+321
+],
+[
+"BANDRA",
+325
+],
+[
+"Khar Road",
+329
+],
+[
+"Santa Cruz",
+332
+],
+[
+"Vile Parle",
+335
+],
+[
+"ANDHERI",
+339
+],
+[
+"Jogeshwari",
+343
+],
+[
+"Ram Mandir",
+346
+],
+[
+"Goregaon",
+350
+]
+]
+},
+{
+"page": 1,
+"number": "92011",
 "head": [
 "VR",
 "15",
@@ -1348,7 +1467,7 @@
 369
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 374
 ],
 [
@@ -1516,9 +1635,17 @@
 365
 ]
 ]
+}
+]
 },
 {
-"page": 1,
+"page": 2,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 2,
 "number": "90033",
 "head": [
 "VR",
@@ -1584,7 +1711,7 @@
 377
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 382
 ],
 [
@@ -1594,7 +1721,7 @@
 ]
 },
 {
-"page": 1,
+"page": 2,
 "number": "90035",
 "head": [
 "VR",
@@ -1616,7 +1743,7 @@
 381
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 386
 ],
 [
@@ -1624,15 +1751,7 @@
 394
 ]
 ]
-}
-]
 },
-{
-"page": 2,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
 {
 "page": 2,
 "number": "90037",
@@ -1836,7 +1955,7 @@
 383
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 388
 ],
 [
@@ -1883,18 +2002,68 @@
 },
 {
 "page": 2,
+"number": "98705",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+310
+],
+[
+"Mahim Jn.",
+335
+],
+[
+"BANDRA",
+339
+],
+[
+"Khar Road",
+343
+],
+[
+"Santa Cruz",
+346
+],
+[
+"Vile Parle",
+349
+],
+[
+"ANDHERI",
+353
+],
+[
+"Jogeshwari",
+357
+],
+[
+"Ram Mandir",
+360
+],
+[
+"Goregaon",
+364
+]
+]
+},
+{
+"page": 2,
 "number": "90045",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -1994,7 +2163,11 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"SUN",
+"&",
+"HOLIDAY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -2141,7 +2314,7 @@
 391
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 396
 ],
 [
@@ -2152,13 +2325,18 @@
 },
 {
 "page": 2,
-"number": "92011",
+"number": "92013",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -2185,7 +2363,7 @@
 402
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 407
 ],
 [
@@ -2196,13 +2374,18 @@
 },
 {
 "page": 2,
-"number": "92013",
+"number": "92015",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "ANDHERI",
@@ -2253,7 +2436,7 @@
 413
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 418
 ],
 [
@@ -2264,6 +2447,69 @@
 },
 {
 "page": 2,
+"number": "98707",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+326
+],
+[
+"Mahim Jn.",
+351
+],
+[
+"BANDRA",
+355
+],
+[
+"Khar Road",
+359
+],
+[
+"Santa Cruz",
+362
+],
+[
+"Vile Parle",
+365
+],
+[
+"ANDHERI",
+369
+],
+[
+"Jogeshwari",
+373
+],
+[
+"Ram Mandir",
+376
+],
+[
+"Goregaon",
+380
+]
+]
+}
+]
+},
+{
+"page": 3,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 3,
 "number": "94003",
 "head": [
 "BVI",
@@ -2346,7 +2592,7 @@
 ]
 },
 {
-"page": 2,
+"page": 3,
 "number": "90051",
 "head": [
 "BVI",
@@ -2446,7 +2692,7 @@
 ]
 },
 {
-"page": 2,
+"page": 3,
 "number": "90053",
 "head": [
 "VR",
@@ -2512,7 +2758,7 @@
 398
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 403
 ],
 [
@@ -2522,11 +2768,11 @@
 ]
 },
 {
-"page": 2,
-"number": "90055",
+"page": 3,
+"number": "92017",
 "head": [
 "BSR",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -2534,18 +2780,6 @@
 [
 "CHURCHGATE",
 336
-],
-[
-"Marine Lines",
-339
-],
-[
-"Charni Road",
-341
-],
-[
-"Grant Road",
-344
 ],
 [
 "M'BAI CENTRAL (L)",
@@ -2588,15 +2822,7 @@
 410
 ]
 ]
-}
-]
 },
-{
-"page": 3,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
 {
 "page": 3,
 "number": "90057",
@@ -2605,7 +2831,12 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "Mahalakshmi",
@@ -2679,7 +2910,7 @@
 },
 {
 "page": 3,
-"number": "92015",
+"number": "92019",
 "head": [
 "VR",
 "15",
@@ -2712,7 +2943,7 @@
 421
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 426
 ],
 [
@@ -2830,12 +3061,6 @@
 "CAR"
 ],
 "notes": [
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC",
 "Air",
 "Condition"
 ],
@@ -2938,7 +3163,12 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BANDRA",
@@ -3054,7 +3284,12 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -3081,12 +3316,67 @@
 435
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 440
 ],
 [
 "VIRAR",
 447
+]
+]
+},
+{
+"page": 3,
+"number": "98709",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+350
+],
+[
+"Mahim Jn.",
+375
+],
+[
+"BANDRA",
+379
+],
+[
+"Khar Road",
+383
+],
+[
+"Santa Cruz",
+386
+],
+[
+"Vile Parle",
+389
+],
+[
+"ANDHERI",
+393
+],
+[
+"Jogeshwari",
+397
+],
+[
+"Ram Mandir",
+400
+],
+[
+"Goregaon",
+404
 ]
 ]
 },
@@ -3169,16 +3459,29 @@
 415
 ]
 ]
+}
+]
 },
 {
-"page": 3,
+"page": 4,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 4,
 "number": "90071",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -3271,11 +3574,11 @@
 ]
 },
 {
-"page": 3,
-"number": "90073",
+"page": 4,
+"number": "92021",
 "head": [
 "VR",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -3283,18 +3586,6 @@
 [
 "CHURCHGATE",
 360
-],
-[
-"Marine Lines",
-363
-],
-[
-"Charni Road",
-365
-],
-[
-"Grant Road",
-368
 ],
 [
 "M'BAI CENTRAL (L)",
@@ -3337,7 +3628,7 @@
 428
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 433
 ],
 [
@@ -3347,8 +3638,8 @@
 ]
 },
 {
-"page": 3,
-"number": "92017",
+"page": 4,
+"number": "92023",
 "head": [
 "BSR",
 "15",
@@ -3367,7 +3658,7 @@
 ]
 },
 {
-"page": 3,
+"page": 4,
 "number": "90077",
 "head": [
 "BVI",
@@ -3467,7 +3758,7 @@
 ]
 },
 {
-"page": 3,
+"page": 4,
 "number": "90079",
 "head": [
 "BVI",
@@ -3570,18 +3861,10 @@
 428
 ]
 ]
-}
-]
 },
 {
 "page": 4,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 4,
-"number": "92019",
+"number": "92025",
 "head": [
 "BYR",
 "15",
@@ -3618,39 +3901,8 @@
 430
 ],
 [
-"Dahisar",
-434
-],
-[
-"Mira Road",
-439
-],
-[
 "Bhayandar",
-444
-]
-]
-},
-{
-"page": 4,
-"number": "94007",
-"head": [
-"VR",
-"12",
-"CAR"
-],
-"notes": [
-"Air",
-"Condition"
-],
-"stops": [
-[
-"Bhayandar",
-447
-],
-[
-"VIRAR",
-472
+452
 ]
 ]
 },
@@ -3784,6 +4036,61 @@
 },
 {
 "page": 4,
+"number": "98711",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+371
+],
+[
+"Mahim Jn.",
+396
+],
+[
+"BANDRA",
+400
+],
+[
+"Khar Road",
+404
+],
+[
+"Santa Cruz",
+407
+],
+[
+"Vile Parle",
+410
+],
+[
+"ANDHERI",
+414
+],
+[
+"Jogeshwari",
+418
+],
+[
+"Ram Mandir",
+421
+],
+[
+"Goregaon",
+425
+]
+]
+},
+{
+"page": 4,
 "number": "90087",
 "head": [
 "BVI",
@@ -3889,7 +4196,7 @@
 },
 {
 "page": 4,
-"number": "94111",
+"number": "94007",
 "head": [
 "BVI",
 "12",
@@ -4057,7 +4364,7 @@
 445
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 450
 ],
 [
@@ -4165,16 +4472,29 @@
 442
 ]
 ]
+}
+]
 },
 {
-"page": 4,
-"number": "92021",
+"page": 5,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 5,
+"number": "92027",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -4215,8 +4535,8 @@
 ]
 },
 {
-"page": 4,
-"number": "92023",
+"page": 5,
+"number": "92029",
 "head": [
 "VR",
 "15",
@@ -4252,8 +4572,8 @@
 ]
 },
 {
-"page": 4,
-"number": "92025",
+"page": 5,
+"number": "92031",
 "head": [
 "VR",
 "15",
@@ -4310,7 +4630,7 @@
 472
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 478
 ],
 [
@@ -4320,19 +4640,14 @@
 ]
 },
 {
-"page": 4,
+"page": 5,
 "number": "90097",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -4425,14 +4740,20 @@
 ]
 },
 {
-"page": 4,
-"number": "94107",
+"page": 5,
+"number": "94009",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
 "notes": [
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
 "Air",
 "Condition"
 ],
@@ -4506,15 +4827,110 @@
 454
 ]
 ]
-}
+},
+{
+"page": 5,
+"number": "98713",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+388
+],
+[
+"Mahim Jn.",
+413
+],
+[
+"BANDRA",
+417
+],
+[
+"Khar Road",
+421
+],
+[
+"Santa Cruz",
+424
+],
+[
+"Vile Parle",
+427
+],
+[
+"ANDHERI",
+431
+],
+[
+"Jogeshwari",
+435
+],
+[
+"Ram Mandir",
+438
+],
+[
+"Goregaon",
+442
+]
 ]
 },
 {
 "page": 5,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
+"number": "92033",
+"head": [
+"VR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+392
+],
+[
+"M'BAI CENTRAL (L)",
+402
+],
+[
+"DADAR",
+409
+],
+[
+"BANDRA",
+414
+],
+[
+"ANDHERI",
+424
+],
+[
+"BORIVALI",
+438
+],
+[
+"Bhayandar",
+448
+],
+[
+"Vasai Road",
+457
+],
+[
+"VIRAR",
+469
+]
+]
+},
 {
 "page": 5,
 "number": "90101",
@@ -4617,55 +5033,59 @@
 },
 {
 "page": 5,
-"number": "92027",
+"number": "94011",
 "head": [
-"VR",
-"15",
+"BYR",
+"12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"Air",
+"Condition"
+],
 "stops": [
 [
-"CHURCHGATE",
-392
-],
-[
-"M'BAI CENTRAL (L)",
-402
-],
-[
-"DADAR",
-409
-],
-[
-"BANDRA",
-414
-],
-[
-"ANDHERI",
-424
-],
-[
 "BORIVALI",
-438
-],
-[
-"Bhayandar",
-448
-],
-[
-"Vasai Road",
 457
 ],
 [
-"VIRAR",
-469
+"Bhayandar",
+472
 ]
 ]
 },
 {
 "page": 5,
-"number": "94009",
+"number": "94013",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"Bhayandar",
+447
+],
+[
+"VIRAR",
+472
+]
+]
+},
+{
+"page": 5,
+"number": "94015",
 "head": [
 "BVI",
 "12",
@@ -4774,7 +5194,7 @@
 },
 {
 "page": 5,
-"number": "90105",
+"number": "90103",
 "head": [
 "VR",
 "12",
@@ -4839,7 +5259,7 @@
 467
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 472
 ],
 [
@@ -4850,6 +5270,46 @@
 },
 {
 "page": 5,
+"number": "90105",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"Bhayandar",
+466
+],
+[
+"Naigaon",
+473
+],
+[
+"Vasai Road",
+478
+],
+[
+"Nallasopara",
+483
+],
+[
+"VIRAR",
+492
+]
+]
+}
+]
+},
+{
+"page": 6,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 6,
 "number": "90107",
 "head": [
 "GMN",
@@ -4937,22 +5397,115 @@
 ]
 },
 {
-"page": 5,
-"number": "94011",
+"page": 6,
+"number": "90109",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+402
+],
+[
+"Marine Lines",
+407
+],
+[
+"Charni Road",
+409
+],
+[
+"Grant Road",
+412
+],
+[
+"M'BAI CENTRAL (L)",
+412
+],
+[
+"DADAR",
+420
+],
+[
+"BANDRA",
+426
+],
+[
+"ANDHERI",
+436
+],
+[
+"BORIVALI",
+451
+]
+]
+},
+{
+"page": 6,
+"number": "98901",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+357
+],
+[
+"Mahim Jn.",
+430
+],
+[
+"BANDRA",
+434
+],
+[
+"Khar Road",
+438
+],
+[
+"Santa Cruz",
+441
+],
+[
+"Vile Parle",
+444
+],
+[
+"Jogeshwari",
+452
+],
+[
+"Ram Mandir",
+455
+],
+[
+"Goregaon",
+459
+]
+]
+},
+{
+"page": 6,
+"number": "94017",
 "head": [
 "VR",
 "12",
-"CAR",
-"Air"
+"CAR"
 ],
 "notes": [
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Air",
+"Condition"
 ],
 "stops": [
 [
@@ -5044,7 +5597,7 @@
 491
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 496
 ],
 [
@@ -5054,231 +5607,61 @@
 ]
 },
 {
-"page": 5,
-"number": "90109",
+"page": 6,
+"number": "90113",
 "head": [
-"BVI",
+"BSR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"P"
+],
 "stops": [
 [
 "CHURCHGATE",
-404
+410
 ],
 [
 "Marine Lines",
-407
-],
-[
-"Charni Road",
-409
-],
-[
-"Grant Road",
-412
-],
-[
-"M'BAI CENTRAL (L)",
-414
-],
-[
-"DADAR",
-421
-],
-[
-"BANDRA",
-426
-],
-[
-"ANDHERI",
-436
-],
-[
-"BORIVALI",
-451
-]
-]
-},
-{
-"page": 5,
-"number": "90111",
-"head": [
-"BVI",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-408
-],
-[
-"Marine Lines",
-411
-],
-[
-"Charni Road",
 413
 ],
 [
-"Grant Road",
-416
+"Charni Road",
+415
 ],
 [
-"M'BAI CENTRAL (L)",
+"Grant Road",
 418
 ],
 [
-"Mahalakshmi",
-421
+"M'BAI CENTRAL (L)",
+420
 ],
 [
-"Lower Parel",
-424
-],
-[
-"Prabhadevi",
+"DADAR",
 427
 ],
 [
-"DADAR",
-429
-],
-[
-"Matunga Road",
-431
-],
-[
-"Mahim Jn.",
-434
-],
-[
 "BANDRA",
-438
+432
 ],
 [
-"Khar Road",
+"ANDHERI",
 441
 ],
 [
-"Santa Cruz",
-443
-],
-[
-"Vile Parle",
-446
-],
-[
-"ANDHERI",
-452
-],
-[
-"Jogeshwari",
-455
-],
-[
-"Ram Mandir",
-458
-],
-[
-"Goregaon",
-460
-],
-[
-"Malad",
-464
-],
-[
-"Kandivli",
-467
-],
-[
 "BORIVALI",
-474
-]
-]
-},
-{
-"page": 5,
-"number": "90113",
-"head": [
-"VR",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-408
-],
-[
-"Marine Lines",
-411
-],
-[
-"Charni Road",
-413
-],
-[
-"Grant Road",
-416
-],
-[
-"M'BAI CENTRAL (L)",
-418
-],
-[
-"DADAR",
-425
-],
-[
-"BANDRA",
-430
-],
-[
-"ANDHERI",
-439
-],
-[
-"BORIVALI",
-453
-],
-[
-"Dahisar",
-457
-],
-[
-"Mira Road",
-462
-],
-[
-"Bhayandar",
-467
-],
-[
-"Naigaon",
-473
+454
 ],
 [
 "Vasai Road",
-478
-],
-[
-"Nalla Sopara",
-484
-],
-[
-"VIRAR",
-492
+476
 ]
 ]
 },
 {
-"page": 5,
+"page": 6,
 "number": "90115",
 "head": [
 "GMN",
@@ -5366,40 +5749,14 @@
 ]
 },
 {
-"page": 5,
-"number": "94109",
-"head": [
-"BYR",
-"12",
-"CAR"
-],
-"notes": [
-"Air",
-"Condition"
-],
-"stops": [
-[
-"BORIVALI",
-457
-],
-[
-"Bhayandar",
-472
-]
-]
-},
-{
-"page": 5,
-"number": "94123",
+"page": 6,
+"number": "94019",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"Air",
-"Condition"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -5492,8 +5849,8 @@
 ]
 },
 {
-"page": 5,
-"number": "92029",
+"page": 6,
+"number": "92035",
 "head": [
 "VR",
 "15",
@@ -5551,7 +5908,7 @@
 485
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 490
 ],
 [
@@ -5559,24 +5916,21 @@
 498
 ]
 ]
-}
-]
 },
 {
 "page": 6,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 6,
-"number": "92031",
+"number": "92037",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -5603,7 +5957,7 @@
 487
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 492
 ],
 [
@@ -5614,18 +5968,13 @@
 },
 {
 "page": 6,
-"number": "92033",
+"number": "92039",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "ANDHERI",
@@ -5676,7 +6025,7 @@
 508
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 513
 ],
 [
@@ -5804,7 +6153,7 @@
 513
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 518
 ],
 [
@@ -5815,13 +6164,16 @@
 },
 {
 "page": 6,
-"number": "90123",
+"number": "94021",
 "head": [
 "VR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -5972,9 +6324,17 @@
 491
 ]
 ]
+}
+]
 },
 {
-"page": 6,
+"page": 7,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 7,
 "number": "90127",
 "head": [
 "VR",
@@ -6040,7 +6400,7 @@
 496
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 501
 ],
 [
@@ -6050,7 +6410,7 @@
 ]
 },
 {
-"page": 6,
+"page": 7,
 "number": "90129",
 "head": [
 "BVI",
@@ -6150,7 +6510,62 @@
 ]
 },
 {
-"page": 6,
+"page": 7,
+"number": "98715",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+425
+],
+[
+"Mahim Jn.",
+452
+],
+[
+"BANDRA",
+456
+],
+[
+"Khar Road",
+460
+],
+[
+"Santa Cruz",
+463
+],
+[
+"Vile Parle",
+466
+],
+[
+"ANDHERI",
+470
+],
+[
+"Jogeshwari",
+474
+],
+[
+"Ram Mandir",
+477
+],
+[
+"Goregaon",
+481
+]
+]
+},
+{
+"page": 7,
 "number": "93009",
 "head": [
 "DRD",
@@ -6210,14 +6625,20 @@
 ]
 },
 {
-"page": 6,
+"page": 7,
 "number": "90131",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -6298,7 +6719,7 @@
 ]
 },
 {
-"page": 6,
+"page": 7,
 "number": "90133",
 "head": [
 "ADH",
@@ -6366,11 +6787,15 @@
 [
 "Vile Parle",
 474
+],
+[
+"ANDHERI",
+480
 ]
 ]
 },
 {
-"page": 6,
+"page": 7,
 "number": "90135",
 "head": [
 "BSR",
@@ -6422,8 +6847,8 @@
 ]
 },
 {
-"page": 6,
-"number": "92035",
+"page": 7,
+"number": "92041",
 "head": [
 "VR",
 "15",
@@ -6456,7 +6881,7 @@
 517
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 522
 ],
 [
@@ -6466,7 +6891,7 @@
 ]
 },
 {
-"page": 6,
+"page": 7,
 "number": "90139",
 "head": [
 "BVI",
@@ -6564,15 +6989,7 @@
 505
 ]
 ]
-}
-]
 },
-{
-"page": 7,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
 {
 "page": 7,
 "number": "90141",
@@ -6637,7 +7054,13 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"P",
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -6669,13 +7092,7 @@
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "Mahalakshmi",
@@ -6806,16 +7223,30 @@
 524
 ]
 ]
+}
+]
 },
 {
-"page": 7,
+"page": 8,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 8,
 "number": "90149",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -6896,14 +7327,16 @@
 ]
 },
 {
-"page": 7,
-"number": "94013",
+"page": 8,
+"number": "94023",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
 "notes": [
+"Air",
+"Condition",
 "Air",
 "Condition"
 ],
@@ -6947,7 +7380,7 @@
 ]
 },
 {
-"page": 7,
+"page": 8,
 "number": "90151",
 "head": [
 "BVI",
@@ -7047,7 +7480,7 @@
 ]
 },
 {
-"page": 7,
+"page": 8,
 "number": "90153",
 "head": [
 "VR",
@@ -7113,7 +7546,7 @@
 523
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 528
 ],
 [
@@ -7123,14 +7556,19 @@
 ]
 },
 {
-"page": 7,
-"number": "92037",
+"page": 8,
+"number": "92043",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "ANDHERI",
@@ -7181,7 +7619,7 @@
 542
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 547
 ],
 [
@@ -7191,7 +7629,7 @@
 ]
 },
 {
-"page": 7,
+"page": 8,
 "number": "90155",
 "head": [
 "BA",
@@ -7251,7 +7689,62 @@
 ]
 },
 {
-"page": 7,
+"page": 8,
+"number": "98717",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+456
+],
+[
+"Mahim Jn.",
+481
+],
+[
+"BANDRA",
+485
+],
+[
+"Khar Road",
+489
+],
+[
+"Santa Cruz",
+492
+],
+[
+"Vile Parle",
+495
+],
+[
+"ANDHERI",
+499
+],
+[
+"Jogeshwari",
+503
+],
+[
+"Ram Mandir",
+506
+],
+[
+"Goregaon",
+510
+]
+]
+},
+{
+"page": 8,
 "number": "90157",
 "head": [
 "GMN",
@@ -7339,8 +7832,8 @@
 ]
 },
 {
-"page": 7,
-"number": "94015",
+"page": 8,
+"number": "94025",
 "head": [
 "VR",
 "12",
@@ -7408,7 +7901,7 @@
 526
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 531
 ],
 [
@@ -7418,14 +7911,19 @@
 ]
 },
 {
-"page": 7,
-"number": "92039",
+"page": 8,
+"number": "92045",
 "head": [
 "BYR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -7436,18 +7934,10 @@
 519
 ]
 ]
-}
-]
 },
 {
 "page": 8,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 8,
-"number": "92041",
+"number": "92047",
 "head": [
 "BSR",
 "15",
@@ -7600,7 +8090,7 @@
 548
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 553
 ],
 [
@@ -7617,12 +8107,7 @@
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -7713,9 +8198,17 @@
 527
 ]
 ]
+}
+]
 },
 {
-"page": 8,
+"page": 9,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 9,
 "number": "93011",
 "head": [
 "DRD",
@@ -7775,7 +8268,7 @@
 ]
 },
 {
-"page": 8,
+"page": 9,
 "number": "90165",
 "head": [
 "ADH",
@@ -7786,8 +8279,7 @@
 "NOT",
 "ON",
 "SUN",
-"&",
-"HOLIDAY"
+"ONLY"
 ],
 "stops": [
 [
@@ -7853,7 +8345,7 @@
 ]
 },
 {
-"page": 8,
+"page": 9,
 "number": "90167",
 "head": [
 "VR",
@@ -7919,17 +8411,17 @@
 534
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 539
 ],
 [
 "VIRAR",
-545
+548
 ]
 ]
 },
 {
-"page": 8,
+"page": 9,
 "number": "90169",
 "head": [
 "BVI",
@@ -8029,7 +8521,58 @@
 ]
 },
 {
-"page": 8,
+"page": 9,
+"number": "98903",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+413
+],
+[
+"Mahim Jn.",
+492
+],
+[
+"BANDRA",
+496
+],
+[
+"Khar Road",
+501
+],
+[
+"Santa Cruz",
+504
+],
+[
+"Vile Parle",
+507
+],
+[
+"Jogeshwari",
+515
+],
+[
+"Ram Mandir",
+518
+],
+[
+"Goregaon",
+523
+]
+]
+},
+{
+"page": 9,
 "number": "90171",
 "head": [
 "BVI",
@@ -8065,7 +8608,7 @@
 ]
 },
 {
-"page": 8,
+"page": 9,
 "number": "90173",
 "head": [
 "GMN",
@@ -8153,34 +8696,39 @@
 ]
 },
 {
-"page": 8,
+"page": 9,
 "number": "90175",
 "head": [
 "ADH",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
-474
+475
 ],
 [
 "Marine Lines",
-477
+478
 ],
 [
 "Charni Road",
-479
+481
 ],
 [
 "Grant Road",
-482
+483
 ],
 [
 "M'BAI CENTRAL (L)",
-484
+485
 ],
 [
 "Mahalakshmi",
@@ -8229,8 +8777,8 @@
 ]
 },
 {
-"page": 8,
-"number": "94017",
+"page": 9,
+"number": "94027",
 "head": [
 "VR",
 "12",
@@ -8238,13 +8786,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -8304,7 +8846,7 @@
 544
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 549
 ],
 [
@@ -8314,7 +8856,7 @@
 ]
 },
 {
-"page": 8,
+"page": 9,
 "number": "90179",
 "head": [
 "BVI",
@@ -8325,23 +8867,23 @@
 "stops": [
 [
 "CHURCHGATE",
-477
+478
 ],
 [
 "Marine Lines",
-480
+481
 ],
 [
 "Charni Road",
-482
+484
 ],
 [
 "Grant Road",
-485
+486
 ],
 [
 "M'BAI CENTRAL (L)",
-487
+488
 ],
 [
 "Mahalakshmi",
@@ -8414,8 +8956,8 @@
 ]
 },
 {
-"page": 8,
-"number": "92043",
+"page": 9,
+"number": "92049",
 "head": [
 "VR",
 "15",
@@ -8452,7 +8994,7 @@
 548
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 553
 ],
 [
@@ -8460,15 +9002,7 @@
 559
 ]
 ]
-}
-]
 },
-{
-"page": 9,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
 {
 "page": 9,
 "number": "90181",
@@ -8477,7 +9011,9 @@
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"P"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -8600,9 +9136,72 @@
 545
 ]
 ]
+}
+]
 },
 {
-"page": 9,
+"page": 10,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 10,
+"number": "98719",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+484
+],
+[
+"Mahim Jn.",
+509
+],
+[
+"BANDRA",
+513
+],
+[
+"Khar Road",
+517
+],
+[
+"Santa Cruz",
+520
+],
+[
+"Vile Parle",
+523
+],
+[
+"ANDHERI",
+527
+],
+[
+"Jogeshwari",
+531
+],
+[
+"Ram Mandir",
+534
+],
+[
+"Goregaon",
+538
+]
+]
+},
+{
+"page": 10,
 "number": "90185",
 "head": [
 "VR",
@@ -8636,7 +9235,7 @@
 570
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 575
 ],
 [
@@ -8646,14 +9245,19 @@
 ]
 },
 {
-"page": 9,
-"number": "92045",
+"page": 10,
+"number": "92051",
 "head": [
 "BYR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -8674,8 +9278,8 @@
 ]
 },
 {
-"page": 9,
-"number": "92047",
+"page": 10,
+"number": "92053",
 "head": [
 "VR",
 "15",
@@ -8728,7 +9332,7 @@
 554
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 559
 ],
 [
@@ -8738,7 +9342,7 @@
 ]
 },
 {
-"page": 9,
+"page": 10,
 "number": "93013",
 "head": [
 "DRD",
@@ -8754,7 +9358,7 @@
 ]
 },
 {
-"page": 9,
+"page": 10,
 "number": "90187",
 "head": [
 "BVI",
@@ -8854,7 +9458,7 @@
 ]
 },
 {
-"page": 9,
+"page": 10,
 "number": "90189",
 "head": [
 "VR",
@@ -8908,7 +9512,7 @@
 558
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 564
 ],
 [
@@ -8918,7 +9522,7 @@
 ]
 },
 {
-"page": 9,
+"page": 10,
 "number": "90191",
 "head": [
 "ADH",
@@ -8994,7 +9598,7 @@
 ]
 },
 {
-"page": 9,
+"page": 10,
 "number": "90193",
 "head": [
 "BVI",
@@ -9035,8 +9639,8 @@
 ]
 },
 {
-"page": 9,
-"number": "92049",
+"page": 10,
+"number": "92055",
 "head": [
 "VR",
 "15",
@@ -9075,8 +9679,8 @@
 ]
 },
 {
-"page": 9,
-"number": "92051",
+"page": 10,
+"number": "92057",
 "head": [
 "VR",
 "15",
@@ -9118,7 +9722,7 @@
 572
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 577
 ],
 [
@@ -9128,7 +9732,7 @@
 ]
 },
 {
-"page": 9,
+"page": 10,
 "number": "90195",
 "head": [
 "BYR",
@@ -9194,15 +9798,7 @@
 571
 ]
 ]
-}
-]
 },
-{
-"page": 10,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
 {
 "page": 10,
 "number": "90197",
@@ -9302,16 +9898,29 @@
 562
 ]
 ]
+}
+]
 },
 {
-"page": 10,
+"page": 11,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 11,
 "number": "90199",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -9392,7 +10001,7 @@
 ]
 },
 {
-"page": 10,
+"page": 11,
 "number": "90201",
 "head": [
 "VR",
@@ -9458,7 +10067,7 @@
 575
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 580
 ],
 [
@@ -9468,7 +10077,7 @@
 ]
 },
 {
-"page": 10,
+"page": 11,
 "number": "90203",
 "head": [
 "BVI",
@@ -9568,7 +10177,7 @@
 ]
 },
 {
-"page": 10,
+"page": 11,
 "number": "90205",
 "head": [
 "BVI",
@@ -9668,8 +10277,8 @@
 ]
 },
 {
-"page": 10,
-"number": "94113",
+"page": 11,
+"number": "94029",
 "head": [
 "VR",
 "12",
@@ -9737,7 +10346,7 @@
 580
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 585
 ],
 [
@@ -9747,7 +10356,62 @@
 ]
 },
 {
-"page": 10,
+"page": 11,
+"number": "98905",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+459
+],
+[
+"Mahim Jn.",
+533
+],
+[
+"BANDRA",
+537
+],
+[
+"Khar Road",
+541
+],
+[
+"Santa Cruz",
+544
+],
+[
+"Vile Parle",
+547
+],
+[
+"ANDHERI",
+551
+],
+[
+"Jogeshwari",
+555
+],
+[
+"Ram Mandir",
+558
+],
+[
+"Goregaon",
+562
+]
+]
+},
+{
+"page": 11,
 "number": "90209",
 "head": [
 "GMN",
@@ -9840,11 +10504,11 @@
 ]
 },
 {
-"page": 10,
-"number": "90211",
+"page": 11,
+"number": "92059",
 "head": [
 "BVI",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -9876,7 +10540,7 @@
 ]
 },
 {
-"page": 10,
+"page": 11,
 "number": "90213",
 "head": [
 "VR",
@@ -9930,7 +10594,7 @@
 584
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 589
 ],
 [
@@ -9940,8 +10604,8 @@
 ]
 },
 {
-"page": 10,
-"number": "92053",
+"page": 11,
+"number": "92061",
 "head": [
 "VR",
 "15",
@@ -9950,65 +10614,41 @@
 "notes": [],
 "stops": [
 [
-"ANDHERI",
-557
-],
-[
-"Jogeshwari",
-561
-],
-[
-"Ram Mandir",
-564
-],
-[
-"Goregaon",
-566
-],
-[
-"Malad",
-570
-],
-[
-"Kandivli",
-573
-],
-[
 "BORIVALI",
-577
+567
 ],
 [
 "Dahisar",
-581
+571
 ],
 [
 "Mira Road",
-586
+576
 ],
 [
 "Bhayandar",
-591
+581
 ],
 [
 "Naigaon",
-597
+586
 ],
 [
 "Vasai Road",
-602
+591
 ],
 [
-"Nalla Sopara",
-607
+"Nallasopara",
+596
 ],
 [
 "VIRAR",
-613
+601
 ]
 ]
 },
 {
-"page": 10,
+"page": 11,
 "number": "90215",
 "head": [
 "BVI",
@@ -10108,7 +10748,7 @@
 ]
 },
 {
-"page": 10,
+"page": 11,
 "number": "90217",
 "head": [
 "BSR",
@@ -10164,64 +10804,83 @@
 ]
 },
 {
-"page": 10,
-"number": "92055",
+"page": 11,
+"number": "92063",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
+"ANDHERI",
+557
+],
+[
+"Jogeshwari",
+561
+],
+[
+"Ram Mandir",
+564
+],
+[
+"Goregaon",
+566
+],
+[
+"Malad",
+570
+],
+[
+"Kandivli",
+573
+],
+[
 "BORIVALI",
-567
+577
 ],
 [
 "Dahisar",
-571
-],
-[
-"Mira Road",
-576
-],
-[
-"Bhayandar",
 581
 ],
 [
-"Naigaon",
+"Mira Road",
 586
 ],
 [
-"Vasai Road",
+"Bhayandar",
 591
 ],
 [
-"Nalla Sopara",
-596
+"Naigaon",
+597
+],
+[
+"Vasai Road",
+602
+],
+[
+"Nallasopara",
+607
 ],
 [
 "VIRAR",
-601
+613
 ]
 ]
 }
 ]
 },
 {
-"page": 11,
+"page": 12,
 "labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
+"header_line": "W.E.F 01.09.2026",
 "footnotes": [],
 "trains": [
 {
-"page": 11,
+"page": 12,
 "number": "90219",
 "head": [
 "GMN",
@@ -10309,7 +10968,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90221",
 "head": [
 "BVI",
@@ -10365,14 +11024,20 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90223",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY",
+"P"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -10397,14 +11062,74 @@
 ]
 },
 {
-"page": 11,
-"number": "92057",
+"page": 12,
+"number": "98721",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+522
+],
+[
+"Mahim Jn.",
+548
+],
+[
+"BANDRA",
+552
+],
+[
+"Khar Road",
+556
+],
+[
+"Santa Cruz",
+559
+],
+[
+"Vile Parle",
+562
+],
+[
+"ANDHERI",
+566
+],
+[
+"Jogeshwari",
+570
+],
+[
+"Ram Mandir",
+573
+],
+[
+"Goregaon",
+577
+]
+]
+},
+{
+"page": 12,
+"number": "92065",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "ANDHERI",
@@ -10455,7 +11180,7 @@
 615
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 621
 ],
 [
@@ -10465,7 +11190,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90225",
 "head": [
 "BVI",
@@ -10565,8 +11290,8 @@
 ]
 },
 {
-"page": 11,
-"number": "94019",
+"page": 12,
+"number": "94031",
 "head": [
 "BVI",
 "12",
@@ -10610,7 +11335,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "93015",
 "head": [
 "DRD",
@@ -10670,7 +11395,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90227",
 "head": [
 "ADH",
@@ -10746,7 +11471,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90229",
 "head": [
 "BVI",
@@ -10846,8 +11571,8 @@
 ]
 },
 {
-"page": 11,
-"number": "94021",
+"page": 12,
+"number": "94033",
 "head": [
 "VR",
 "12",
@@ -10903,7 +11628,7 @@
 601
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 606
 ],
 [
@@ -10913,7 +11638,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90231",
 "head": [
 "GMN",
@@ -11001,7 +11726,7 @@
 ]
 },
 {
-"page": 11,
+"page": 12,
 "number": "90233",
 "head": [
 "VR",
@@ -11055,7 +11780,7 @@
 607
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 612
 ],
 [
@@ -11063,9 +11788,17 @@
 620
 ]
 ]
+}
+]
 },
 {
-"page": 11,
+"page": 13,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 13,
 "number": "90235",
 "head": [
 "ADH",
@@ -11139,17 +11872,9 @@
 585
 ]
 ]
-}
-]
 },
 {
-"page": 12,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 12,
+"page": 13,
 "number": "90237",
 "head": [
 "BYR",
@@ -11163,25 +11888,17 @@
 586
 ],
 [
-"Dahisar",
-591
-],
-[
-"Mira Road",
-596
-],
-[
 "Bhayandar",
-603
+600
 ]
 ]
 },
 {
-"page": 12,
-"number": "90239",
+"page": 13,
+"number": "92067",
 "head": [
 "BVI",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -11213,14 +11930,74 @@
 ]
 },
 {
-"page": 12,
+"page": 13,
+"number": "98723",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+542
+],
+[
+"Mahim Jn.",
+567
+],
+[
+"BANDRA",
+571
+],
+[
+"Khar Road",
+575
+],
+[
+"Santa Cruz",
+578
+],
+[
+"Vile Parle",
+581
+],
+[
+"ANDHERI",
+585
+],
+[
+"Jogeshwari",
+589
+],
+[
+"Ram Mandir",
+592
+],
+[
+"Goregaon",
+596
+]
+]
+},
+{
+"page": 13,
 "number": "90241",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -11305,11 +12082,15 @@
 [
 "Kandivli",
 602
+],
+[
+"BORIVALI",
+608
 ]
 ]
 },
 {
-"page": 12,
+"page": 13,
 "number": "90243",
 "head": [
 "VR",
@@ -11363,7 +12144,7 @@
 610
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 616
 ],
 [
@@ -11373,14 +12154,20 @@
 ]
 },
 {
-"page": 12,
+"page": 13,
 "number": "90245",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"P",
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -11405,7 +12192,7 @@
 ]
 },
 {
-"page": 12,
+"page": 13,
 "number": "90247",
 "head": [
 "GMN",
@@ -11498,10 +12285,10 @@
 ]
 },
 {
-"page": 12,
-"number": "92211",
+"page": 13,
+"number": "92069",
 "head": [
-"NSP",
+"BYR",
 "15",
 "CAR"
 ],
@@ -11542,44 +12329,57 @@
 [
 "Bhayandar",
 606
-],
-[
-"Naigaon",
-611
-],
-[
-"Vasai Road",
-618
-],
-[
-"Nalla Sopara",
-625
 ]
 ]
 },
 {
-"page": 12,
-"number": "92059",
+"page": 13,
+"number": "92071",
 "head": [
-"BYR",
+"NSP",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
 600
 ],
 [
+"Dahisar",
+605
+],
+[
+"Mira Road",
+610
+],
+[
 "Bhayandar",
-614
+615
+],
+[
+"Naigaon",
+620
+],
+[
+"Vasai Road",
+625
+],
+[
+"Nallasopara",
+631
 ]
 ]
 },
 {
-"page": 12,
-"number": "92061",
+"page": 13,
+"number": "92073",
 "head": [
 "VR",
 "15",
@@ -11612,7 +12412,7 @@
 634
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 639
 ],
 [
@@ -11622,7 +12422,7 @@
 ]
 },
 {
-"page": 12,
+"page": 13,
 "number": "90251",
 "head": [
 "BVI",
@@ -11714,21 +12514,22 @@
 [
 "Kandivli",
 609
+],
+[
+"BORIVALI",
+615
 ]
 ]
 },
 {
-"page": 12,
-"number": "94125",
+"page": 13,
+"number": "90253",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"Air",
-"Condition"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -11807,9 +12608,17 @@
 607
 ]
 ]
+}
+]
 },
 {
-"page": 12,
+"page": 14,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 14,
 "number": "90255",
 "head": [
 "BVI",
@@ -11820,23 +12629,23 @@
 "stops": [
 [
 "CHURCHGATE",
-553
+554
 ],
 [
 "M'BAI CENTRAL (L)",
-560
+561
 ],
 [
 "DADAR",
-567
+568
 ],
 [
 "BANDRA",
-572
+573
 ],
 [
 "ANDHERI",
-581
+582
 ],
 [
 "BORIVALI",
@@ -11845,8 +12654,8 @@
 ]
 },
 {
-"page": 12,
-"number": "92063",
+"page": 14,
+"number": "92075",
 "head": [
 "BSR",
 "15",
@@ -11879,18 +12688,10 @@
 644
 ]
 ]
-}
-]
 },
 {
-"page": 13,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 13,
-"number": "92065",
+"page": 14,
+"number": "92077",
 "head": [
 "VR",
 "15",
@@ -11943,7 +12744,7 @@
 628
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 633
 ],
 [
@@ -11953,82 +12754,19 @@
 ]
 },
 {
-"page": 13,
-"number": "92067",
-"head": [
-"VR",
-"15",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"ANDHERI",
-599
-],
-[
-"Jogeshwari",
-604
-],
-[
-"Ram Mandir",
-607
-],
-[
-"Goregaon",
-609
-],
-[
-"Malad",
-613
-],
-[
-"Kandivli",
-616
-],
-[
-"BORIVALI",
-623
-],
-[
-"Dahisar",
-627
-],
-[
-"Mira Road",
-632
-],
-[
-"Bhayandar",
-637
-],
-[
-"Naigaon",
-643
-],
-[
-"Vasai Road",
-648
-],
-[
-"Nalla Sopara",
-653
-],
-[
-"VIRAR",
-661
-]
-]
-},
-{
-"page": 13,
+"page": 14,
 "number": "90257",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -12092,39 +12830,107 @@
 ],
 [
 "ANDHERI",
-603
+602
 ],
 [
 "Jogeshwari",
-606
+605
 ],
 [
 "Ram Mandir",
-609
+608
 ],
 [
 "Goregaon",
-611
+610
 ],
 [
 "Malad",
-615
+614
 ],
 [
 "Kandivli",
-618
+617
 ],
 [
 "BORIVALI",
-625
+624
 ]
 ]
 },
 {
-"page": 13,
-"number": "94023",
+"page": 14,
+"number": "92079",
 "head": [
 "VR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"ANDHERI",
+605
+],
+[
+"Jogeshwari",
+609
+],
+[
+"Ram Mandir",
+612
+],
+[
+"Goregaon",
+614
+],
+[
+"Malad",
+618
+],
+[
+"Kandivli",
+621
+],
+[
+"BORIVALI",
+627
+],
+[
+"Dahisar",
+632
+],
+[
+"Mira Road",
+637
+],
+[
+"Bhayandar",
+642
+],
+[
+"Naigaon",
+648
+],
+[
+"Vasai Road",
+653
+],
+[
+"Nallasopara",
+658
+],
+[
+"VIRAR",
+665
+]
+]
+},
+{
+"page": 14,
+"number": "94037",
+"head": [
+"BVI",
 "12",
 "CAR"
 ],
@@ -12168,39 +12974,11 @@
 [
 "BORIVALI",
 607
-],
-[
-"Dahisar",
-611
-],
-[
-"Mira Road",
-616
-],
-[
-"Bhayandar",
-621
-],
-[
-"Naigaon",
-626
-],
-[
-"Vasai Road",
-631
-],
-[
-"Nalla Sopara",
-636
-],
-[
-"VIRAR",
-644
 ]
 ]
 },
 {
-"page": 13,
+"page": 14,
 "number": "90259",
 "head": [
 "GMN",
@@ -12294,10 +13072,10 @@
 ]
 },
 {
-"page": 13,
-"number": "94025",
+"page": 14,
+"number": "94039",
 "head": [
-"BVI",
+"VR",
 "12",
 "CAR"
 ],
@@ -12329,18 +13107,91 @@
 [
 "BORIVALI",
 611
+],
+[
+"Bhayandar",
+621
+],
+[
+"Vasai Road",
+631
+],
+[
+"VIRAR",
+644
 ]
 ]
 },
 {
-"page": 13,
-"number": "90263",
+"page": 14,
+"number": "98725",
 "head": [
-"ADH",
+"C.R.GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+566
+],
+[
+"Mahim Jn.",
+591
+],
+[
+"BANDRA",
+595
+],
+[
+"Khar Road",
+599
+],
+[
+"Santa Cruz",
+602
+],
+[
+"Vile Parle",
+605
+],
+[
+"ANDHERI",
+609
+],
+[
+"Jogeshwari",
+613
+],
+[
+"Ram Mandir",
+616
+],
+[
+"Goregaon",
+622
+]
+]
+},
+{
+"page": 14,
+"number": "90263",
+"head": [
+"BA",
+"12",
+"CAR"
+],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -12389,23 +13240,11 @@
 [
 "BANDRA",
 595
-],
-[
-"Khar Road",
-598
-],
-[
-"Santa Cruz",
-601
-],
-[
-"Vile Parle",
-604
 ]
 ]
 },
 {
-"page": 13,
+"page": 14,
 "number": "90265",
 "head": [
 "BVI",
@@ -12505,8 +13344,8 @@
 ]
 },
 {
-"page": 13,
-"number": "94027",
+"page": 14,
+"number": "94041",
 "head": [
 "VR",
 "12",
@@ -12514,7 +13353,13 @@
 ],
 "notes": [
 "Air",
-"Condition"
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
 ],
 "stops": [
 [
@@ -12527,11 +13372,11 @@
 ],
 [
 "DADAR",
-585
+586
 ],
 [
 "BANDRA",
-590
+591
 ],
 [
 "ANDHERI",
@@ -12556,8 +13401,8 @@
 ]
 },
 {
-"page": 13,
-"number": "90269",
+"page": 14,
+"number": "90267",
 "head": [
 "GMN",
 "12",
@@ -12642,10 +13487,18 @@
 625
 ]
 ]
+}
+]
 },
 {
-"page": 13,
-"number": "90271",
+"page": 15,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 15,
+"number": "90269",
 "head": [
 "BVI",
 "12",
@@ -12663,11 +13516,11 @@
 ],
 [
 "DADAR",
-588
+589
 ],
 [
 "BANDRA",
-593
+594
 ],
 [
 "ANDHERI",
@@ -12680,8 +13533,8 @@
 ]
 },
 {
-"page": 13,
-"number": "90273",
+"page": 15,
+"number": "90271",
 "head": [
 "BYR",
 "12",
@@ -12792,8 +13645,8 @@
 ]
 },
 {
-"page": 13,
-"number": "90275",
+"page": 15,
+"number": "90273",
 "head": [
 "VR",
 "12",
@@ -12858,7 +13711,7 @@
 645
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 650
 ],
 [
@@ -12866,107 +13719,10 @@
 657
 ]
 ]
-}
-]
 },
 {
-"page": 14,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 14,
-"number": "92069",
-"head": [
-"VR",
-"15",
-"CAR"
-],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
-"stops": [
-[
-"DADAR",
-595
-],
-[
-"BANDRA",
-601
-],
-[
-"ANDHERI",
-609
-],
-[
-"BORIVALI",
-624
-],
-[
-"Dahisar",
-628
-],
-[
-"Mira Road",
-633
-],
-[
-"Bhayandar",
-638
-],
-[
-"Naigaon",
-644
-],
-[
-"Vasai Road",
-650
-],
-[
-"Nalla Sopara",
-655
-],
-[
-"VIRAR",
-665
-]
-]
-},
-{
-"page": 14,
-"number": "93017",
-"head": [
-"DRD",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"BORIVALI",
-626
-],
-[
-"Bhayandar",
-641
-],
-[
-"Vasai Road",
-653
-],
-[
-"VIRAR",
-665
-]
-]
-},
-{
-"page": 14,
-"number": "90275A",
+"page": 15,
+"number": "90275",
 "head": [
 "VR",
 "12",
@@ -12987,7 +13743,7 @@
 654
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 659
 ],
 [
@@ -12997,14 +13753,19 @@
 ]
 },
 {
-"page": 14,
+"page": 15,
 "number": "90277",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -13097,7 +13858,35 @@
 ]
 },
 {
-"page": 14,
+"page": 15,
+"number": "93017",
+"head": [
+"DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"BORIVALI",
+626
+],
+[
+"Bhayandar",
+641
+],
+[
+"Vasai Road",
+653
+],
+[
+"VIRAR",
+665
+]
+]
+},
+{
+"page": 15,
 "number": "90279",
 "head": [
 "ADH",
@@ -13173,10 +13962,10 @@
 ]
 },
 {
-"page": 14,
-"number": "92071",
+"page": 15,
+"number": "92081",
 "head": [
-"NSP",
+"VR",
 "15",
 "CAR"
 ],
@@ -13184,40 +13973,44 @@
 "stops": [
 [
 "ANDHERI",
-613
+609
 ],
 [
 "BORIVALI",
-627
+624
 ],
 [
 "Dahisar",
-632
+629
 ],
 [
 "Mira Road",
-637
+634
 ],
 [
 "Bhayandar",
-642
+639
 ],
 [
 "Naigaon",
-648
+645
 ],
 [
 "Vasai Road",
-654
+650
 ],
 [
-"Nalla Sopara",
-660
+"Nallasopara",
+655
+],
+[
+"VIRAR",
+662
 ]
 ]
 },
 {
-"page": 14,
+"page": 15,
 "number": "90281",
 "head": [
 "BVI",
@@ -13317,7 +14110,7 @@
 ]
 },
 {
-"page": 14,
+"page": 15,
 "number": "90283",
 "head": [
 "BVI",
@@ -13344,16 +14137,16 @@
 ],
 [
 "ANDHERI",
-616
+614
 ],
 [
 "BORIVALI",
-631
+629
 ]
 ]
 },
 {
-"page": 14,
+"page": 15,
 "number": "90285",
 "head": [
 "BVI",
@@ -13453,7 +14246,7 @@
 ]
 },
 {
-"page": 14,
+"page": 15,
 "number": "90287",
 "head": [
 "VR",
@@ -13464,51 +14257,51 @@
 "stops": [
 [
 "CHURCHGATE",
-588
+587
 ],
 [
 "M'BAI CENTRAL (L)",
-596
+595
 ],
 [
 "DADAR",
-603
+602
 ],
 [
 "BANDRA",
-609
+608
 ],
 [
 "ANDHERI",
-619
+618
 ],
 [
 "BORIVALI",
-633
+632
 ],
 [
 "Dahisar",
-637
+636
 ],
 [
 "Mira Road",
-642
+641
 ],
 [
 "Bhayandar",
-647
+646
 ],
 [
 "Naigaon",
-653
+651
 ],
 [
 "Vasai Road",
-658
+656
 ],
 [
-"Nalla Sopara",
-664
+"Nallasopara",
+661
 ],
 [
 "VIRAR",
@@ -13517,20 +14310,14 @@
 ]
 },
 {
-"page": 14,
+"page": 15,
 "number": "90289",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -13609,9 +14396,125 @@
 647
 ]
 ]
+}
+]
 },
 {
-"page": 14,
+"page": 16,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 16,
+"number": "92083",
+"head": [
+"NSP",
+"15",
+"CAR"
+],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
+"stops": [
+[
+"CHURCHGATE",
+592
+],
+[
+"M'BAI CENTRAL (L)",
+601
+],
+[
+"DADAR",
+609
+],
+[
+"BANDRA",
+615
+],
+[
+"ANDHERI",
+625
+],
+[
+"BORIVALI",
+642
+],
+[
+"Bhayandar",
+652
+],
+[
+"Vasai Road",
+662
+],
+[
+"Nallasopara",
+668
+]
+]
+},
+{
+"page": 16,
+"number": "98727",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+595
+],
+[
+"Mahim Jn.",
+621
+],
+[
+"BANDRA",
+625
+],
+[
+"Khar Road",
+629
+],
+[
+"Santa Cruz",
+632
+],
+[
+"Vile Parle",
+635
+],
+[
+"ANDHERI",
+639
+],
+[
+"Jogeshwari",
+643
+],
+[
+"Ram Mandir",
+646
+],
+[
+"Goregaon",
+650
+]
+]
+},
+{
+"page": 16,
 "number": "90291",
 "head": [
 "BVI",
@@ -13711,14 +14614,17 @@
 ]
 },
 {
-"page": 14,
-"number": "90293",
+"page": 16,
+"number": "94043",
 "head": [
 "ADH",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -13779,22 +14685,18 @@
 [
 "Vile Parle",
 636
+],
+[
+"ANDHERI",
+641
 ]
-]
-}
 ]
 },
 {
-"page": 15,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 15,
+"page": 16,
 "number": "90295",
 "head": [
-"BVI",
+"MDD",
 "12",
 "CAR"
 ],
@@ -13806,28 +14708,28 @@
 ],
 [
 "M'BAI CENTRAL (L)",
-604
+605
 ],
 [
 "DADAR",
-611
+612
 ],
 [
 "BANDRA",
-616
+618
 ],
 [
 "ANDHERI",
-626
+628
 ],
 [
-"BORIVALI",
-642
+"Malad",
+637
 ]
 ]
 },
 {
-"page": 15,
+"page": 16,
 "number": "90297",
 "head": [
 "BVI",
@@ -13927,8 +14829,8 @@
 ]
 },
 {
-"page": 15,
-"number": "92073",
+"page": 16,
+"number": "92085",
 "head": [
 "VR",
 "15",
@@ -13938,15 +14840,15 @@
 "stops": [
 [
 "DADAR",
-613
+615
 ],
 [
 "BANDRA",
-620
+622
 ],
 [
 "ANDHERI",
-630
+631
 ],
 [
 "BORIVALI",
@@ -13973,7 +14875,7 @@
 669
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 674
 ],
 [
@@ -13983,7 +14885,7 @@
 ]
 },
 {
-"page": 15,
+"page": 16,
 "number": "90299",
 "head": [
 "GMN",
@@ -14071,8 +14973,8 @@
 ]
 },
 {
-"page": 15,
-"number": "93019",
+"page": 16,
+"number": "93203",
 "head": [
 "DRD",
 "12",
@@ -14083,18 +14985,6 @@
 [
 "CHURCHGATE",
 603
-],
-[
-"Marine Lines",
-606
-],
-[
-"Charni Road",
-608
-],
-[
-"Grant Road",
-611
 ],
 [
 "M'BAI CENTRAL (L)",
@@ -14131,8 +15021,8 @@
 ]
 },
 {
-"page": 15,
-"number": "92075",
+"page": 16,
+"number": "92089",
 "head": [
 "VR",
 "15",
@@ -14142,7 +15032,7 @@
 "stops": [
 [
 "ANDHERI",
-637
+636
 ],
 [
 "BORIVALI",
@@ -14169,7 +15059,7 @@
 676
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 681
 ],
 [
@@ -14179,19 +15069,14 @@
 ]
 },
 {
-"page": 15,
+"page": 16,
 "number": "90301",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -14284,7 +15169,7 @@
 ]
 },
 {
-"page": 15,
+"page": 16,
 "number": "90303",
 "head": [
 "BVI",
@@ -14320,8 +15205,8 @@
 ]
 },
 {
-"page": 15,
-"number": "92077",
+"page": 16,
+"number": "92091",
 "head": [
 "VR",
 "15",
@@ -14354,7 +15239,7 @@
 685
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 690
 ],
 [
@@ -14362,9 +15247,17 @@
 697
 ]
 ]
+}
+]
 },
 {
-"page": 15,
+"page": 17,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 17,
 "number": "90305",
 "head": [
 "BVI",
@@ -14464,7 +15357,7 @@
 ]
 },
 {
-"page": 15,
+"page": 17,
 "number": "90307",
 "head": [
 "MDD",
@@ -14500,8 +15393,8 @@
 ]
 },
 {
-"page": 15,
-"number": "92079",
+"page": 17,
+"number": "92093",
 "head": [
 "VR",
 "15",
@@ -14511,8 +15404,7 @@
 "NOT",
 "ON",
 "SUN",
-"ONLY",
-"T"
+"ONLY"
 ],
 "stops": [
 [
@@ -14532,17 +15424,13 @@
 686
 ],
 [
-"Nalla Sopara",
-691
-],
-[
 "VIRAR",
 697
 ]
 ]
 },
 {
-"page": 15,
+"page": 17,
 "number": "90309",
 "head": [
 "GMN",
@@ -14550,10 +15438,9 @@
 "CAR"
 ],
 "notes": [
-"NOT",
-"ON",
 "SUN",
-"ONLY"
+"&",
+"HOLIDAY"
 ],
 "stops": [
 [
@@ -14630,20 +15517,12 @@
 ],
 [
 "Goregaon",
-666
+667
 ]
-]
-}
 ]
 },
 {
-"page": 16,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 16,
+"page": 17,
 "number": "90311",
 "head": [
 "BVI",
@@ -14743,7 +15622,7 @@
 ]
 },
 {
-"page": 16,
+"page": 17,
 "number": "90313",
 "head": [
 "VR",
@@ -14754,19 +15633,31 @@
 "stops": [
 [
 "CHURCHGATE",
-617
+619
+],
+[
+"Marine Lines",
+620
+],
+[
+"Charni Road",
+622
+],
+[
+"Grant Road",
+625
 ],
 [
 "M'BAI CENTRAL (L)",
-627
+629
 ],
 [
 "DADAR",
-634
+636
 ],
 [
 "BANDRA",
-640
+641
 ],
 [
 "ANDHERI",
@@ -14797,7 +15688,7 @@
 692
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 698
 ],
 [
@@ -14807,14 +15698,18 @@
 ]
 },
 {
-"page": 16,
+"page": 17,
 "number": "90315",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -14907,20 +15802,42 @@
 ]
 },
 {
-"page": 16,
-"number": "92081",
+"page": 17,
+"number": "98729",
 "head": [
-"VR",
-"15",
+"C.R.GMN",
+"12",
 "CAR"
 ],
 "notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
+"EX",
+"CSMT"
 ],
 "stops": [
+[
+"Prabhadevi",
+622
+],
+[
+"Mahim Jn.",
+647
+],
+[
+"BANDRA",
+651
+],
+[
+"Khar Road",
+655
+],
+[
+"Santa Cruz",
+658
+],
+[
+"Vile Parle",
+661
+],
 [
 "ANDHERI",
 665
@@ -14935,67 +15852,57 @@
 ],
 [
 "Goregaon",
-674
-],
-[
-"Malad",
-678
-],
-[
-"Kandivli",
-681
-],
-[
-"BORIVALI",
-687
-],
-[
-"Dahisar",
-690
-],
-[
-"Mira Road",
-695
-],
-[
-"Bhayandar",
-700
-],
-[
-"Naigaon",
-706
-],
-[
-"Vasai Road",
-711
-],
-[
-"Nalla Sopara",
-716
-],
-[
-"VIRAR",
-722
+676
 ]
 ]
 },
 {
-"page": 16,
-"number": "94029",
+"page": 17,
+"number": "92095",
 "head": [
 "BVI",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+624
+],
+[
+"M'BAI CENTRAL (L)",
+635
+],
+[
+"DADAR",
+643
+],
+[
+"BANDRA",
+648
+],
+[
+"ANDHERI",
+657
+],
+[
+"BORIVALI",
+672
+]
+]
+},
+{
+"page": 17,
+"number": "94045",
+"head": [
+"GMN",
 "12",
 "CAR"
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -15072,64 +15979,16 @@
 ],
 [
 "Goregaon",
-677
-],
-[
-"Malad",
-681
-],
-[
-"Kandivli",
-684
-],
-[
-"BORIVALI",
-691
+680
 ]
 ]
 },
 {
-"page": 16,
-"number": "90317",
-"head": [
-"BVI",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-624
-],
-[
-"M'BAI CENTRAL (L)",
-635
-],
-[
-"DADAR",
-643
-],
-[
-"BANDRA",
-648
-],
-[
-"ANDHERI",
-657
-],
-[
-"BORIVALI",
-672
-]
-]
-},
-{
-"page": 16,
-"number": "90319",
+"page": 17,
+"number": "92097",
 "head": [
 "VR",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -15159,7 +16018,7 @@
 704
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 709
 ],
 [
@@ -15169,7 +16028,67 @@
 ]
 },
 {
-"page": 16,
+"page": 17,
+"number": "92099",
+"head": [
+"BSR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"ANDHERI",
+669
+],
+[
+"Jogeshwari",
+673
+],
+[
+"Ram Mandir",
+676
+],
+[
+"Goregaon",
+678
+],
+[
+"Malad",
+682
+],
+[
+"Kandivli",
+685
+],
+[
+"BORIVALI",
+693
+],
+[
+"Dahisar",
+698
+],
+[
+"Mira Road",
+703
+],
+[
+"Bhayandar",
+708
+],
+[
+"Naigaon",
+714
+],
+[
+"Vasai Road",
+720
+]
+]
+},
+{
+"page": 17,
 "number": "90321",
 "head": [
 "BVI",
@@ -15244,32 +16163,42 @@
 ],
 [
 "Jogeshwari",
-675
+676
 ],
 [
 "Ram Mandir",
-678
+679
 ],
 [
 "Goregaon",
-680
+681
 ],
 [
 "Malad",
-684
+685
 ],
 [
 "Kandivli",
-687
+688
 ],
 [
 "BORIVALI",
-694
+695
 ]
+]
+}
 ]
 },
 {
-"page": 16,
+"page": 18,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"*NOT ON SUNDAY"
+],
+"trains": [
+{
+"page": 18,
 "number": "90323",
 "head": [
 "VR",
@@ -15323,7 +16252,7 @@
 699
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 704
 ],
 [
@@ -15333,7 +16262,7 @@
 ]
 },
 {
-"page": 16,
+"page": 18,
 "number": "90325",
 "head": [
 "ADH",
@@ -15409,8 +16338,8 @@
 ]
 },
 {
-"page": 16,
-"number": "94031",
+"page": 18,
+"number": "94047",
 "head": [
 "BVI",
 "12",
@@ -15454,7 +16383,7 @@
 ]
 },
 {
-"page": 16,
+"page": 18,
 "number": "90329",
 "head": [
 "BVI",
@@ -15554,8 +16483,8 @@
 ]
 },
 {
-"page": 16,
-"number": "94033",
+"page": 18,
+"number": "94049",
 "head": [
 "BYR",
 "12",
@@ -15603,24 +16532,19 @@
 698
 ]
 ]
-}
-]
 },
 {
-"page": 17,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 17,
+"page": 18,
 "number": "90333",
 "head": [
 "NSP",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOS*",
+"NOS"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -15731,20 +16655,25 @@
 728
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 733
 ]
 ]
 },
 {
-"page": 17,
-"number": "92083",
+"page": 18,
+"number": "92101",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "DADAR",
@@ -15783,17 +16712,17 @@
 705
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 710
 ],
 [
 "VIRAR",
-717
+718
 ]
 ]
 },
 {
-"page": 17,
+"page": 18,
 "number": "90337",
 "head": [
 "BCL",
@@ -15825,14 +16754,19 @@
 ]
 },
 {
-"page": 17,
+"page": 18,
 "number": "90339",
 "head": [
 "MDD",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -15861,7 +16795,7 @@
 ]
 },
 {
-"page": 17,
+"page": 18,
 "number": "90341",
 "head": [
 "BVI",
@@ -15961,7 +16895,7 @@
 ]
 },
 {
-"page": 17,
+"page": 18,
 "number": "90343",
 "head": [
 "ADH",
@@ -16033,11 +16967,66 @@
 ]
 },
 {
-"page": 17,
-"number": "90345",
+"page": 18,
+"number": "98731",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+648
+],
+[
+"Mahim Jn.",
+673
+],
+[
+"BANDRA",
+676
+],
+[
+"Khar Road",
+680
+],
+[
+"Santa Cruz",
+683
+],
+[
+"Vile Parle",
+686
+],
+[
+"ANDHERI",
+690
+],
+[
+"Jogeshwari",
+694
+],
+[
+"Ram Mandir",
+697
+],
+[
+"Goregaon",
+701
+]
+]
+},
+{
+"page": 18,
+"number": "92103",
 "head": [
 "VR",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -16087,7 +17076,7 @@
 715
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 720
 ],
 [
@@ -16095,9 +17084,17 @@
 727
 ]
 ]
+}
+]
 },
 {
-"page": 17,
+"page": 19,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 19,
 "number": "93021",
 "head": [
 "DRD",
@@ -16113,7 +17110,7 @@
 ]
 },
 {
-"page": 17,
+"page": 19,
 "number": "90347",
 "head": [
 "BVI",
@@ -16149,7 +17146,7 @@
 ]
 },
 {
-"page": 17,
+"page": 19,
 "number": "90349",
 "head": [
 "BYR",
@@ -16261,7 +17258,7 @@
 ]
 },
 {
-"page": 17,
+"page": 19,
 "number": "90351",
 "head": [
 "GMN",
@@ -16349,8 +17346,8 @@
 ]
 },
 {
-"page": 17,
-"number": "94035",
+"page": 19,
+"number": "94051",
 "head": [
 "VR",
 "12",
@@ -16358,13 +17355,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -16412,7 +17403,7 @@
 722
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 727
 ],
 [
@@ -16422,8 +17413,8 @@
 ]
 },
 {
-"page": 17,
-"number": "92085",
+"page": 19,
+"number": "92105",
 "head": [
 "VR",
 "15",
@@ -16456,7 +17447,7 @@
 723
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 728
 ],
 [
@@ -16464,17 +17455,9 @@
 736
 ]
 ]
-}
-]
 },
 {
-"page": 18,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 18,
+"page": 19,
 "number": "90353",
 "head": [
 "BVI",
@@ -16574,7 +17557,7 @@
 ]
 },
 {
-"page": 18,
+"page": 19,
 "number": "90355",
 "head": [
 "VR",
@@ -16628,7 +17611,7 @@
 728
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 733
 ],
 [
@@ -16638,7 +17621,7 @@
 ]
 },
 {
-"page": 18,
+"page": 19,
 "number": "90357",
 "head": [
 "BVI",
@@ -16738,39 +17721,7 @@
 ]
 },
 {
-"page": 18,
-"number": "90359",
-"head": [
-"BCL",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-660
-],
-[
-"Marine Lines",
-663
-],
-[
-"Charni Road",
-665
-],
-[
-"Grant Road",
-668
-],
-[
-"M'BAI CENTRAL (L)",
-670
-]
-]
-},
-{
-"page": 18,
+"page": 19,
 "number": "90361",
 "head": [
 "MDD",
@@ -16818,7 +17769,7 @@
 ]
 },
 {
-"page": 18,
+"page": 19,
 "number": "93023",
 "head": [
 "DRD",
@@ -16834,7 +17785,7 @@
 ]
 },
 {
-"page": 18,
+"page": 19,
 "number": "90363",
 "head": [
 "BVI",
@@ -16934,7 +17885,7 @@
 ]
 },
 {
-"page": 18,
+"page": 19,
 "number": "90365",
 "head": [
 "VR",
@@ -17000,7 +17951,7 @@
 737
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 742
 ],
 [
@@ -17008,9 +17959,17 @@
 750
 ]
 ]
+}
+]
 },
 {
-"page": 18,
+"page": 20,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 20,
 "number": "90369",
 "head": [
 "VR",
@@ -17044,7 +18003,7 @@
 753
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 758
 ],
 [
@@ -17054,7 +18013,7 @@
 ]
 },
 {
-"page": 18,
+"page": 20,
 "number": "90371",
 "head": [
 "GMN",
@@ -17142,7 +18101,7 @@
 ]
 },
 {
-"page": 18,
+"page": 20,
 "number": "90373",
 "head": [
 "BVI",
@@ -17242,7 +18201,62 @@
 ]
 },
 {
-"page": 18,
+"page": 20,
+"number": "98733",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+672
+],
+[
+"Mahim Jn.",
+697
+],
+[
+"BANDRA",
+701
+],
+[
+"Khar Road",
+705
+],
+[
+"Santa Cruz",
+708
+],
+[
+"Vile Parle",
+711
+],
+[
+"ANDHERI",
+715
+],
+[
+"Jogeshwari",
+719
+],
+[
+"Ram Mandir",
+722
+],
+[
+"Goregaon",
+726
+]
+]
+},
+{
+"page": 20,
 "number": "90375",
 "head": [
 "VR",
@@ -17308,7 +18322,7 @@
 741
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 747
 ],
 [
@@ -17318,17 +18332,14 @@
 ]
 },
 {
-"page": 18,
-"number": "94127",
+"page": 20,
+"number": "90377",
 "head": [
 "BCL",
 "12",
 "CAR"
 ],
-"notes": [
-"Air",
-"Condition"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -17351,17 +18362,9 @@
 682
 ]
 ]
-}
-]
 },
 {
-"page": 19,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 19,
+"page": 20,
 "number": "90379",
 "head": [
 "BVI",
@@ -17409,7 +18412,7 @@
 ]
 },
 {
-"page": 19,
+"page": 20,
 "number": "90381",
 "head": [
 "BVI",
@@ -17509,8 +18512,8 @@
 ]
 },
 {
-"page": 19,
-"number": "92087",
+"page": 20,
+"number": "92107",
 "head": [
 "VR",
 "15",
@@ -17543,7 +18546,7 @@
 767
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 772
 ],
 [
@@ -17553,8 +18556,8 @@
 ]
 },
 {
-"page": 19,
-"number": "94037",
+"page": 20,
+"number": "94053",
 "head": [
 "VR",
 "12",
@@ -17622,7 +18625,7 @@
 746
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 751
 ],
 [
@@ -17632,7 +18635,7 @@
 ]
 },
 {
-"page": 19,
+"page": 20,
 "number": "90385",
 "head": [
 "GMN",
@@ -17643,8 +18646,7 @@
 "NOT",
 "ON",
 "SUN",
-"&",
-"HOLIDAY"
+"ONLY"
 ],
 "stops": [
 [
@@ -17726,7 +18728,7 @@
 ]
 },
 {
-"page": 19,
+"page": 20,
 "number": "90387",
 "head": [
 "BVI",
@@ -17774,7 +18776,7 @@
 ]
 },
 {
-"page": 19,
+"page": 20,
 "number": "90389",
 "head": [
 "BCL",
@@ -17804,16 +18806,29 @@
 691
 ]
 ]
+}
+]
 },
 {
-"page": 19,
+"page": 21,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 21,
 "number": "90391",
 "head": [
 "MDD",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -17854,8 +18869,8 @@
 ]
 },
 {
-"page": 19,
-"number": "92089",
+"page": 21,
+"number": "92109",
 "head": [
 "VR",
 "15",
@@ -17912,24 +18927,25 @@
 771
 ],
 [
-"Nalla Sopara",
-776
-],
-[
 "VIRAR",
 783
 ]
 ]
 },
 {
-"page": 19,
+"page": 21,
 "number": "90393",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -18022,8 +19038,8 @@
 ]
 },
 {
-"page": 19,
-"number": "92091",
+"page": 21,
+"number": "92111",
 "head": [
 "VR",
 "15",
@@ -18056,28 +19072,12 @@
 733
 ],
 [
-"Dahisar",
-736
-],
-[
-"Mira Road",
-741
-],
-[
 "Bhayandar",
 746
 ],
 [
-"Naigaon",
-752
-],
-[
 "Vasai Road",
-756
-],
-[
-"Nalla Sopara",
-761
+754
 ],
 [
 "VIRAR",
@@ -18086,10 +19086,10 @@
 ]
 },
 {
-"page": 19,
+"page": 21,
 "number": "90395",
 "head": [
-"BCL",
+"BYR",
 "12",
 "CAR"
 ],
@@ -18114,12 +19114,143 @@
 [
 "M'BAI CENTRAL (L)",
 697
+],
+[
+"Mahalakshmi",
+700
+],
+[
+"Lower Parel",
+703
+],
+[
+"Prabhadevi",
+706
+],
+[
+"DADAR",
+708
+],
+[
+"Matunga Road",
+711
+],
+[
+"Mahim Jn.",
+714
+],
+[
+"BANDRA",
+719
+],
+[
+"Khar Road",
+722
+],
+[
+"Santa Cruz",
+725
+],
+[
+"Vile Parle",
+728
+],
+[
+"ANDHERI",
+733
+],
+[
+"Jogeshwari",
+737
+],
+[
+"Ram Mandir",
+739
+],
+[
+"Goregaon",
+742
+],
+[
+"Malad",
+746
+],
+[
+"Kandivli",
+749
+],
+[
+"BORIVALI",
+754
+],
+[
+"Dahisar",
+758
+],
+[
+"Mira Road",
+763
+],
+[
+"Bhayandar",
+770
 ]
 ]
 },
 {
-"page": 19,
-"number": "94115",
+"page": 21,
+"number": "98907",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+637
+],
+[
+"Mahim Jn.",
+710
+],
+[
+"BANDRA",
+714
+],
+[
+"Khar Road",
+718
+],
+[
+"Santa Cruz",
+721
+],
+[
+"Vile Parle",
+724
+],
+[
+"Jogeshwari",
+732
+],
+[
+"Ram Mandir",
+735
+],
+[
+"Goregaon",
+739
+]
+]
+},
+{
+"page": 21,
+"number": "94055",
 "head": [
 "BYR",
 "12",
@@ -18179,86 +19310,10 @@
 751
 ]
 ]
-}
-]
 },
 {
-"page": 20,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 20,
+"page": 21,
 "number": "90399",
-"head": [
-"BYR",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"BANDRA",
-717
-],
-[
-"Khar Road",
-721
-],
-[
-"Santa Cruz",
-723
-],
-[
-"Vile Parle",
-726
-],
-[
-"ANDHERI",
-731
-],
-[
-"Jogeshwari",
-734
-],
-[
-"Ram Mandir",
-737
-],
-[
-"Goregaon",
-739
-],
-[
-"Malad",
-743
-],
-[
-"Kandivli",
-746
-],
-[
-"BORIVALI",
-752
-],
-[
-"Dahisar",
-757
-],
-[
-"Mira Road",
-762
-],
-[
-"Bhayandar",
-770
-]
-]
-},
-{
-"page": 20,
-"number": "90401",
 "head": [
 "BVI",
 "12",
@@ -18268,35 +19323,35 @@
 "stops": [
 [
 "CHURCHGATE",
-693
+690
 ],
 [
 "Marine Lines",
-696
+694
 ],
 [
 "Charni Road",
-698
+696
 ],
 [
 "Grant Road",
-701
+699
 ],
 [
 "M'BAI CENTRAL (L)",
-703
+701
 ],
 [
 "Mahalakshmi",
-706
+705
 ],
 [
 "Lower Parel",
-709
+708
 ],
 [
 "Prabhadevi",
-712
+711
 ],
 [
 "DADAR",
@@ -18312,27 +19367,27 @@
 ],
 [
 "BANDRA",
-723
+725
 ],
 [
 "Khar Road",
-726
-],
-[
-"Santa Cruz",
 728
 ],
 [
+"Santa Cruz",
+730
+],
+[
 "Vile Parle",
-731
+733
 ],
 [
 "ANDHERI",
-736
+738
 ],
 [
 "Jogeshwari",
-739
+740
 ],
 [
 "Ram Mandir",
@@ -18340,25 +19395,25 @@
 ],
 [
 "Goregaon",
-744
+745
 ],
 [
 "Malad",
-748
+749
 ],
 [
 "Kandivli",
-751
+753
 ],
 [
 "BORIVALI",
-757
+759
 ]
 ]
 },
 {
-"page": 20,
-"number": "90403",
+"page": 21,
+"number": "90401",
 "head": [
 "NSP",
 "12",
@@ -18425,19 +19480,49 @@
 ]
 },
 {
-"page": 20,
+"page": 21,
+"number": "94057",
+"head": [
+"BCL",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
+],
+"stops": [
+[
+"CHURCHGATE",
+695
+],
+[
+"Marine Lines",
+698
+],
+[
+"Charni Road",
+700
+],
+[
+"Grant Road",
+703
+],
+[
+"M'BAI CENTRAL (L)",
+705
+]
+]
+},
+{
+"page": 21,
 "number": "90405",
 "head": [
 "BSR",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -18498,19 +19583,14 @@
 ]
 },
 {
-"page": 20,
-"number": "92093",
+"page": 21,
+"number": "92113",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "ANDHERI",
@@ -18567,7 +19647,7 @@
 ]
 },
 {
-"page": 20,
+"page": 21,
 "number": "90407",
 "head": [
 "VR",
@@ -18689,9 +19769,20 @@
 800
 ]
 ]
+}
+]
 },
 {
-"page": 20,
+"page": 22,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"* 92115 Will Not Halt",
+"at Bandra & Borivali"
+],
+"trains": [
+{
+"page": 22,
 "number": "90409",
 "head": [
 "BVI",
@@ -18791,14 +19882,19 @@
 ]
 },
 {
-"page": 20,
+"page": 22,
 "number": "90411",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -18891,8 +19987,47 @@
 ]
 },
 {
-"page": 20,
-"number": "94039",
+"page": 22,
+"number": "92115",
+"head": [
+"VR",
+"15",
+"CAR"
+],
+"notes": [
+"P*",
+"P*"
+],
+"stops": [
+[
+"DADAR",
+720
+],
+[
+"ANDHERI",
+734
+],
+[
+"Dahisar",
+749
+],
+[
+"Bhayandar",
+754
+],
+[
+"Vasai Road",
+769
+],
+[
+"VIRAR",
+779
+]
+]
+},
+{
+"page": 22,
+"number": "94059",
 "head": [
 "VR",
 "12",
@@ -18937,36 +20072,40 @@
 ],
 [
 "BORIVALI",
-748
+750
 ],
 [
 "Dahisar",
-753
+755
 ],
 [
 "Mira Road",
-758
+760
 ],
 [
 "Bhayandar",
-763
+765
 ],
 [
 "Naigaon",
-769
+771
 ],
 [
 "Vasai Road",
-773
+776
+],
+[
+"Nallasopara",
+781
 ],
 [
 "VIRAR",
-788
+789
 ]
 ]
 },
 {
-"page": 20,
+"page": 22,
 "number": "90413",
 "head": [
 "BVI",
@@ -19066,95 +20205,63 @@
 ]
 },
 {
-"page": 20,
-"number": "92095",
+"page": 22,
+"number": "98735",
 "head": [
-"VR",
-"15",
-"CAR"
-],
-"notes": [
-"Passing",
-"Passing"
-],
-"stops": [
-[
-"DADAR",
-726
-],
-[
-"ANDHERI",
-741
-],
-[
-"Dahisar",
-753
-],
-[
-"Bhayandar",
-758
-],
-[
-"Vasai Road",
-765
-],
-[
-"VIRAR",
-776
-]
-]
-},
-{
-"page": 20,
-"number": "90415",
-"head": [
-"MDD",
+"C.R.GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"EX",
+"CSMT"
+],
 "stops": [
 [
-"CHURCHGATE",
-711
+"Prabhadevi",
+708
 ],
 [
-"Marine Lines",
-714
-],
-[
-"Charni Road",
-716
-],
-[
-"Grant Road",
-719
-],
-[
-"M'BAI CENTRAL (L)",
-721
-],
-[
-"DADAR",
-730
+"Mahim Jn.",
+733
 ],
 [
 "BANDRA",
 737
 ],
 [
-"ANDHERI",
-745
+"Khar Road",
+741
 ],
 [
-"Malad",
-756
+"Santa Cruz",
+744
+],
+[
+"Vile Parle",
+747
+],
+[
+"ANDHERI",
+751
+],
+[
+"Jogeshwari",
+755
+],
+[
+"Ram Mandir",
+758
+],
+[
+"Goregaon",
+762
 ]
 ]
 },
 {
-"page": 20,
-"number": "92097",
+"page": 22,
+"number": "92117",
 "head": [
 "VR",
 "15",
@@ -19211,21 +20318,17 @@
 804
 ],
 [
+"Nallasopara",
+809
+],
+[
 "VIRAR",
 815
 ]
 ]
-}
-]
 },
 {
-"page": 21,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 21,
+"page": 22,
 "number": "93025",
 "head": [
 "DRD",
@@ -19241,20 +20344,14 @@
 ]
 },
 {
-"page": 21,
-"number": "90417",
+"page": 22,
+"number": "90415",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -19335,14 +20432,19 @@
 ]
 },
 {
-"page": 21,
-"number": "90419",
+"page": 22,
+"number": "90417",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -19435,7 +20537,7 @@
 ]
 },
 {
-"page": 21,
+"page": 22,
 "number": "90421",
 "head": [
 "VR",
@@ -19501,7 +20603,7 @@
 793
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 798
 ],
 [
@@ -19511,7 +20613,7 @@
 ]
 },
 {
-"page": 21,
+"page": 22,
 "number": "90423",
 "head": [
 "BVI",
@@ -19522,96 +20624,96 @@
 "stops": [
 [
 "CHURCHGATE",
-722
+723
 ],
 [
 "Marine Lines",
-725
+726
 ],
 [
 "Charni Road",
-727
+728
 ],
 [
 "Grant Road",
-730
+731
 ],
 [
 "M'BAI CENTRAL (L)",
-732
+733
 ],
 [
 "Mahalakshmi",
-735
+736
 ],
 [
 "Lower Parel",
-738
+739
 ],
 [
 "Prabhadevi",
-741
+742
 ],
 [
 "DADAR",
-743
+744
 ],
 [
 "Matunga Road",
-745
+746
 ],
 [
 "Mahim Jn.",
-748
+749
 ],
 [
 "BANDRA",
-752
+753
 ],
 [
 "Khar Road",
-755
+756
 ],
 [
 "Santa Cruz",
-757
+758
 ],
 [
 "Vile Parle",
-760
+761
 ],
 [
 "ANDHERI",
-765
+766
 ],
 [
 "Jogeshwari",
-769
+770
 ],
 [
 "Ram Mandir",
-772
+773
 ],
 [
 "Goregaon",
-774
+775
 ],
 [
 "Malad",
-778
+779
 ],
 [
 "Kandivli",
-781
+782
 ],
 [
 "BORIVALI",
-787
+788
 ]
 ]
 },
 {
-"page": 21,
+"page": 22,
 "number": "90425",
 "head": [
 "BYR",
@@ -19669,9 +20771,17 @@
 787
 ]
 ]
+}
+]
 },
 {
-"page": 21,
+"page": 23,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 23,
 "number": "90427",
 "head": [
 "BVI",
@@ -19682,103 +20792,108 @@
 "stops": [
 [
 "CHURCHGATE",
-725
+726
 ],
 [
 "Marine Lines",
-728
+729
 ],
 [
 "Charni Road",
-730
+731
 ],
 [
 "Grant Road",
-733
+734
 ],
 [
 "M'BAI CENTRAL (L)",
-735
+736
 ],
 [
 "Mahalakshmi",
-738
+739
 ],
 [
 "Lower Parel",
-741
+742
 ],
 [
 "Prabhadevi",
-744
+745
 ],
 [
 "DADAR",
-746
+747
 ],
 [
 "Matunga Road",
-748
+749
 ],
 [
 "Mahim Jn.",
-751
+752
 ],
 [
 "BANDRA",
-755
+756
 ],
 [
 "Khar Road",
-758
+759
 ],
 [
 "Santa Cruz",
-760
+761
 ],
 [
 "Vile Parle",
-763
+764
 ],
 [
 "ANDHERI",
-768
+769
 ],
 [
 "Jogeshwari",
-772
+773
 ],
 [
 "Ram Mandir",
-775
+776
 ],
 [
 "Goregaon",
-777
+778
 ],
 [
 "Malad",
-781
+782
 ],
 [
 "Kandivli",
-784
+785
 ],
 [
 "BORIVALI",
-790
+791
 ]
 ]
 },
 {
-"page": 21,
-"number": "92099",
+"page": 23,
+"number": "92119",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -19825,7 +20940,7 @@
 800
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 805
 ],
 [
@@ -19835,8 +20950,8 @@
 ]
 },
 {
-"page": 21,
-"number": "92101",
+"page": 23,
+"number": "92121",
 "head": [
 "VR",
 "15",
@@ -19874,7 +20989,7 @@
 808
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 813
 ],
 [
@@ -19884,8 +20999,8 @@
 ]
 },
 {
-"page": 21,
-"number": "92103",
+"page": 23,
+"number": "92123",
 "head": [
 "VR",
 "15",
@@ -19904,139 +21019,6 @@
 ],
 [
 "Jogeshwari",
-775
-],
-[
-"Ram Mandir",
-778
-],
-[
-"Goregaon",
-780
-],
-[
-"Malad",
-784
-],
-[
-"Kandivli",
-787
-],
-[
-"BORIVALI",
-793
-],
-[
-"Dahisar",
-797
-],
-[
-"Mira Road",
-802
-],
-[
-"Bhayandar",
-807
-],
-[
-"Naigaon",
-813
-],
-[
-"Vasai Road",
-818
-],
-[
-"Nalla Sopara",
-823
-],
-[
-"VIRAR",
-831
-]
-]
-},
-{
-"page": 21,
-"number": "90431",
-"head": [
-"GMN",
-"12",
-"CAR"
-],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
-"stops": [
-[
-"CHURCHGATE",
-728
-],
-[
-"Marine Lines",
-731
-],
-[
-"Charni Road",
-733
-],
-[
-"Grant Road",
-736
-],
-[
-"M'BAI CENTRAL (L)",
-738
-],
-[
-"Mahalakshmi",
-741
-],
-[
-"Lower Parel",
-744
-],
-[
-"Prabhadevi",
-747
-],
-[
-"DADAR",
-749
-],
-[
-"Matunga Road",
-751
-],
-[
-"Mahim Jn.",
-754
-],
-[
-"BANDRA",
-758
-],
-[
-"Khar Road",
-761
-],
-[
-"Santa Cruz",
-763
-],
-[
-"Vile Parle",
-766
-],
-[
-"ANDHERI",
-772
-],
-[
-"Jogeshwari",
 776
 ],
 [
@@ -20045,15 +21027,55 @@
 ],
 [
 "Goregaon",
-783
+781
+],
+[
+"Malad",
+785
+],
+[
+"Kandivli",
+788
+],
+[
+"BORIVALI",
+794
+],
+[
+"Dahisar",
+798
+],
+[
+"Mira Road",
+803
+],
+[
+"Bhayandar",
+808
+],
+[
+"Naigaon",
+814
+],
+[
+"Vasai Road",
+819
+],
+[
+"Nallasopara",
+824
+],
+[
+"VIRAR",
+831
 ]
 ]
 },
 {
-"page": 21,
-"number": "90433",
+"page": 23,
+"number": "90431",
 "head": [
-"BVI",
+"GMN",
 "12",
 "CAR"
 ],
@@ -20061,43 +21083,98 @@
 "stops": [
 [
 "CHURCHGATE",
-731
+729
 ],
 [
 "Marine Lines",
-734
+732
 ],
 [
 "Charni Road",
-736
+734
 ],
 [
 "Grant Road",
-739
+737
 ],
 [
 "M'BAI CENTRAL (L)",
-741
+739
 ],
 [
 "Mahalakshmi",
-744
+742
 ],
 [
 "Lower Parel",
-747
+745
 ],
 [
 "Prabhadevi",
-750
+748
 ],
 [
 "DADAR",
-752
+750
 ],
 [
 "Matunga Road",
-754
+752
+],
+[
+"Mahim Jn.",
+755
+],
+[
+"BANDRA",
+759
+],
+[
+"Khar Road",
+762
+],
+[
+"Santa Cruz",
+764
+],
+[
+"Vile Parle",
+767
+],
+[
+"ANDHERI",
+773
+],
+[
+"Jogeshwari",
+777
+],
+[
+"Ram Mandir",
+780
+],
+[
+"Goregaon",
+784
+]
+]
+},
+{
+"page": 23,
+"number": "98737",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+732
 ],
 [
 "Mahim Jn.",
@@ -20109,15 +21186,15 @@
 ],
 [
 "Khar Road",
-764
+765
 ],
 [
 "Santa Cruz",
-767
+768
 ],
 [
 "Vile Parle",
-770
+771
 ],
 [
 "ANDHERI",
@@ -20133,24 +21210,112 @@
 ],
 [
 "Goregaon",
-784
-],
-[
-"Malad",
-788
-],
-[
-"Kandivli",
-791
-],
-[
-"BORIVALI",
-797
+786
 ]
 ]
 },
 {
-"page": 21,
+"page": 23,
+"number": "90433",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+732
+],
+[
+"Marine Lines",
+735
+],
+[
+"Charni Road",
+737
+],
+[
+"Grant Road",
+740
+],
+[
+"M'BAI CENTRAL (L)",
+742
+],
+[
+"Mahalakshmi",
+745
+],
+[
+"Lower Parel",
+748
+],
+[
+"Prabhadevi",
+751
+],
+[
+"DADAR",
+753
+],
+[
+"Matunga Road",
+755
+],
+[
+"Mahim Jn.",
+758
+],
+[
+"BANDRA",
+762
+],
+[
+"Khar Road",
+765
+],
+[
+"Santa Cruz",
+768
+],
+[
+"Vile Parle",
+771
+],
+[
+"ANDHERI",
+776
+],
+[
+"Jogeshwari",
+780
+],
+[
+"Ram Mandir",
+783
+],
+[
+"Goregaon",
+785
+],
+[
+"Malad",
+789
+],
+[
+"Kandivli",
+792
+],
+[
+"BORIVALI",
+798
+]
+]
+},
+{
+"page": 23,
 "number": "90435",
 "head": [
 "BVI",
@@ -20196,17 +21361,9 @@
 778
 ]
 ]
-}
-]
 },
 {
-"page": 22,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 22,
+"page": 23,
 "number": "90437",
 "head": [
 "BVI",
@@ -20306,8 +21463,8 @@
 ]
 },
 {
-"page": 22,
-"number": "94041",
+"page": 23,
+"number": "94063",
 "head": [
 "VR",
 "12",
@@ -20375,7 +21532,7 @@
 ]
 },
 {
-"page": 22,
+"page": 23,
 "number": "90441",
 "head": [
 "BVI",
@@ -20386,7 +21543,8 @@
 "NOT",
 "ON",
 "SUN",
-"ONLY"
+"&",
+"HOLIDAY"
 ],
 "stops": [
 [
@@ -20480,7 +21638,7 @@
 ]
 },
 {
-"page": 22,
+"page": 23,
 "number": "90443",
 "head": [
 "BSR",
@@ -20548,7 +21706,7 @@
 ]
 },
 {
-"page": 22,
+"page": 23,
 "number": "90445",
 "head": [
 "BVI",
@@ -20646,9 +21804,17 @@
 807
 ]
 ]
+}
+]
 },
 {
-"page": 22,
+"page": 24,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 24,
 "number": "90447",
 "head": [
 "BVI",
@@ -20748,7 +21914,7 @@
 ]
 },
 {
-"page": 22,
+"page": 24,
 "number": "90449",
 "head": [
 "VR",
@@ -20866,7 +22032,7 @@
 839
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 844
 ],
 [
@@ -20876,8 +22042,8 @@
 ]
 },
 {
-"page": 22,
-"number": "94043",
+"page": 24,
+"number": "94065",
 "head": [
 "VR",
 "12",
@@ -20939,19 +22105,71 @@
 ]
 },
 {
-"page": 22,
+"page": 24,
+"number": "91393",
+"head": [
+"WGN",
+"1",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT",
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
+"stops": [
+[
+"Prabhadevi",
+756
+],
+[
+"Mahim Jn.",
+780
+],
+[
+"BANDRA",
+784
+],
+[
+"Khar Road",
+788
+],
+[
+"Santa Cruz",
+791
+],
+[
+"Vile Parle",
+794
+],
+[
+"Jogeshwari",
+802
+],
+[
+"Ram Mandir",
+805
+],
+[
+"Goregaon",
+809
+]
+]
+},
+{
+"page": 24,
 "number": "90453",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -21044,8 +22262,8 @@
 ]
 },
 {
-"page": 22,
-"number": "94045",
+"page": 24,
+"number": "94067",
 "head": [
 "VR",
 "12",
@@ -21053,7 +22271,13 @@
 ],
 "notes": [
 "Air",
-"Condition"
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
 ],
 "stops": [
 [
@@ -21113,7 +22337,7 @@
 828
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 833
 ],
 [
@@ -21123,8 +22347,8 @@
 ]
 },
 {
-"page": 22,
-"number": "90457",
+"page": 24,
+"number": "90455",
 "head": [
 "BYR",
 "12",
@@ -21132,6 +22356,22 @@
 ],
 "notes": [],
 "stops": [
+[
+"BANDRA",
+785
+],
+[
+"Khar Road",
+789
+],
+[
+"Santa Cruz",
+792
+],
+[
+"Vile Parle",
+795
+],
 [
 "ANDHERI",
 800
@@ -21175,8 +22415,8 @@
 ]
 },
 {
-"page": 22,
-"number": "90459",
+"page": 24,
+"number": "90457",
 "head": [
 "GMN",
 "12",
@@ -21230,19 +22470,19 @@
 ],
 [
 "BANDRA",
-787
+788
 ],
 [
 "Khar Road",
-790
+791
 ],
 [
 "Santa Cruz",
-793
+794
 ],
 [
 "Vile Parle",
-796
+797
 ],
 [
 "ANDHERI",
@@ -21263,8 +22503,8 @@
 ]
 },
 {
-"page": 22,
-"number": "90461",
+"page": 24,
+"number": "90459",
 "head": [
 "BVI",
 "12",
@@ -21361,18 +22601,10 @@
 826
 ]
 ]
-}
-]
 },
 {
-"page": 23,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 23,
-"number": "90463",
+"page": 24,
+"number": "90461",
 "head": [
 "VR",
 "12",
@@ -21437,7 +22669,7 @@
 833
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 838
 ],
 [
@@ -21447,8 +22679,8 @@
 ]
 },
 {
-"page": 23,
-"number": "94047",
+"page": 24,
+"number": "94069",
 "head": [
 "BVI",
 "12",
@@ -21456,13 +22688,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -21556,14 +22782,19 @@
 ]
 },
 {
-"page": 23,
-"number": "90465",
+"page": 24,
+"number": "90463",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -21656,46 +22887,70 @@
 ]
 },
 {
-"page": 23,
-"number": "90465A",
+"page": 24,
+"number": "90465",
 "head": [
-"BYR",
+"BCL",
 "12",
 "CAR"
 ],
 "notes": [],
 "stops": [
 [
-"BANDRA",
-801
+"CHURCHGATE",
+771
 ],
 [
-"Khar Road",
-805
+"Marine Lines",
+774
 ],
 [
-"Santa Cruz",
-807
+"Charni Road",
+776
 ],
 [
-"Vile Parle",
-810
+"Grant Road",
+779
 ],
+[
+"M'BAI CENTRAL (L)",
+781
+]
+]
+}
+]
+},
+{
+"page": 25,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 25,
+"number": "92125",
+"head": [
+"VR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
 [
 "ANDHERI",
 815
 ],
 [
 "Jogeshwari",
-818
+819
 ],
 [
 "Ram Mandir",
-821
+822
 ],
 [
 "Goregaon",
-823
+824
 ],
 [
 "Malad",
@@ -21707,24 +22962,40 @@
 ],
 [
 "BORIVALI",
-836
+837
 ],
 [
 "Dahisar",
-841
+840
 ],
 [
 "Mira Road",
-846
+845
 ],
 [
 "Bhayandar",
 852
+],
+[
+"Naigaon",
+858
+],
+[
+"Vasai Road",
+863
+],
+[
+"Nallasopara",
+869
+],
+[
+"VIRAR",
+877
 ]
 ]
 },
 {
-"page": 23,
+"page": 25,
 "number": "90467",
 "head": [
 "BVI",
@@ -21824,16 +23095,14 @@
 ]
 },
 {
-"page": 23,
-"number": "92105",
+"page": 25,
+"number": "92127",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"T"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -21880,7 +23149,7 @@
 845
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 851
 ],
 [
@@ -21890,7 +23159,7 @@
 ]
 },
 {
-"page": 23,
+"page": 25,
 "number": "90469",
 "head": [
 "VR",
@@ -21936,7 +23205,7 @@
 853
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 858
 ],
 [
@@ -21946,7 +23215,7 @@
 ]
 },
 {
-"page": 23,
+"page": 25,
 "number": "90471",
 "head": [
 "BVI",
@@ -22046,7 +23315,7 @@
 ]
 },
 {
-"page": 23,
+"page": 25,
 "number": "90473",
 "head": [
 "BVI",
@@ -22146,8 +23415,63 @@
 ]
 },
 {
-"page": 23,
-"number": "92107",
+"page": 25,
+"number": "98739",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+778
+],
+[
+"Mahim Jn.",
+804
+],
+[
+"BANDRA",
+808
+],
+[
+"Khar Road",
+812
+],
+[
+"Santa Cruz",
+815
+],
+[
+"Vile Parle",
+818
+],
+[
+"ANDHERI",
+822
+],
+[
+"Jogeshwari",
+826
+],
+[
+"Ram Mandir",
+829
+],
+[
+"Goregaon",
+833
+]
+]
+},
+{
+"page": 25,
+"number": "92129",
 "head": [
 "VR",
 "15",
@@ -22194,8 +23518,8 @@
 ]
 },
 {
-"page": 23,
-"number": "92109",
+"page": 25,
+"number": "92131",
 "head": [
 "VR",
 "15",
@@ -22240,7 +23564,7 @@
 859
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 864
 ],
 [
@@ -22250,7 +23574,7 @@
 ]
 },
 {
-"page": 23,
+"page": 25,
 "number": "90475",
 "head": [
 "BVI",
@@ -22350,13 +23674,12 @@
 ]
 },
 {
-"page": 23,
-"number": "94049",
+"page": 25,
+"number": "94071",
 "head": [
 "VR",
 "12",
-"CAR",
-"AC"
+"CAR"
 ],
 "notes": [],
 "stops": [
@@ -22469,7 +23792,7 @@
 880
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 885
 ],
 [
@@ -22479,7 +23802,7 @@
 ]
 },
 {
-"page": 23,
+"page": 25,
 "number": "90481",
 "head": [
 "BVI",
@@ -22577,124 +23900,19 @@
 858
 ]
 ]
-}
-]
 },
 {
-"page": 24,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 24,
-"number": "90483",
-"head": [
-"BVI",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-796
-],
-[
-"Marine Lines",
-799
-],
-[
-"Charni Road",
-801
-],
-[
-"Grant Road",
-804
-],
-[
-"M'BAI CENTRAL (L)",
-806
-],
-[
-"Mahalakshmi",
-809
-],
-[
-"Lower Parel",
-812
-],
-[
-"Prabhadevi",
-815
-],
-[
-"DADAR",
-817
-],
-[
-"Matunga Road",
-819
-],
-[
-"Mahim Jn.",
-822
-],
-[
-"BANDRA",
-826
-],
-[
-"Khar Road",
-829
-],
-[
-"Santa Cruz",
-832
-],
-[
-"Vile Parle",
-835
-],
-[
-"ANDHERI",
-840
-],
-[
-"Jogeshwari",
-843
-],
-[
-"Ram Mandir",
-846
-],
-[
-"Goregaon",
-848
-],
-[
-"Malad",
-852
-],
-[
-"Kandivli",
-855
-],
-[
-"BORIVALI",
-861
-]
-]
-},
-{
-"page": 24,
-"number": "90485",
+"page": 25,
+"number": "94073",
 "head": [
 "BSR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -22753,9 +23971,17 @@
 867
 ]
 ]
+}
+]
 },
 {
-"page": 24,
+"page": 26,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 26,
 "number": "90487",
 "head": [
 "BYR",
@@ -22862,12 +24088,12 @@
 ],
 [
 "Bhayandar",
-880
+882
 ]
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90489",
 "head": [
 "VR",
@@ -22933,7 +24159,7 @@
 871
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 876
 ],
 [
@@ -22943,19 +24169,14 @@
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90491",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -23036,8 +24257,8 @@
 ]
 },
 {
-"page": 24,
-"number": "92111",
+"page": 26,
+"number": "92133",
 "head": [
 "VR",
 "15",
@@ -23051,70 +24272,64 @@
 ],
 [
 "BANDRA",
-827
+829
 ],
 [
 "ANDHERI",
-835
+838
 ],
 [
 "BORIVALI",
-847
+854
 ],
 [
 "Bhayandar",
-855
-],
-[
-"Vasai Road",
 864
 ],
 [
-"Nalla Sopara",
-870
+"Vasai Road",
+872
 ],
 [
 "VIRAR",
-877
+883
 ]
 ]
 },
 {
-"page": 24,
-"number": "92113",
+"page": 26,
+"number": "92135",
 "head": [
-"VR",
+"BYR",
 "15",
 "CAR"
 ],
-"notes": [
-"Passing"
-],
+"notes": [],
 "stops": [
 [
 "ANDHERI",
 840
 ],
 [
+"BORIVALI",
+859
+],
+[
 "Dahisar",
-860
+864
+],
+[
+"Mira Road",
+869
 ],
 [
 "Bhayandar",
-866
-],
-[
-"Vasai Road",
-873
-],
-[
-"VIRAR",
-882
+876
 ]
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90493",
 "head": [
 "BVI",
@@ -23214,8 +24429,63 @@
 ]
 },
 {
-"page": 24,
-"number": "92115",
+"page": 26,
+"number": "98741",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+806
+],
+[
+"Mahim Jn.",
+831
+],
+[
+"BANDRA",
+835
+],
+[
+"Khar Road",
+839
+],
+[
+"Santa Cruz",
+842
+],
+[
+"Vile Parle",
+845
+],
+[
+"ANDHERI",
+849
+],
+[
+"Jogeshwari",
+853
+],
+[
+"Ram Mandir",
+856
+],
+[
+"Goregaon",
+860
+]
+]
+},
+{
+"page": 26,
+"number": "92137",
 "head": [
 "VR",
 "15",
@@ -23272,7 +24542,7 @@
 901
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 906
 ],
 [
@@ -23282,14 +24552,19 @@
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90495",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -23382,7 +24657,7 @@
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90497",
 "head": [
 "BVI",
@@ -23446,7 +24721,7 @@
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90499",
 "head": [
 "BVI",
@@ -23546,7 +24821,7 @@
 ]
 },
 {
-"page": 24,
+"page": 26,
 "number": "90501",
 "head": [
 "VR",
@@ -23612,7 +24887,7 @@
 887
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 893
 ],
 [
@@ -23620,26 +24895,20 @@
 900
 ]
 ]
-}
-]
 },
 {
-"page": 25,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [
-"# AC"
-],
-"trains": [
-{
-"page": 25,
-"number": "90501A",
+"page": 26,
+"number": "90503",
 "head": [
 "BA",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -23690,10 +24959,18 @@
 852
 ]
 ]
+}
+]
 },
 {
-"page": 25,
-"number": "90503",
+"page": 27,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 27,
+"number": "90505",
 "head": [
 "VR",
 "12",
@@ -23738,7 +25015,7 @@
 894
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 900
 ],
 [
@@ -23748,14 +25025,19 @@
 ]
 },
 {
-"page": 25,
-"number": "90505",
+"page": 27,
+"number": "90507",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -23848,8 +25130,8 @@
 ]
 },
 {
-"page": 25,
-"number": "90507",
+"page": 27,
+"number": "90509",
 "head": [
 "BVI",
 "12",
@@ -23948,11 +25230,11 @@
 ]
 },
 {
-"page": 25,
-"number": "90509",
+"page": 27,
+"number": "92139",
 "head": [
 "BVI",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -23960,18 +25242,6 @@
 [
 "CHURCHGATE",
 829
-],
-[
-"Marine Lines",
-832
-],
-[
-"Charni Road",
-834
-],
-[
-"Grant Road",
-837
 ],
 [
 "M'BAI CENTRAL (L)",
@@ -23996,137 +25266,64 @@
 ]
 },
 {
-"page": 25,
-"number": "94117",
+"page": 27,
+"number": "93205",
 "head": [
-"VR",
-"#",
-"12",
+"DRD",
+"15",
 "CAR"
 ],
 "notes": [],
 "stops": [
 [
-"CHURCHGATE",
-832
-],
-[
-"Marine Lines",
-835
-],
-[
-"Charni Road",
-837
-],
-[
-"Grant Road",
-840
-],
-[
-"M'BAI CENTRAL (L)",
-842
-],
-[
-"Mahalakshmi",
-845
-],
-[
-"Lower Parel",
-848
-],
-[
-"Prabhadevi",
-851
-],
-[
-"DADAR",
-853
-],
-[
-"Matunga Road",
-855
-],
-[
-"Mahim Jn.",
-858
-],
-[
-"BANDRA",
-862
-],
-[
-"Khar Road",
-865
-],
-[
-"Santa Cruz",
-868
-],
-[
-"Vile Parle",
-871
-],
-[
-"ANDHERI",
-876
-],
-[
-"Jogeshwari",
-879
-],
-[
-"Ram Mandir",
-882
-],
-[
-"Goregaon",
-884
-],
-[
-"Malad",
-888
-],
-[
-"Kandivli",
-891
-],
-[
-"BORIVALI",
-896
-],
-[
-"Dahisar",
-901
-],
-[
-"Mira Road",
-907
-],
-[
-"Bhayandar",
-912
-],
-[
-"Naigaon",
-918
-],
-[
-"Vasai Road",
-923
-],
-[
-"Nalla Sopara",
-929
-],
-[
 "VIRAR",
-936
+900
 ]
 ]
 },
 {
-"page": 25,
-"number": "94051",
+"page": 27,
+"number": "92143",
+"head": [
+"BSR",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"ANDHERI",
+864
+],
+[
+"BORIVALI",
+878
+],
+[
+"Dahisar",
+884
+],
+[
+"Mira Road",
+889
+],
+[
+"Bhayandar",
+894
+],
+[
+"Naigaon",
+900
+],
+[
+"Vasai Road",
+906
+]
+]
+},
+{
+"page": 27,
+"number": "94075",
 "head": [
 "VR",
 "12",
@@ -24134,13 +25331,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -24194,68 +25385,174 @@
 ]
 },
 {
-"page": 25,
-"number": "93027",
+"page": 27,
+"number": "94077",
 "head": [
-"DRD",
+"BYR",
 "12",
 "CAR"
 ],
 "notes": [],
 "stops": [
 [
-"VIRAR",
-900
-]
-]
-},
-{
-"page": 25,
-"number": "92117",
-"head": [
-"BSR",
-"15",
-"CAR"
+"CHURCHGATE",
+835
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
+[
+"Marine Lines",
+838
 ],
-"stops": [
+[
+"Charni Road",
+840
+],
+[
+"Grant Road",
+843
+],
+[
+"M'BAI CENTRAL (L)",
+845
+],
+[
+"Mahalakshmi",
+848
+],
+[
+"Lower Parel",
+851
+],
+[
+"Prabhadevi",
+853
+],
+[
+"DADAR",
+855
+],
+[
+"Matunga Road",
+858
+],
+[
+"Mahim Jn.",
+862
+],
+[
+"BANDRA",
+865
+],
+[
+"Khar Road",
+868
+],
+[
+"Santa Cruz",
+871
+],
+[
+"Vile Parle",
+876
+],
 [
 "ANDHERI",
-864
+879
 ],
 [
-"BORIVALI",
-878
+"Jogeshwari",
+882
 ],
 [
-"Dahisar",
-884
+"Ram Mandir",
+885
 ],
 [
-"Mira Road",
-889
+"Goregaon",
+887
 ],
 [
-"Bhayandar",
+"Malad",
+891
+],
+[
+"Kandivli",
 894
 ],
 [
-"Naigaon",
+"BORIVALI",
 900
 ],
 [
-"Vasai Road",
-906
+"Dahisar",
+905
+],
+[
+"Mira Road",
+910
+],
+[
+"Bhayandar",
+917
 ]
 ]
 },
 {
-"page": 25,
+"page": 27,
+"number": "98743",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+832
+],
+[
+"Mahim Jn.",
+857
+],
+[
+"BANDRA",
+861
+],
+[
+"Khar Road",
+865
+],
+[
+"Santa Cruz",
+868
+],
+[
+"Vile Parle",
+871
+],
+[
+"ANDHERI",
+875
+],
+[
+"Jogeshwari",
+879
+],
+[
+"Ram Mandir",
+882
+],
+[
+"Goregaon",
+886
+]
+]
+},
+{
+"page": 27,
 "number": "90513",
 "head": [
 "BVI",
@@ -24355,8 +25652,8 @@
 ]
 },
 {
-"page": 25,
-"number": "92119",
+"page": 27,
+"number": "92145",
 "head": [
 "VR",
 "15",
@@ -24401,7 +25698,7 @@
 910
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 915
 ],
 [
@@ -24411,19 +25708,14 @@
 ]
 },
 {
-"page": 25,
+"page": 27,
 "number": "90517",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -24504,7 +25796,7 @@
 ]
 },
 {
-"page": 25,
+"page": 27,
 "number": "90519",
 "head": [
 "VR",
@@ -24570,7 +25862,7 @@
 914
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 919
 ],
 [
@@ -24578,16 +25870,29 @@
 925
 ]
 ]
+}
+]
 },
 {
-"page": 25,
+"page": 28,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 28,
 "number": "90521",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -24611,7 +25916,7 @@
 ],
 [
 "DADAR",
-862
+863
 ],
 [
 "BANDRA",
@@ -24642,24 +25947,19 @@
 901
 ]
 ]
-}
-]
 },
 {
-"page": 26,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 26,
-"number": "90523",
+"page": 28,
+"number": "94079",
 "head": [
 "VR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -24699,7 +25999,7 @@
 ],
 [
 "Dahisar",
-897
+898
 ],
 [
 "Mira Road",
@@ -24718,17 +26018,17 @@
 918
 ],
 [
-"Nalla Sopara",
-923
+"Nallasopara",
+924
 ],
 [
 "VIRAR",
-932
+934
 ]
 ]
 },
 {
-"page": 26,
+"page": 28,
 "number": "90525",
 "head": [
 "BVI",
@@ -24828,8 +26128,8 @@
 ]
 },
 {
-"page": 26,
-"number": "92121",
+"page": 28,
+"number": "92147",
 "head": [
 "BSR",
 "15",
@@ -24888,7 +26188,7 @@
 ]
 },
 {
-"page": 26,
+"page": 28,
 "number": "90527",
 "head": [
 "BVI",
@@ -24988,78 +26288,95 @@
 ]
 },
 {
-"page": 26,
-"number": "94053",
+"page": 28,
+"number": "90529",
 "head": [
-"BYR",
+"VR",
 "12",
 "CAR"
 ],
-"notes": [
-"Air",
-"Condition",
-"3"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
-855
+854
 ],
 [
 "Marine Lines",
-858
+857
 ],
 [
 "Charni Road",
-860
+859
 ],
 [
 "Grant Road",
-863
+862
 ],
 [
 "M'BAI CENTRAL (L)",
-865
+864
 ],
 [
 "DADAR",
-872
+871
 ],
 [
 "BANDRA",
-878
+877
 ],
 [
 "ANDHERI",
-886
+885
 ],
 [
 "BORIVALI",
-899
+897
 ],
 [
 "Dahisar",
-905
+902
 ],
 [
 "Mira Road",
-910
+907
 ],
 [
 "Bhayandar",
-917
+912
+],
+[
+"Naigaon",
+918
+],
+[
+"Vasai Road",
+923
+],
+[
+"Nallasopara",
+928
+],
+[
+"VIRAR",
+935
 ]
 ]
 },
 {
-"page": 26,
+"page": 28,
 "number": "90531",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -25152,20 +26469,14 @@
 ]
 },
 {
-"page": 26,
+"page": 28,
 "number": "90533",
 "head": [
 "ADH",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -25229,13 +26540,13 @@
 ],
 [
 "ANDHERI",
-905
+904
 ]
 ]
 },
 {
-"page": 26,
-"number": "92123",
+"page": 28,
+"number": "92149",
 "head": [
 "VR",
 "15",
@@ -25245,9 +26556,7 @@
 "NOT",
 "ON",
 "SUN",
-"ONLY",
-"Foll",
-"12931"
+"ONLY"
 ],
 "stops": [
 [
@@ -25279,7 +26588,7 @@
 929
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 934
 ],
 [
@@ -25289,7 +26598,7 @@
 ]
 },
 {
-"page": 26,
+"page": 28,
 "number": "93029",
 "head": [
 "DRD",
@@ -25305,8 +26614,8 @@
 ]
 },
 {
-"page": 26,
-"number": "92125",
+"page": 28,
+"number": "92151",
 "head": [
 "VR",
 "15",
@@ -25345,8 +26654,8 @@
 ]
 },
 {
-"page": 26,
-"number": "92127",
+"page": 28,
+"number": "92153",
 "head": [
 "VR",
 "15",
@@ -25373,7 +26682,70 @@
 ]
 },
 {
-"page": 26,
+"page": 28,
+"number": "98745",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+858
+],
+[
+"Mahim Jn.",
+883
+],
+[
+"BANDRA",
+887
+],
+[
+"Khar Road",
+891
+],
+[
+"Santa Cruz",
+894
+],
+[
+"Vile Parle",
+897
+],
+[
+"ANDHERI",
+901
+],
+[
+"Jogeshwari",
+905
+],
+[
+"Ram Mandir",
+908
+],
+[
+"Goregaon",
+912
+]
+]
+}
+]
+},
+{
+"page": 29,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 29,
 "number": "90535",
 "head": [
 "BVI",
@@ -25473,7 +26845,7 @@
 ]
 },
 {
-"page": 26,
+"page": 29,
 "number": "90537",
 "head": [
 "BYR",
@@ -25583,17 +26955,9 @@
 950
 ]
 ]
-}
-]
 },
 {
-"page": 27,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 27,
+"page": 29,
 "number": "90539",
 "head": [
 "BVI",
@@ -25693,7 +27057,7 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90541",
 "head": [
 "VR",
@@ -25759,7 +27123,7 @@
 943
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 949
 ],
 [
@@ -25769,7 +27133,7 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90543",
 "head": [
 "BVI",
@@ -25780,7 +27144,8 @@
 "NOT",
 "ON",
 "SUN",
-"ONLY"
+"&",
+"HOLIDAY"
 ],
 "stops": [
 [
@@ -25849,32 +27214,32 @@
 ],
 [
 "Jogeshwari",
-920
+921
 ],
 [
 "Ram Mandir",
-923
+924
 ],
 [
 "Goregaon",
-925
+926
 ],
 [
 "Malad",
-929
+930
 ],
 [
 "Kandivli",
-932
+933
 ],
 [
 "BORIVALI",
-938
+940
 ]
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90547",
 "head": [
 "VR",
@@ -25940,7 +27305,7 @@
 953
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 958
 ],
 [
@@ -25950,7 +27315,7 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90549",
 "head": [
 "BVI",
@@ -26050,7 +27415,68 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
+"number": "91395",
+"head": [
+"WGN",
+"3",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT",
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
+"stops": [
+[
+"Prabhadevi",
+880
+],
+[
+"Mahim Jn.",
+904
+],
+[
+"BANDRA",
+909
+],
+[
+"Khar Road",
+913
+],
+[
+"Santa Cruz",
+916
+],
+[
+"Vile Parle",
+919
+],
+[
+"ANDHERI",
+924
+],
+[
+"Jogeshwari",
+928
+],
+[
+"Ram Mandir",
+931
+],
+[
+"Goregaon",
+935
+]
+]
+},
+{
+"page": 29,
 "number": "90551",
 "head": [
 "BVI",
@@ -26150,14 +27576,17 @@
 ]
 },
 {
-"page": 27,
-"number": "90553",
+"page": 29,
+"number": "94081",
 "head": [
 "BYR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "ANDHERI",
@@ -26202,7 +27631,7 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90555",
 "head": [
 "GMN",
@@ -26290,7 +27719,7 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90557",
 "head": [
 "BVI",
@@ -26390,7 +27819,7 @@
 ]
 },
 {
-"page": 27,
+"page": 29,
 "number": "90559",
 "head": [
 "BVI",
@@ -26436,9 +27865,72 @@
 935
 ]
 ]
+}
+]
 },
 {
-"page": 27,
+"page": 30,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 30,
+"number": "98747",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+892
+],
+[
+"Mahim Jn.",
+917
+],
+[
+"BANDRA",
+921
+],
+[
+"Khar Road",
+925
+],
+[
+"Santa Cruz",
+928
+],
+[
+"Vile Parle",
+931
+],
+[
+"ANDHERI",
+935
+],
+[
+"Jogeshwari",
+939
+],
+[
+"Ram Mandir",
+942
+],
+[
+"Goregaon",
+946
+]
+]
+},
+{
+"page": 30,
 "number": "90561",
 "head": [
 "BVI",
@@ -26538,8 +28030,8 @@
 ]
 },
 {
-"page": 27,
-"number": "94055",
+"page": 30,
+"number": "94083",
 "head": [
 "VR",
 "12",
@@ -26607,7 +28099,7 @@
 961
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 966
 ],
 [
@@ -26617,19 +28109,14 @@
 ]
 },
 {
-"page": 27,
+"page": 30,
 "number": "90565",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -26708,17 +28195,9 @@
 953
 ]
 ]
-}
-]
 },
 {
-"page": 28,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 28,
+"page": 30,
 "number": "90567",
 "head": [
 "VR",
@@ -26784,7 +28263,7 @@
 965
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 972
 ],
 [
@@ -26794,8 +28273,8 @@
 ]
 },
 {
-"page": 28,
-"number": "94057",
+"page": 30,
+"number": "94085",
 "head": [
 "VR",
 "12",
@@ -26831,7 +28310,7 @@
 971
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 976
 ],
 [
@@ -26841,7 +28320,7 @@
 ]
 },
 {
-"page": 28,
+"page": 30,
 "number": "90569",
 "head": [
 "BSR",
@@ -26877,7 +28356,7 @@
 ]
 },
 {
-"page": 28,
+"page": 30,
 "number": "90571",
 "head": [
 "BVI",
@@ -26977,7 +28456,7 @@
 ]
 },
 {
-"page": 28,
+"page": 30,
 "number": "90573",
 "head": [
 "VR",
@@ -27051,30 +28530,24 @@
 994
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 999
 ],
 [
 "VIRAR",
-1008
+1011
 ]
 ]
 },
 {
-"page": 28,
-"number": "94059",
+"page": 30,
+"number": "94087",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
 "notes": [
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC",
 "Air",
 "Condition"
 ],
@@ -27170,8 +28643,8 @@
 ]
 },
 {
-"page": 28,
-"number": "94061",
+"page": 30,
+"number": "94089",
 "head": [
 "VR",
 "12",
@@ -27245,7 +28718,7 @@
 978
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 983
 ],
 [
@@ -27255,8 +28728,8 @@
 ]
 },
 {
-"page": 28,
-"number": "92129",
+"page": 30,
+"number": "92155",
 "head": [
 "VR",
 "15",
@@ -27306,7 +28779,7 @@
 983
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 988
 ],
 [
@@ -27316,14 +28789,19 @@
 ]
 },
 {
-"page": 28,
+"page": 30,
 "number": "90577",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -27414,9 +28892,17 @@
 977
 ]
 ]
+}
+]
 },
 {
-"page": 28,
+"page": 31,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 31,
 "number": "90579",
 "head": [
 "BVI",
@@ -27464,7 +28950,7 @@
 ]
 },
 {
-"page": 28,
+"page": 31,
 "number": "90581",
 "head": [
 "GMN",
@@ -27552,7 +29038,7 @@
 ]
 },
 {
-"page": 28,
+"page": 31,
 "number": "90583",
 "head": [
 "BVI",
@@ -27652,7 +29138,7 @@
 ]
 },
 {
-"page": 28,
+"page": 31,
 "number": "93031",
 "head": [
 "DRD",
@@ -27710,17 +29196,64 @@
 989
 ]
 ]
-}
+},
+{
+"page": 31,
+"number": "98749",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+920
+],
+[
+"Mahim Jn.",
+945
+],
+[
+"BANDRA",
+949
+],
+[
+"Khar Road",
+953
+],
+[
+"Santa Cruz",
+956
+],
+[
+"Vile Parle",
+959
+],
+[
+"ANDHERI",
+963
+],
+[
+"Jogeshwari",
+967
+],
+[
+"Ram Mandir",
+970
+],
+[
+"Goregaon",
+974
+]
 ]
 },
 {
-"page": 29,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 29,
+"page": 31,
 "number": "90587",
 "head": [
 "BVI",
@@ -27820,14 +29353,19 @@
 ]
 },
 {
-"page": 29,
-"number": "92131",
+"page": 31,
+"number": "92157",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -27874,7 +29412,7 @@
 992
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 997
 ],
 [
@@ -27884,7 +29422,7 @@
 ]
 },
 {
-"page": 29,
+"page": 31,
 "number": "90589",
 "head": [
 "BVI",
@@ -27984,8 +29522,8 @@
 ]
 },
 {
-"page": 29,
-"number": "94063",
+"page": 31,
+"number": "94091",
 "head": [
 "VR",
 "12",
@@ -28053,7 +29591,7 @@
 993
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 998
 ],
 [
@@ -28063,8 +29601,8 @@
 ]
 },
 {
-"page": 29,
-"number": "90593",
+"page": 31,
+"number": "90591",
 "head": [
 "GMN",
 "12",
@@ -28151,19 +29689,14 @@
 ]
 },
 {
-"page": 29,
-"number": "92133",
+"page": 31,
+"number": "92159",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "ANDHERI",
@@ -28214,7 +29747,7 @@
 1017
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1022
 ],
 [
@@ -28224,19 +29757,14 @@
 ]
 },
 {
-"page": 29,
+"page": 31,
 "number": "90595",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -28329,8 +29857,8 @@
 ]
 },
 {
-"page": 29,
-"number": "92135",
+"page": 31,
+"number": "92161",
 "head": [
 "VR",
 "15",
@@ -28375,7 +29903,7 @@
 1000
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1006
 ],
 [
@@ -28383,10 +29911,18 @@
 1015
 ]
 ]
+}
+]
 },
 {
-"page": 29,
-"number": "94065",
+"page": 32,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 32,
+"number": "94093",
 "head": [
 "BYR",
 "12",
@@ -28394,7 +29930,13 @@
 ],
 "notes": [
 "Air",
-"Condition"
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
 ],
 "stops": [
 [
@@ -28448,7 +29990,7 @@
 ]
 },
 {
-"page": 29,
+"page": 32,
 "number": "90599",
 "head": [
 "BSR",
@@ -28568,11 +30110,11 @@
 ]
 },
 {
-"page": 29,
-"number": "90601",
+"page": 32,
+"number": "92163",
 "head": [
-"VR",
-"12",
+"BYR",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -28580,18 +30122,6 @@
 [
 "CHURCHGATE",
 943
-],
-[
-"Marine Lines",
-946
-],
-[
-"Charni Road",
-948
-],
-[
-"Grant Road",
-951
 ],
 [
 "M'BAI CENTRAL (L)",
@@ -28623,29 +30153,13 @@
 ],
 [
 "Bhayandar",
-1002
-],
-[
-"Naigaon",
-1008
-],
-[
-"Vasai Road",
-1013
-],
-[
-"Nalla Sopara",
-1018
-],
-[
-"VIRAR",
-1027
+1003
 ]
 ]
 },
 {
-"page": 29,
-"number": "92137",
+"page": 32,
+"number": "92165",
 "head": [
 "VR",
 "15",
@@ -28702,7 +30216,7 @@
 1028
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1033
 ],
 [
@@ -28712,7 +30226,7 @@
 ]
 },
 {
-"page": 29,
+"page": 32,
 "number": "90603",
 "head": [
 "BVI",
@@ -28807,81 +30321,13 @@
 ],
 [
 "BORIVALI",
-1006
+1007
 ]
-]
-}
 ]
 },
 {
-"page": 30,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 30,
+"page": 32,
 "number": "90605",
-"head": [
-"BYR",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-950
-],
-[
-"Marine Lines",
-953
-],
-[
-"Charni Road",
-955
-],
-[
-"Grant Road",
-958
-],
-[
-"M'BAI CENTRAL (L)",
-960
-],
-[
-"DADAR",
-967
-],
-[
-"BANDRA",
-973
-],
-[
-"ANDHERI",
-981
-],
-[
-"BORIVALI",
-995
-],
-[
-"Dahisar",
-1000
-],
-[
-"Mira Road",
-1005
-],
-[
-"Bhayandar",
-1011
-]
-]
-},
-{
-"page": 30,
-"number": "90607",
 "head": [
 "BVI",
 "12",
@@ -28980,7 +30426,138 @@
 ]
 },
 {
-"page": 30,
+"page": 32,
+"number": "90607",
+"head": [
+"VR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+950
+],
+[
+"Marine Lines",
+953
+],
+[
+"Charni Road",
+955
+],
+[
+"Grant Road",
+958
+],
+[
+"M'BAI CENTRAL (L)",
+960
+],
+[
+"DADAR",
+967
+],
+[
+"BANDRA",
+973
+],
+[
+"ANDHERI",
+981
+],
+[
+"BORIVALI",
+995
+],
+[
+"Dahisar",
+1000
+],
+[
+"Mira Road",
+1005
+],
+[
+"Bhayandar",
+1010
+],
+[
+"Naigaon",
+1016
+],
+[
+"Vasai Road",
+1021
+],
+[
+"Nallasopara",
+1026
+],
+[
+"VIRAR",
+1033
+]
+]
+},
+{
+"page": 32,
+"number": "98751",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+948
+],
+[
+"Mahim Jn.",
+973
+],
+[
+"BANDRA",
+977
+],
+[
+"Khar Road",
+981
+],
+[
+"Santa Cruz",
+984
+],
+[
+"Vile Parle",
+987
+],
+[
+"ANDHERI",
+991
+],
+[
+"Jogeshwari",
+995
+],
+[
+"Ram Mandir",
+998
+],
+[
+"Goregaon",
+1002
+]
+]
+},
+{
+"page": 32,
 "number": "90609",
 "head": [
 "BVI",
@@ -29080,14 +30657,19 @@
 ]
 },
 {
-"page": 30,
+"page": 32,
 "number": "90611",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -29168,7 +30750,7 @@
 ]
 },
 {
-"page": 30,
+"page": 32,
 "number": "90613",
 "head": [
 "BVI",
@@ -29268,7 +30850,7 @@
 ]
 },
 {
-"page": 30,
+"page": 32,
 "number": "90615",
 "head": [
 "VR",
@@ -29334,7 +30916,7 @@
 1025
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1030
 ],
 [
@@ -29344,7 +30926,7 @@
 ]
 },
 {
-"page": 30,
+"page": 32,
 "number": "90617",
 "head": [
 "BVI",
@@ -29390,9 +30972,17 @@
 1006
 ]
 ]
+}
+]
 },
 {
-"page": 30,
+"page": 33,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 33,
 "number": "90619",
 "head": [
 "VR",
@@ -29486,7 +31076,7 @@
 1047
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1052
 ],
 [
@@ -29496,7 +31086,7 @@
 ]
 },
 {
-"page": 30,
+"page": 33,
 "number": "90621",
 "head": [
 "BVI",
@@ -29596,14 +31186,19 @@
 ]
 },
 {
-"page": 30,
+"page": 33,
 "number": "90623",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -29696,8 +31291,8 @@
 ]
 },
 {
-"page": 30,
-"number": "92139",
+"page": 33,
+"number": "92167",
 "head": [
 "VR",
 "15",
@@ -29750,7 +31345,7 @@
 1032
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1037
 ],
 [
@@ -29760,7 +31355,7 @@
 ]
 },
 {
-"page": 30,
+"page": 33,
 "number": "90625",
 "head": [
 "GMN",
@@ -29848,20 +31443,14 @@
 ]
 },
 {
-"page": 30,
+"page": 33,
 "number": "90627",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -29952,18 +31541,10 @@
 1036
 ]
 ]
-}
-]
 },
 {
-"page": 31,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 31,
-"number": "92141",
+"page": 33,
+"number": "92169",
 "head": [
 "VR",
 "12",
@@ -30020,7 +31601,7 @@
 1063
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1068
 ],
 [
@@ -30030,8 +31611,8 @@
 ]
 },
 {
-"page": 31,
-"number": "92143",
+"page": 33,
+"number": "92171",
 "head": [
 "VR",
 "15",
@@ -30084,7 +31665,7 @@
 1041
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1046
 ],
 [
@@ -30094,7 +31675,62 @@
 ]
 },
 {
-"page": 31,
+"page": 33,
+"number": "98753",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+976
+],
+[
+"Mahim Jn.",
+1001
+],
+[
+"BANDRA",
+1005
+],
+[
+"Khar Road",
+1009
+],
+[
+"Santa Cruz",
+1012
+],
+[
+"Vile Parle",
+1015
+],
+[
+"ANDHERI",
+1019
+],
+[
+"Jogeshwari",
+1023
+],
+[
+"Ram Mandir",
+1026
+],
+[
+"Goregaon",
+1030
+]
+]
+},
+{
+"page": 33,
 "number": "90631",
 "head": [
 "VR",
@@ -30160,7 +31796,7 @@
 1046
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1051
 ],
 [
@@ -30170,8 +31806,8 @@
 ]
 },
 {
-"page": 31,
-"number": "94129",
+"page": 33,
+"number": "94095",
 "head": [
 "BVI",
 "12",
@@ -30253,7 +31889,7 @@
 ]
 },
 {
-"page": 31,
+"page": 33,
 "number": "90635",
 "head": [
 "BVI",
@@ -30353,7 +31989,7 @@
 ]
 },
 {
-"page": 31,
+"page": 33,
 "number": "90637",
 "head": [
 "BYR",
@@ -30411,10 +32047,18 @@
 1042
 ]
 ]
+}
+]
 },
 {
-"page": 31,
-"number": "92145",
+"page": 34,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 34,
+"number": "92173",
 "head": [
 "VR",
 "15",
@@ -30456,7 +32100,7 @@
 1059
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1064
 ],
 [
@@ -30466,8 +32110,8 @@
 ]
 },
 {
-"page": 31,
-"number": "92147",
+"page": 34,
+"number": "92175",
 "head": [
 "VR",
 "15",
@@ -30506,8 +32150,8 @@
 ]
 },
 {
-"page": 31,
-"number": "92149",
+"page": 34,
+"number": "92177",
 "head": [
 "VR",
 "15",
@@ -30540,7 +32184,7 @@
 1067
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1073
 ],
 [
@@ -30550,7 +32194,7 @@
 ]
 },
 {
-"page": 31,
+"page": 34,
 "number": "90641",
 "head": [
 "BVI",
@@ -30650,7 +32294,7 @@
 ]
 },
 {
-"page": 31,
+"page": 34,
 "number": "90645",
 "head": [
 "VR",
@@ -30708,17 +32352,17 @@
 1080
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1085
 ],
 [
 "VIRAR",
-1095
+1096
 ]
 ]
 },
 {
-"page": 31,
+"page": 34,
 "number": "90647",
 "head": [
 "BVI",
@@ -30818,7 +32462,7 @@
 ]
 },
 {
-"page": 31,
+"page": 34,
 "number": "90649",
 "head": [
 "BVI",
@@ -30916,24 +32560,21 @@
 1061
 ]
 ]
-}
-]
 },
 {
-"page": 32,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 32,
+"page": 34,
 "number": "90651",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -31014,7 +32655,7 @@
 ]
 },
 {
-"page": 32,
+"page": 34,
 "number": "90653",
 "head": [
 "ADH",
@@ -31086,8 +32727,8 @@
 ]
 },
 {
-"page": 32,
-"number": "94067",
+"page": 34,
+"number": "94097",
 "head": [
 "VR",
 "12",
@@ -31155,7 +32796,7 @@
 1071
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1076
 ],
 [
@@ -31165,7 +32806,7 @@
 ]
 },
 {
-"page": 32,
+"page": 34,
 "number": "90655",
 "head": [
 "VR",
@@ -31231,7 +32872,7 @@
 1075
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1080
 ],
 [
@@ -31241,7 +32882,62 @@
 ]
 },
 {
-"page": 32,
+"page": 34,
+"number": "98755",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1003
+],
+[
+"Mahim Jn.",
+1028
+],
+[
+"BANDRA",
+1032
+],
+[
+"Khar Road",
+1036
+],
+[
+"Santa Cruz",
+1039
+],
+[
+"Vile Parle",
+1042
+],
+[
+"ANDHERI",
+1046
+],
+[
+"Jogeshwari",
+1050
+],
+[
+"Ram Mandir",
+1053
+],
+[
+"Goregaon",
+1057
+]
+]
+},
+{
+"page": 34,
 "number": "90657",
 "head": [
 "BVI",
@@ -31339,129 +33035,17 @@
 1070
 ]
 ]
-},
-{
-"page": 32,
-"number": "92151",
-"head": [
-"BSR",
-"15",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"BORIVALI",
-1063
-],
-[
-"Dahisar",
-1067
-],
-[
-"Mira Road",
-1072
-],
-[
-"Bhayandar",
-1077
-],
-[
-"Naigaon",
-1083
-],
-[
-"Vasai Road",
-1090
-]
+}
 ]
 },
 {
-"page": 32,
-"number": "90659",
-"head": [
-"VR",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"BANDRA",
-1038
-],
-[
-"Khar Road",
-1042
-],
-[
-"Santa Cruz",
-1044
-],
-[
-"Vile Parle",
-1047
-],
-[
-"ANDHERI",
-1052
-],
-[
-"Jogeshwari",
-1055
-],
-[
-"Ram Mandir",
-1058
-],
-[
-"Goregaon",
-1060
-],
-[
-"Malad",
-1064
-],
-[
-"Kandivli",
-1067
-],
-[
-"BORIVALI",
-1074
-],
-[
-"Dahisar",
-1080
-],
-[
-"Mira Road",
-1085
-],
-[
-"Bhayandar",
-1090
-],
-[
-"Naigaon",
-1096
-],
-[
-"Vasai Road",
-1103
-],
-[
-"Nalla Sopara",
-1110
-],
-[
-"VIRAR",
-1117
-]
-]
-},
+"page": 35,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
 {
-"page": 32,
+"page": 35,
 "number": "90661",
 "head": [
 "BVI",
@@ -31561,7 +33145,7 @@
 ]
 },
 {
-"page": 32,
+"page": 35,
 "number": "90663",
 "head": [
 "BVI",
@@ -31661,8 +33245,8 @@
 ]
 },
 {
-"page": 32,
-"number": "94069",
+"page": 35,
+"number": "94099",
 "head": [
 "VR",
 "12",
@@ -31670,7 +33254,13 @@
 ],
 "notes": [
 "Air",
-"Condition"
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC"
 ],
 "stops": [
 [
@@ -31702,7 +33292,7 @@
 1085
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1091
 ],
 [
@@ -31712,63 +33302,7 @@
 ]
 },
 {
-"page": 32,
-"number": "90667",
-"head": [
-"VR",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"DADAR",
-1038
-],
-[
-"BANDRA",
-1046
-],
-[
-"ANDHERI",
-1055
-],
-[
-"BORIVALI",
-1069
-],
-[
-"Bhayandar",
-1077
-],
-[
-"Vasai Road",
-1085
-],
-[
-"VIRAR",
-1094
-]
-]
-},
-{
-"page": 32,
-"number": "93033",
-"head": [
-"DRD",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"VIRAR",
-1098
-]
-]
-},
-{
-"page": 32,
+"page": 35,
 "number": "90669",
 "head": [
 "GMN",
@@ -31854,17 +33388,9 @@
 1071
 ]
 ]
-}
-]
 },
 {
-"page": 33,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 33,
+"page": 35,
 "number": "90671",
 "head": [
 "BVI",
@@ -31969,8 +33495,8 @@
 ]
 },
 {
-"page": 33,
-"number": "94071",
+"page": 35,
+"number": "94101",
 "head": [
 "VR",
 "12",
@@ -31978,13 +33504,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -32013,48 +33533,88 @@
 ],
 [
 "BANDRA",
-1050
+1048
 ],
 [
 "ANDHERI",
-1058
+1056
 ],
 [
 "BORIVALI",
-1072
+1069
 ],
 [
 "Dahisar",
-1077
+1074
 ],
 [
 "Mira Road",
-1081
+1079
 ],
 [
 "Bhayandar",
-1086
+1084
 ],
 [
 "Naigaon",
-1091
+1090
 ],
 [
 "Vasai Road",
-1096
+1095
 ],
 [
-"Nalla Sopara",
-1101
+"Nallasopara",
+1100
 ],
 [
 "VIRAR",
-1108
+1107
 ]
 ]
 },
 {
-"page": 33,
+"page": 35,
+"number": "93033",
+"head": [
+"DRD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"DADAR",
+1042
+],
+[
+"BANDRA",
+1051
+],
+[
+"ANDHERI",
+1059
+],
+[
+"BORIVALI",
+1073
+],
+[
+"Bhayandar",
+1081
+],
+[
+"Vasai Road",
+1088
+],
+[
+"VIRAR",
+1098
+]
+]
+},
+{
+"page": 35,
 "number": "90673",
 "head": [
 "GMN",
@@ -32142,8 +33702,8 @@
 ]
 },
 {
-"page": 33,
-"number": "92153",
+"page": 35,
+"number": "92181",
 "head": [
 "VR",
 "15",
@@ -32188,7 +33748,7 @@
 1100
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1106
 ],
 [
@@ -32198,8 +33758,8 @@
 ]
 },
 {
-"page": 33,
-"number": "92155",
+"page": 35,
+"number": "92183",
 "head": [
 "VR",
 "15",
@@ -32261,7 +33821,7 @@
 1116
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1121
 ],
 [
@@ -32271,19 +33831,14 @@
 ]
 },
 {
-"page": 33,
+"page": 35,
 "number": "90675",
 "head": [
 "ADH",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -32348,7 +33903,62 @@
 ]
 },
 {
-"page": 33,
+"page": 35,
+"number": "98757",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1032
+],
+[
+"Mahim Jn.",
+1057
+],
+[
+"BANDRA",
+1061
+],
+[
+"Khar Road",
+1065
+],
+[
+"Santa Cruz",
+1068
+],
+[
+"Vile Parle",
+1071
+],
+[
+"ANDHERI",
+1075
+],
+[
+"Jogeshwari",
+1079
+],
+[
+"Ram Mandir",
+1082
+],
+[
+"Goregaon",
+1086
+]
+]
+},
+{
+"page": 35,
 "number": "90677",
 "head": [
 "BVI",
@@ -32446,9 +34056,17 @@
 1096
 ]
 ]
+}
+]
 },
 {
-"page": 33,
+"page": 36,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 36,
 "number": "90679",
 "head": [
 "VR",
@@ -32514,7 +34132,7 @@
 1104
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1109
 ],
 [
@@ -32524,7 +34142,7 @@
 ]
 },
 {
-"page": 33,
+"page": 36,
 "number": "90681",
 "head": [
 "BVI",
@@ -32624,8 +34242,8 @@
 ]
 },
 {
-"page": 33,
-"number": "94073",
+"page": 36,
+"number": "94103",
 "head": [
 "BVI",
 "12",
@@ -32633,13 +34251,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -32681,8 +34293,8 @@
 ]
 },
 {
-"page": 33,
-"number": "92157",
+"page": 36,
+"number": "92185",
 "head": [
 "VR",
 "15",
@@ -32715,7 +34327,7 @@
 1121
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1126
 ],
 [
@@ -32725,7 +34337,7 @@
 ]
 },
 {
-"page": 33,
+"page": 36,
 "number": "90685",
 "head": [
 "VR",
@@ -32843,7 +34455,7 @@
 1131
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1137
 ],
 [
@@ -32853,7 +34465,58 @@
 ]
 },
 {
-"page": 33,
+"page": 36,
+"number": "98909",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+994
+],
+[
+"Mahim Jn.",
+1069
+],
+[
+"BANDRA",
+1073
+],
+[
+"Khar Road",
+1077
+],
+[
+"Santa Cruz",
+1080
+],
+[
+"Vile Parle",
+1083
+],
+[
+"Jogeshwari",
+1091
+],
+[
+"Ram Mandir",
+1094
+],
+[
+"Goregaon",
+1098
+]
+]
+},
+{
+"page": 36,
 "number": "90687",
 "head": [
 "BVI",
@@ -32915,27 +34578,16 @@
 1094
 ]
 ]
-}
-]
 },
 {
-"page": 34,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 34,
+"page": 36,
 "number": "90689",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"EX",
-"C/S"
-],
+"notes": [],
 "stops": [
 [
 "Mahalakshmi",
@@ -33008,7 +34660,7 @@
 ]
 },
 {
-"page": 34,
+"page": 36,
 "number": "90691",
 "head": [
 "BA",
@@ -33068,14 +34720,17 @@
 ]
 },
 {
-"page": 34,
-"number": "90693",
+"page": 36,
+"number": "94105",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -33110,29 +34765,13 @@
 1078
 ],
 [
-"Jogeshwari",
-1081
-],
-[
-"Goregaon",
-1085
-],
-[
-"Malad",
-1089
-],
-[
-"Kandivli",
-1092
-],
-[
 "BORIVALI",
 1100
 ]
 ]
 },
 {
-"page": 34,
+"page": 36,
 "number": "90695",
 "head": [
 "GMN",
@@ -33220,7 +34859,7 @@
 ]
 },
 {
-"page": 34,
+"page": 36,
 "number": "90697",
 "head": [
 "BVI",
@@ -33320,7 +34959,7 @@
 ]
 },
 {
-"page": 34,
+"page": 36,
 "number": "90699",
 "head": [
 "BVI",
@@ -33374,9 +35013,17 @@
 1121
 ]
 ]
+}
+]
 },
 {
-"page": 34,
+"page": 37,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 37,
 "number": "90701",
 "head": [
 "VR",
@@ -33410,7 +35057,7 @@
 1145
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1150
 ],
 [
@@ -33420,7 +35067,7 @@
 ]
 },
 {
-"page": 34,
+"page": 37,
 "number": "90703",
 "head": [
 "VR",
@@ -33486,7 +35133,7 @@
 1127
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1132
 ],
 [
@@ -33496,19 +35143,73 @@
 ]
 },
 {
-"page": 34,
-"number": "92159",
+"page": 37,
+"number": "98759",
 "head": [
-"VR",
-"15",
+"C.R.GMN",
+"12",
 "CAR"
 ],
 "notes": [
+"EX",
+"CSMT",
 "NOT",
 "ON",
 "SUN",
 "ONLY"
 ],
+"stops": [
+[
+"Prabhadevi",
+1057
+],
+[
+"Mahim Jn.",
+1082
+],
+[
+"BANDRA",
+1085
+],
+[
+"Khar Road",
+1090
+],
+[
+"Santa Cruz",
+1093
+],
+[
+"Vile Parle",
+1096
+],
+[
+"ANDHERI",
+1100
+],
+[
+"Jogeshwari",
+1104
+],
+[
+"Ram Mandir",
+1107
+],
+[
+"Goregaon",
+1111
+]
+]
+},
+{
+"page": 37,
+"number": "92187",
+"head": [
+"VR",
+"15",
+"CAR"
+],
+"notes": [],
 "stops": [
 [
 "ANDHERI",
@@ -33559,7 +35260,7 @@
 1148
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1153
 ],
 [
@@ -33569,21 +35270,18 @@
 ]
 },
 {
-"page": 34,
+"page": 37,
 "number": "90705",
 "head": [
 "BVI",
 "12",
-"CAR",
-"Ladies",
-"spl"
+"CAR"
 ],
 "notes": [
-"Ladies",
-"Special",
+"NOT",
 "ON",
 "SUN",
-"General"
+"ONLY"
 ],
 "stops": [
 [
@@ -33677,7 +35375,7 @@
 ]
 },
 {
-"page": 34,
+"page": 37,
 "number": "90707",
 "head": [
 "BVI",
@@ -33741,8 +35439,8 @@
 ]
 },
 {
-"page": 34,
-"number": "92161",
+"page": 37,
+"number": "92189",
 "head": [
 "VR",
 "15",
@@ -33779,7 +35477,7 @@
 1127
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1132
 ],
 [
@@ -33789,7 +35487,7 @@
 ]
 },
 {
-"page": 34,
+"page": 37,
 "number": "93035",
 "head": [
 "DRD",
@@ -33835,7 +35533,7 @@
 1135
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1141
 ],
 [
@@ -33843,17 +35541,9 @@
 1147
 ]
 ]
-}
-]
 },
 {
-"page": 35,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 35,
+"page": 37,
 "number": "90709",
 "head": [
 "GMN",
@@ -33941,7 +35631,62 @@
 ]
 },
 {
-"page": 35,
+"page": 37,
+"number": "98911",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+1021
+],
+[
+"Mahim Jn.",
+1094
+],
+[
+"BANDRA",
+1098
+],
+[
+"Khar Road",
+1103
+],
+[
+"Santa Cruz",
+1106
+],
+[
+"Vile Parle",
+1109
+],
+[
+"ANDHERI",
+1113
+],
+[
+"Jogeshwari",
+1117
+],
+[
+"Ram Mandir",
+1120
+],
+[
+"Goregaon",
+1125
+]
+]
+},
+{
+"page": 37,
 "number": "90711",
 "head": [
 "ADH",
@@ -34013,7 +35758,7 @@
 ]
 },
 {
-"page": 35,
+"page": 37,
 "number": "90713",
 "head": [
 "BVI",
@@ -34113,8 +35858,8 @@
 ]
 },
 {
-"page": 35,
-"number": "94075",
+"page": 37,
+"number": "94107",
 "head": [
 "BVI",
 "12",
@@ -34162,21 +35907,24 @@
 1118
 ]
 ]
+}
+]
 },
 {
-"page": 35,
+"page": 38,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 38,
 "number": "90715",
 "head": [
 "BA",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -34229,7 +35977,7 @@
 ]
 },
 {
-"page": 35,
+"page": 38,
 "number": "90717",
 "head": [
 "BVI",
@@ -34293,7 +36041,7 @@
 ]
 },
 {
-"page": 35,
+"page": 38,
 "number": "90719",
 "head": [
 "VR",
@@ -34411,7 +36159,7 @@
 1165
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1170
 ],
 [
@@ -34421,7 +36169,7 @@
 ]
 },
 {
-"page": 35,
+"page": 38,
 "number": "90721",
 "head": [
 "VR",
@@ -34487,7 +36235,7 @@
 1143
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1148
 ],
 [
@@ -34497,8 +36245,8 @@
 ]
 },
 {
-"page": 35,
-"number": "92163",
+"page": 38,
+"number": "92191",
 "head": [
 "BSR",
 "15",
@@ -34533,8 +36281,8 @@
 ]
 },
 {
-"page": 35,
-"number": "94119",
+"page": 38,
+"number": "94109",
 "head": [
 "GMN",
 "12",
@@ -34624,7 +36372,7 @@
 ]
 },
 {
-"page": 35,
+"page": 38,
 "number": "90725",
 "head": [
 "BVI",
@@ -34688,8 +36436,8 @@
 ]
 },
 {
-"page": 35,
-"number": "92165",
+"page": 38,
+"number": "92193",
 "head": [
 "VR",
 "15",
@@ -34720,7 +36468,7 @@
 ]
 },
 {
-"page": 35,
+"page": 38,
 "number": "90727",
 "head": [
 "BVI",
@@ -34728,104 +36476,6 @@
 "CAR"
 ],
 "notes": [],
-"stops": [
-[
-"M'BAI CENTRAL (L)",
-1090
-],
-[
-"Mahalakshmi",
-1093
-],
-[
-"Lower Parel",
-1096
-],
-[
-"Prabhadevi",
-1099
-],
-[
-"DADAR",
-1101
-],
-[
-"Matunga Road",
-1103
-],
-[
-"Mahim Jn.",
-1106
-],
-[
-"BANDRA",
-1110
-],
-[
-"Khar Road",
-1113
-],
-[
-"Santa Cruz",
-1115
-],
-[
-"Vile Parle",
-1118
-],
-[
-"ANDHERI",
-1122
-],
-[
-"Jogeshwari",
-1126
-],
-[
-"Ram Mandir",
-1129
-],
-[
-"Goregaon",
-1132
-],
-[
-"Malad",
-1136
-],
-[
-"Kandivli",
-1139
-],
-[
-"BORIVALI",
-1146
-]
-]
-}
-]
-},
-{
-"page": 36,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 36,
-"number": "90727A",
-"head": [
-"BVI",
-"12",
-"CAR",
-"ON",
-"SUN"
-],
-"notes": [
-"ON",
-"SUN",
-"ONLY"
-],
 "stops": [
 [
 "CHURCHGATE",
@@ -34918,7 +36568,62 @@
 ]
 },
 {
-"page": 36,
+"page": 38,
+"number": "98761",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1085
+],
+[
+"Mahim Jn.",
+1110
+],
+[
+"BANDRA",
+1114
+],
+[
+"Khar Road",
+1119
+],
+[
+"Santa Cruz",
+1122
+],
+[
+"Vile Parle",
+1125
+],
+[
+"ANDHERI",
+1129
+],
+[
+"Jogeshwari",
+1133
+],
+[
+"Ram Mandir",
+1136
+],
+[
+"Goregaon",
+1140
+]
+]
+},
+{
+"page": 38,
 "number": "90729",
 "head": [
 "VR",
@@ -35036,7 +36741,7 @@
 1173
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1178
 ],
 [
@@ -35046,7 +36751,7 @@
 ]
 },
 {
-"page": 36,
+"page": 38,
 "number": "90731",
 "head": [
 "BVI",
@@ -35146,8 +36851,8 @@
 ]
 },
 {
-"page": 36,
-"number": "94077",
+"page": 38,
+"number": "94111",
 "head": [
 "BYR",
 "12",
@@ -35180,19 +36885,19 @@
 ],
 [
 "DADAR",
-1106
+1103
 ],
 [
 "BANDRA",
-1112
+1109
 ],
 [
 "ANDHERI",
-1122
+1118
 ],
 [
 "BORIVALI",
-1136
+1132
 ],
 [
 "Dahisar",
@@ -35207,9 +36912,20 @@
 1153
 ]
 ]
+}
+]
 },
 {
-"page": 36,
+"page": 39,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"* 94113 Will Not",
+"Halt at Borivali"
+],
+"trains": [
+{
+"page": 39,
 "number": "90735",
 "head": [
 "BVI",
@@ -35262,14 +36978,19 @@
 ]
 },
 {
-"page": 36,
-"number": "92167",
+"page": 39,
+"number": "92195",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "ANDHERI",
@@ -35320,26 +37041,28 @@
 1177
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1182
 ],
 [
 "VIRAR",
-1189
+1194
 ]
 ]
 },
 {
-"page": 36,
+"page": 39,
 "number": "90737",
 "head": [
 "VR",
 "12",
-"CAR",
-"Ladies",
-"spl"
+"CAR"
 ],
-"notes": [],
+"notes": [
+"On",
+"Sun",
+"Gen"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -35450,17 +37173,17 @@
 1184
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1191
 ],
 [
 "VIRAR",
-1199
+1202
 ]
 ]
 },
 {
-"page": 36,
+"page": 39,
 "number": "90739",
 "head": [
 "VR",
@@ -35526,7 +37249,7 @@
 1166
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1171
 ],
 [
@@ -35536,8 +37259,63 @@
 ]
 },
 {
-"page": 36,
-"number": "92169",
+"page": 39,
+"number": "98913",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+1049
+],
+[
+"Mahim Jn.",
+1124
+],
+[
+"BANDRA",
+1128
+],
+[
+"Khar Road",
+1132
+],
+[
+"Santa Cruz",
+1135
+],
+[
+"Vile Parle",
+1138
+],
+[
+"ANDHERI",
+1142
+],
+[
+"Jogeshwari",
+1146
+],
+[
+"Ram Mandir",
+1149
+],
+[
+"Goregaon",
+1154
+]
+]
+},
+{
+"page": 39,
+"number": "92197",
 "head": [
 "VR",
 "15",
@@ -35574,7 +37352,7 @@
 1177
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1182
 ],
 [
@@ -35584,11 +37362,11 @@
 ]
 },
 {
-"page": 36,
-"number": "90741",
+"page": 39,
+"number": "92199",
 "head": [
 "BVI",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -35612,7 +37390,7 @@
 ]
 },
 {
-"page": 36,
+"page": 39,
 "number": "90743",
 "head": [
 "BVI",
@@ -35712,7 +37490,7 @@
 ]
 },
 {
-"page": 36,
+"page": 39,
 "number": "90745",
 "head": [
 "BVI",
@@ -35812,7 +37590,7 @@
 ]
 },
 {
-"page": 36,
+"page": 39,
 "number": "90747",
 "head": [
 "GMN",
@@ -35898,18 +37676,10 @@
 1156
 ]
 ]
-}
-]
 },
 {
-"page": 37,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 37,
-"number": "94079",
+"page": 39,
+"number": "94113",
 "head": [
 "VR",
 "12",
@@ -35923,7 +37693,8 @@
 "&",
 "SUN",
 "NON",
-"AC"
+"AC",
+"P*"
 ],
 "stops": [
 [
@@ -35959,10 +37730,6 @@
 1134
 ],
 [
-"BORIVALI",
-1148
-],
-[
 "Dahisar",
 1152
 ],
@@ -35983,7 +37750,7 @@
 1173
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1179
 ],
 [
@@ -35993,14 +37760,20 @@
 ]
 },
 {
-"page": 37,
+"page": 39,
 "number": "90751",
 "head": [
 "BA",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -36053,7 +37826,7 @@
 ]
 },
 {
-"page": 37,
+"page": 39,
 "number": "90753",
 "head": [
 "BVI",
@@ -36104,10 +37877,18 @@
 1152
 ]
 ]
+}
+]
 },
 {
-"page": 37,
-"number": "92171",
+"page": 40,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 40,
+"number": "92201",
 "head": [
 "VR",
 "15",
@@ -36164,7 +37945,7 @@
 1198
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1204
 ],
 [
@@ -36174,7 +37955,7 @@
 ]
 },
 {
-"page": 37,
+"page": 40,
 "number": "90755",
 "head": [
 "BVI",
@@ -36274,8 +38055,8 @@
 ]
 },
 {
-"page": 37,
-"number": "94081",
+"page": 40,
+"number": "94115",
 "head": [
 "VR",
 "12",
@@ -36343,7 +38124,7 @@
 1181
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1186
 ],
 [
@@ -36353,20 +38134,14 @@
 ]
 },
 {
-"page": 37,
+"page": 40,
 "number": "90759",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -36459,7 +38234,7 @@
 ]
 },
 {
-"page": 37,
+"page": 40,
 "number": "90761",
 "head": [
 "BVI",
@@ -36515,17 +38290,14 @@
 ]
 },
 {
-"page": 37,
-"number": "92173",
+"page": 40,
+"number": "92203",
 "head": [
 "NSP",
 "15",
 "CAR"
 ],
-"notes": [
-"ETY",
-"TO"
-],
+"notes": [],
 "stops": [
 [
 "BORIVALI",
@@ -36552,20 +38324,25 @@
 1188
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1194
 ]
 ]
 },
 {
-"page": 37,
+"page": 40,
 "number": "90763",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -36658,7 +38435,7 @@
 ]
 },
 {
-"page": 37,
+"page": 40,
 "number": "90765",
 "head": [
 "BVI",
@@ -36714,8 +38491,63 @@
 ]
 },
 {
-"page": 37,
-"number": "90767",
+"page": 40,
+"number": "98763",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1117
+],
+[
+"Mahim Jn.",
+1142
+],
+[
+"BANDRA",
+1146
+],
+[
+"Khar Road",
+1151
+],
+[
+"Santa Cruz",
+1154
+],
+[
+"Vile Parle",
+1157
+],
+[
+"ANDHERI",
+1161
+],
+[
+"Jogeshwari",
+1165
+],
+[
+"Ram Mandir",
+1168
+],
+[
+"Goregaon",
+1172
+]
+]
+},
+{
+"page": 40,
+"number": "94117",
 "head": [
 "BYR",
 "12",
@@ -36829,7 +38661,7 @@
 ]
 },
 {
-"page": 37,
+"page": 40,
 "number": "90769",
 "head": [
 "BYR",
@@ -36887,20 +38719,10 @@
 1186
 ]
 ]
-}
-]
 },
 {
-"page": 38,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [
-"# Ladies SpL On Sun Gen"
-],
-"trains": [
-{
-"page": 38,
-"number": "92175",
+"page": 40,
+"number": "92205",
 "head": [
 "VR",
 "15",
@@ -36957,7 +38779,7 @@
 1219
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1225
 ],
 [
@@ -36967,7 +38789,7 @@
 ]
 },
 {
-"page": 38,
+"page": 40,
 "number": "90771",
 "head": [
 "BA",
@@ -37025,9 +38847,20 @@
 1151
 ]
 ]
+}
+]
 },
 {
-"page": 38,
+"page": 41,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"On Sun Gen * 90791 Will Not",
+"Halt at Borivali"
+],
+"trains": [
+{
+"page": 41,
 "number": "90773",
 "head": [
 "BVI",
@@ -37083,18 +38916,14 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
 "number": "90775",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -37187,14 +39016,19 @@
 ]
 },
 {
-"page": 38,
-"number": "92177",
+"page": 41,
+"number": "92207",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "ANDHERI",
@@ -37225,7 +39059,7 @@
 1200
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1206
 ],
 [
@@ -37235,17 +39069,18 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
 "number": "90777",
 "head": [
 "VR",
-"#",
+"*",
 "12",
-"CAR",
-"Ladies",
-"spl"
+"CAR"
 ],
-"notes": [],
+"notes": [
+"Ladies",
+"Spl."
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -37356,7 +39191,7 @@
 1225
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1232
 ],
 [
@@ -37366,7 +39201,7 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
 "number": "90779",
 "head": [
 "VR",
@@ -37432,7 +39267,7 @@
 1204
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1210
 ],
 [
@@ -37442,7 +39277,62 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
+"number": "98765",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1133
+],
+[
+"Mahim Jn.",
+1158
+],
+[
+"BANDRA",
+1162
+],
+[
+"Khar Road",
+1167
+],
+[
+"Santa Cruz",
+1170
+],
+[
+"Vile Parle",
+1173
+],
+[
+"ANDHERI",
+1177
+],
+[
+"Jogeshwari",
+1181
+],
+[
+"Ram Mandir",
+1184
+],
+[
+"Goregaon",
+1188
+]
+]
+},
+{
+"page": 41,
 "number": "90781",
 "head": [
 "GMN",
@@ -37530,7 +39420,7 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
 "number": "90783",
 "head": [
 "ADH",
@@ -37606,8 +39496,8 @@
 ]
 },
 {
-"page": 38,
-"number": "94083",
+"page": 41,
+"number": "94119",
 "head": [
 "VR",
 "12",
@@ -37615,13 +39505,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -37658,31 +39542,31 @@
 ],
 [
 "BORIVALI",
-1183
+1184
 ],
 [
 "Dahisar",
-1188
+1189
 ],
 [
 "Mira Road",
-1193
+1194
 ],
 [
 "Bhayandar",
-1198
+1199
 ],
 [
 "Naigaon",
-1204
+1205
 ],
 [
 "Vasai Road",
-1209
+1210
 ],
 [
-"Nalla Sopara",
-1214
+"Nallasopara",
+1215
 ],
 [
 "VIRAR",
@@ -37691,7 +39575,7 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
 "number": "90787",
 "head": [
 "BVI",
@@ -37791,7 +39675,7 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
 "number": "90789",
 "head": [
 "BA",
@@ -37851,14 +39735,71 @@
 ]
 },
 {
-"page": 38,
+"page": 41,
+"number": "98767",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1149
+],
+[
+"Mahim Jn.",
+1174
+],
+[
+"BANDRA",
+1178
+],
+[
+"Khar Road",
+1183
+],
+[
+"Santa Cruz",
+1186
+],
+[
+"Vile Parle",
+1189
+],
+[
+"ANDHERI",
+1193
+],
+[
+"Jogeshwari",
+1197
+],
+[
+"Ram Mandir",
+1200
+],
+[
+"Goregaon",
+1204
+]
+]
+},
+{
+"page": 41,
 "number": "90791",
 "head": [
 "VR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"P*"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -37893,49 +39834,45 @@
 1176
 ],
 [
-"BORIVALI",
-1191
-],
-[
 "Dahisar",
-1195
+1196
 ],
 [
 "Mira Road",
-1200
+1201
 ],
 [
 "Bhayandar",
-1205
+1206
 ],
 [
 "Naigaon",
-1210
+1212
 ],
 [
 "Vasai Road",
-1213
+1217
 ],
 [
-"Nalla Sopara",
-1220
+"Nallasopara",
+1222
 ],
 [
 "VIRAR",
-1227
+1229
 ]
 ]
 }
 ]
 },
 {
-"page": 39,
+"page": 42,
 "labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
+"header_line": "W.E.F 01.09.2026",
 "footnotes": [],
 "trains": [
 {
-"page": 39,
+"page": 42,
 "number": "90793",
 "head": [
 "BVI",
@@ -38035,8 +39972,8 @@
 ]
 },
 {
-"page": 39,
-"number": "92179",
+"page": 42,
+"number": "92209",
 "head": [
 "VR",
 "15",
@@ -38079,14 +40016,14 @@
 ],
 [
 "Naigaon",
-1215
+1216
 ],
 [
 "Vasai Road",
 1221
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1226
 ],
 [
@@ -38096,7 +40033,7 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
 "number": "90795",
 "head": [
 "BVI",
@@ -38144,20 +40081,14 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
 "number": "90799",
 "head": [
 "ADH",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -38222,7 +40153,7 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
 "number": "90801",
 "head": [
 "GMN",
@@ -38310,8 +40241,8 @@
 ]
 },
 {
-"page": 39,
-"number": "92181",
+"page": 42,
+"number": "92211",
 "head": [
 "VR",
 "15",
@@ -38364,7 +40295,7 @@
 1227
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1232
 ],
 [
@@ -38374,7 +40305,7 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
 "number": "93037",
 "head": [
 "DRD",
@@ -38390,7 +40321,7 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
 "number": "90803",
 "head": [
 "BVI",
@@ -38451,8 +40382,8 @@
 ]
 },
 {
-"page": 39,
-"number": "94085",
+"page": 42,
+"number": "94121",
 "head": [
 "BYR",
 "12",
@@ -38494,19 +40425,14 @@
 ]
 },
 {
-"page": 39,
-"number": "92183",
+"page": 42,
+"number": "92215",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "BORIVALI",
@@ -38533,7 +40459,7 @@
 1242
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1248
 ],
 [
@@ -38543,7 +40469,62 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
+"number": "98915",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1113
+],
+[
+"Mahim Jn.",
+1186
+],
+[
+"BANDRA",
+1190
+],
+[
+"Khar Road",
+1195
+],
+[
+"Santa Cruz",
+1198
+],
+[
+"Vile Parle",
+1201
+],
+[
+"ANDHERI",
+1205
+],
+[
+"Jogeshwari",
+1209
+],
+[
+"Ram Mandir",
+1212
+],
+[
+"Goregaon",
+1216
+]
+]
+},
+{
+"page": 42,
 "number": "90807",
 "head": [
 "VR",
@@ -38577,7 +40558,7 @@
 1248
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1253
 ],
 [
@@ -38587,7 +40568,7 @@
 ]
 },
 {
-"page": 39,
+"page": 42,
 "number": "90809",
 "head": [
 "BVI",
@@ -38685,10 +40666,18 @@
 1226
 ]
 ]
+}
+]
 },
 {
-"page": 39,
-"number": "94087",
+"page": 43,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 43,
+"number": "94123",
 "head": [
 "BYR",
 "12",
@@ -38696,7 +40685,14 @@
 ],
 "notes": [
 "Air",
-"Condition"
+"Condition",
+"ON",
+"SAT",
+"&",
+"SUN",
+"NON",
+"AC",
+"20;02"
 ],
 "stops": [
 [
@@ -38710,10 +40706,6 @@
 [
 "Santa Cruz",
 1199
-],
-[
-"Vile Parle",
-1202
 ],
 [
 "ANDHERI",
@@ -38756,17 +40748,9 @@
 1243
 ]
 ]
-}
-]
 },
 {
-"page": 40,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 40,
+"page": 43,
 "number": "90813",
 "head": [
 "BVI",
@@ -38871,14 +40855,17 @@
 ]
 },
 {
-"page": 40,
-"number": "90815",
+"page": 43,
+"number": "94125",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -38935,7 +40922,7 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90817",
 "head": [
 "BA",
@@ -38995,7 +40982,7 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90819",
 "head": [
 "VR",
@@ -39061,7 +41048,7 @@
 1239
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1244
 ],
 [
@@ -39071,8 +41058,8 @@
 ]
 },
 {
-"page": 40,
-"number": "92185",
+"page": 43,
+"number": "92217",
 "head": [
 "VR",
 "15",
@@ -39129,7 +41116,7 @@
 1261
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1266
 ],
 [
@@ -39139,14 +41126,20 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90821",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"&",
+"HOLIDAY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -39227,7 +41220,7 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90823",
 "head": [
 "BVI",
@@ -39327,7 +41320,7 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90825",
 "head": [
 "BVI",
@@ -39383,7 +41376,7 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90827",
 "head": [
 "GMN",
@@ -39471,14 +41464,12 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
 "number": "90829",
 "head": [
 "VR",
 "12",
-"CAR",
-"Ladies",
-"spl"
+"CAR"
 ],
 "notes": [
 "Ladies",
@@ -39545,7 +41536,7 @@
 1254
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1259
 ],
 [
@@ -39555,8 +41546,8 @@
 ]
 },
 {
-"page": 40,
-"number": "94089",
+"page": 43,
+"number": "94127",
 "head": [
 "VR",
 "12",
@@ -39624,7 +41615,7 @@
 1257
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1262
 ],
 [
@@ -39634,7 +41625,70 @@
 ]
 },
 {
-"page": 40,
+"page": 43,
+"number": "98769",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1180
+],
+[
+"Mahim Jn.",
+1205
+],
+[
+"BANDRA",
+1209
+],
+[
+"Khar Road",
+1214
+],
+[
+"Santa Cruz",
+1217
+],
+[
+"Vile Parle",
+1220
+],
+[
+"ANDHERI",
+1224
+],
+[
+"Jogeshwari",
+1228
+],
+[
+"Ram Mandir",
+1231
+],
+[
+"Goregaon",
+1235
+]
+]
+}
+]
+},
+{
+"page": 44,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 44,
 "number": "90831",
 "head": [
 "VR",
@@ -39708,7 +41762,7 @@
 1272
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1277
 ],
 [
@@ -39718,7 +41772,7 @@
 ]
 },
 {
-"page": 40,
+"page": 44,
 "number": "90833",
 "head": [
 "BVI",
@@ -39816,17 +41870,9 @@
 1252
 ]
 ]
-}
-]
 },
 {
-"page": 41,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 41,
+"page": 44,
 "number": "90835",
 "head": [
 "GMN",
@@ -39914,7 +41960,7 @@
 ]
 },
 {
-"page": 41,
+"page": 44,
 "number": "90837",
 "head": [
 "VR",
@@ -39980,7 +42026,7 @@
 1260
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1267
 ],
 [
@@ -39990,8 +42036,8 @@
 ]
 },
 {
-"page": 41,
-"number": "92187",
+"page": 44,
+"number": "92219",
 "head": [
 "VR",
 "15",
@@ -40048,7 +42094,7 @@
 1280
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1285
 ],
 [
@@ -40058,7 +42104,7 @@
 ]
 },
 {
-"page": 41,
+"page": 44,
 "number": "90839",
 "head": [
 "BVI",
@@ -40158,8 +42204,8 @@
 ]
 },
 {
-"page": 41,
-"number": "92189",
+"page": 44,
+"number": "92221",
 "head": [
 "BSR",
 "15",
@@ -40198,14 +42244,19 @@
 ]
 },
 {
-"page": 41,
-"number": "92191",
+"page": 44,
+"number": "92223",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -40232,7 +42283,7 @@
 1267
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1272
 ],
 [
@@ -40242,7 +42293,7 @@
 ]
 },
 {
-"page": 41,
+"page": 44,
 "number": "90841",
 "head": [
 "BVI",
@@ -40342,7 +42393,7 @@
 ]
 },
 {
-"page": 41,
+"page": 44,
 "number": "90843",
 "head": [
 "BVI",
@@ -40390,14 +42441,19 @@
 ]
 },
 {
-"page": 41,
+"page": 44,
 "number": "90845",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -40478,11 +42534,11 @@
 ]
 },
 {
-"page": 41,
-"number": "93039",
+"page": 44,
+"number": "93207",
 "head": [
 "DRD",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -40494,8 +42550,8 @@
 ]
 },
 {
-"page": 41,
-"number": "94091",
+"page": 44,
+"number": "94129",
 "head": [
 "VR",
 "12",
@@ -40503,13 +42559,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -40569,7 +42619,7 @@
 1270
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1275
 ],
 [
@@ -40577,9 +42627,17 @@
 1281
 ]
 ]
+}
+]
 },
 {
-"page": 41,
+"page": 45,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 45,
 "number": "90849",
 "head": [
 "BVI",
@@ -40679,11 +42737,11 @@
 ]
 },
 {
-"page": 41,
-"number": "90851",
+"page": 45,
+"number": "92225",
 "head": [
 "VR",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
@@ -40691,18 +42749,6 @@
 [
 "CHURCHGATE",
 1203
-],
-[
-"Marine Lines",
-1206
-],
-[
-"Charni Road",
-1208
-],
-[
-"Grant Road",
-1211
 ],
 [
 "M'BAI CENTRAL (L)",
@@ -40745,7 +42791,7 @@
 1276
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1281
 ],
 [
@@ -40753,17 +42799,9 @@
 1288
 ]
 ]
-}
-]
 },
 {
-"page": 42,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 42,
+"page": 45,
 "number": "90853",
 "head": [
 "BVI",
@@ -40799,14 +42837,17 @@
 ]
 },
 {
-"page": 42,
-"number": "90855",
+"page": 45,
+"number": "94131",
 "head": [
-"BA",
+"GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -40855,21 +42896,46 @@
 [
 "BANDRA",
 1234
+],
+[
+"Khar Road",
+1237
+],
+[
+"Santa Cruz",
+1240
+],
+[
+"Vile Parle",
+1243
+],
+[
+"ANDHERI",
+1250
+],
+[
+"Jogeshwari",
+1254
+],
+[
+"Ram Mandir",
+1257
+],
+[
+"Goregaon",
+1262
 ]
 ]
 },
 {
-"page": 42,
-"number": "94121",
+"page": 45,
+"number": "90855",
 "head": [
-"GMN",
+"BA",
 "12",
 "CAR"
 ],
-"notes": [
-"Air",
-"Condition"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -40917,40 +42983,12 @@
 ],
 [
 "BANDRA",
-1237
-],
-[
-"Khar Road",
-1240
-],
-[
-"Santa Cruz",
-1242
-],
-[
-"Vile Parle",
-1245
-],
-[
-"ANDHERI",
-1251
-],
-[
-"Jogeshwari",
-1255
-],
-[
-"Ram Mandir",
-1258
-],
-[
-"Goregaon",
-1262
+1238
 ]
 ]
 },
 {
-"page": 42,
+"page": 45,
 "number": "90859",
 "head": [
 "BVI",
@@ -41014,7 +43052,62 @@
 ]
 },
 {
-"page": 42,
+"page": 45,
+"number": "98771",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1208
+],
+[
+"Mahim Jn.",
+1233
+],
+[
+"BANDRA",
+1237
+],
+[
+"Khar Road",
+1242
+],
+[
+"Santa Cruz",
+1245
+],
+[
+"Vile Parle",
+1248
+],
+[
+"ANDHERI",
+1252
+],
+[
+"Jogeshwari",
+1256
+],
+[
+"Ram Mandir",
+1259
+],
+[
+"Goregaon",
+1263
+]
+]
+},
+{
+"page": 45,
 "number": "90861",
 "head": [
 "GMN",
@@ -41102,7 +43195,7 @@
 ]
 },
 {
-"page": 42,
+"page": 45,
 "number": "90863",
 "head": [
 "BVI",
@@ -41202,8 +43295,8 @@
 ]
 },
 {
-"page": 42,
-"number": "92193",
+"page": 45,
+"number": "92227",
 "head": [
 "VR",
 "15",
@@ -41261,7 +43354,7 @@
 1284
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1289
 ],
 [
@@ -41271,7 +43364,7 @@
 ]
 },
 {
-"page": 42,
+"page": 45,
 "number": "90865",
 "head": [
 "VR",
@@ -41309,7 +43402,7 @@
 1288
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1293
 ],
 [
@@ -41319,7 +43412,7 @@
 ]
 },
 {
-"page": 42,
+"page": 45,
 "number": "90867",
 "head": [
 "BYR",
@@ -41387,7 +43480,7 @@
 ]
 },
 {
-"page": 42,
+"page": 45,
 "number": "90869",
 "head": [
 "BVI",
@@ -41449,9 +43542,17 @@
 1270
 ]
 ]
+}
+]
 },
 {
-"page": 42,
+"page": 46,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 46,
 "number": "90871",
 "head": [
 "BVI",
@@ -41556,7 +43657,7 @@
 ]
 },
 {
-"page": 42,
+"page": 46,
 "number": "93041",
 "head": [
 "DRD",
@@ -41616,14 +43717,19 @@
 ]
 },
 {
-"page": 42,
-"number": "92195",
+"page": 46,
+"number": "92229",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "BORIVALI",
@@ -41650,7 +43756,7 @@
 1299
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1304
 ],
 [
@@ -41658,17 +43764,9 @@
 1311
 ]
 ]
-}
-]
 },
 {
-"page": 43,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 43,
+"page": 46,
 "number": "90873",
 "head": [
 "VR",
@@ -41702,7 +43800,7 @@
 1303
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1309
 ],
 [
@@ -41712,7 +43810,62 @@
 ]
 },
 {
-"page": 43,
+"page": 46,
+"number": "98917",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"PNVL"
+],
+"stops": [
+[
+"Prabhadevi",
+1175
+],
+[
+"Mahim Jn.",
+1249
+],
+[
+"BANDRA",
+1253
+],
+[
+"Khar Road",
+1258
+],
+[
+"Santa Cruz",
+1261
+],
+[
+"Vile Parle",
+1264
+],
+[
+"ANDHERI",
+1268
+],
+[
+"Jogeshwari",
+1272
+],
+[
+"Ram Mandir",
+1275
+],
+[
+"Goregaon",
+1280
+]
+]
+},
+{
+"page": 46,
 "number": "90875",
 "head": [
 "BA",
@@ -41772,7 +43925,7 @@
 ]
 },
 {
-"page": 43,
+"page": 46,
 "number": "90877",
 "head": [
 "VR",
@@ -41838,7 +43991,7 @@
 1293
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1298
 ],
 [
@@ -41848,8 +44001,8 @@
 ]
 },
 {
-"page": 43,
-"number": "94093",
+"page": 46,
+"number": "94133",
 "head": [
 "NSP",
 "12",
@@ -41917,13 +44070,13 @@
 1299
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1305
 ]
 ]
 },
 {
-"page": 43,
+"page": 46,
 "number": "90879",
 "head": [
 "VR",
@@ -41969,7 +44122,7 @@
 1302
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1307
 ],
 [
@@ -41979,19 +44132,14 @@
 ]
 },
 {
-"page": 43,
+"page": 46,
 "number": "90881",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -42072,8 +44220,8 @@
 ]
 },
 {
-"page": 43,
-"number": "90883",
+"page": 46,
+"number": "94135",
 "head": [
 "BSR",
 "12",
@@ -42123,18 +44271,31 @@
 [
 "Bhayandar",
 1305
+],
+[
+"Naigaon",
+1311
+],
+[
+"Vasai Road",
+1318
 ]
 ]
 },
 {
-"page": 43,
+"page": 46,
 "number": "90885",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -42219,15 +44380,11 @@
 [
 "Kandivli",
 1290
-],
-[
-"BORIVALI",
-1296
 ]
 ]
 },
 {
-"page": 43,
+"page": 46,
 "number": "90887",
 "head": [
 "BVI",
@@ -42273,9 +44430,17 @@
 1281
 ]
 ]
+}
+]
 },
 {
-"page": 43,
+"page": 47,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 47,
 "number": "90889",
 "head": [
 "BVI",
@@ -42375,7 +44540,62 @@
 ]
 },
 {
-"page": 43,
+"page": 47,
+"number": "98773",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1236
+],
+[
+"Mahim Jn.",
+1261
+],
+[
+"BANDRA",
+1265
+],
+[
+"Khar Road",
+1270
+],
+[
+"Santa Cruz",
+1273
+],
+[
+"Vile Parle",
+1276
+],
+[
+"ANDHERI",
+1280
+],
+[
+"Jogeshwari",
+1284
+],
+[
+"Ram Mandir",
+1287
+],
+[
+"Goregaon",
+1292
+]
+]
+},
+{
+"page": 47,
 "number": "90891",
 "head": [
 "BVI",
@@ -42475,7 +44695,7 @@
 ]
 },
 {
-"page": 43,
+"page": 47,
 "number": "90893",
 "head": [
 "VR",
@@ -42541,7 +44761,7 @@
 1310
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1315
 ],
 [
@@ -42551,8 +44771,8 @@
 ]
 },
 {
-"page": 43,
-"number": "92197",
+"page": 47,
+"number": "92231",
 "head": [
 "VR",
 "15",
@@ -42609,7 +44829,7 @@
 1331
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1336
 ],
 [
@@ -42617,17 +44837,9 @@
 1343
 ]
 ]
-}
-]
 },
 {
-"page": 44,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 44,
+"page": 47,
 "number": "90895",
 "head": [
 "BVI",
@@ -42675,7 +44887,7 @@
 ]
 },
 {
-"page": 44,
+"page": 47,
 "number": "90897",
 "head": [
 "VR",
@@ -42793,7 +45005,7 @@
 1335
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1340
 ],
 [
@@ -42803,7 +45015,7 @@
 ]
 },
 {
-"page": 44,
+"page": 47,
 "number": "90899",
 "head": [
 "BA",
@@ -42863,7 +45075,74 @@
 ]
 },
 {
-"page": 44,
+"page": 47,
+"number": "91491",
+"head": [
+"WBO1",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1246
+],
+[
+"Mahim Jn.",
+1269
+],
+[
+"BANDRA",
+1273
+],
+[
+"Khar Road",
+1277
+],
+[
+"Santa Cruz",
+1280
+],
+[
+"Vile Parle",
+1283
+],
+[
+"ANDHERI",
+1291
+],
+[
+"Jogeshwari",
+1295
+],
+[
+"Ram Mandir",
+1298
+],
+[
+"Goregaon",
+1300
+],
+[
+"Malad",
+1304
+],
+[
+"Kandivli",
+1307
+],
+[
+"BORIVALI",
+1313
+]
+]
+},
+{
+"page": 47,
 "number": "90901",
 "head": [
 "BVI",
@@ -42963,7 +45242,7 @@
 ]
 },
 {
-"page": 44,
+"page": 47,
 "number": "90903",
 "head": [
 "VR",
@@ -43029,7 +45308,7 @@
 1322
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1327
 ],
 [
@@ -43039,7 +45318,7 @@
 ]
 },
 {
-"page": 44,
+"page": 47,
 "number": "90905",
 "head": [
 "BVI",
@@ -43083,7 +45362,7 @@
 ]
 },
 {
-"page": 44,
+"page": 47,
 "number": "90907",
 "head": [
 "BVI",
@@ -43181,10 +45460,18 @@
 1324
 ]
 ]
+}
+]
 },
 {
-"page": 44,
-"number": "92199",
+"page": 48,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 48,
+"number": "92233",
 "head": [
 "VR",
 "15",
@@ -43217,7 +45504,7 @@
 1347
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1352
 ],
 [
@@ -43227,20 +45514,14 @@
 ]
 },
 {
-"page": 44,
+"page": 48,
 "number": "90909",
 "head": [
 "GMN",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -43321,46 +45602,8 @@
 ]
 },
 {
-"page": 44,
-"number": "90911",
-"head": [
-"BCL",
-"12",
-"CAR"
-],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"&",
-"HOLIDAY"
-],
-"stops": [
-[
-"CHURCHGATE",
-1261
-],
-[
-"Marine Lines",
-1264
-],
-[
-"Charni Road",
-1266
-],
-[
-"Grant Road",
-1269
-],
-[
-"M'BAI CENTRAL (L)",
-1271
-]
-]
-},
-{
-"page": 44,
-"number": "94095",
+"page": 48,
+"number": "94137",
 "head": [
 "VR",
 "12",
@@ -43408,7 +45651,7 @@
 1340
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1345
 ],
 [
@@ -43418,7 +45661,7 @@
 ]
 },
 {
-"page": 44,
+"page": 48,
 "number": "90913",
 "head": [
 "VR",
@@ -43536,7 +45779,7 @@
 1356
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1361
 ],
 [
@@ -43546,14 +45789,19 @@
 ]
 },
 {
-"page": 44,
+"page": 48,
 "number": "90915",
 "head": [
 "MDD",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -43588,29 +45836,13 @@
 1298
 ],
 [
-"Jogeshwari",
-1301
-],
-[
-"Goregaon",
-1305
-],
-[
 "Malad",
 1309
 ]
 ]
-}
-]
 },
 {
-"page": 45,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 45,
+"page": 48,
 "number": "90917",
 "head": [
 "BVI",
@@ -43710,14 +45942,19 @@
 ]
 },
 {
-"page": 45,
+"page": 48,
 "number": "90919",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -43774,7 +46011,7 @@
 ]
 },
 {
-"page": 45,
+"page": 48,
 "number": "90921",
 "head": [
 "BVI",
@@ -43874,71 +46111,62 @@
 ]
 },
 {
-"page": 45,
-"number": "92201",
+"page": 48,
+"number": "98775",
 "head": [
-"NSP",
-"15",
+"C.R.GMN",
+"12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"EX",
+"CSMT"
+],
 "stops": [
 [
+"Prabhadevi",
+1270
+],
+[
+"Mahim Jn.",
+1295
+],
+[
+"BANDRA",
+1299
+],
+[
+"Khar Road",
+1304
+],
+[
+"Santa Cruz",
+1307
+],
+[
+"Vile Parle",
+1310
+],
+[
 "ANDHERI",
-1321
+1314
 ],
 [
 "Jogeshwari",
-1326
+1318
 ],
 [
 "Ram Mandir",
-1329
+1321
 ],
 [
 "Goregaon",
-1331
-],
-[
-"Malad",
-1335
-],
-[
-"Kandivli",
-1338
-],
-[
-"BORIVALI",
-1343
-],
-[
-"Dahisar",
-1349
-],
-[
-"Mira Road",
-1354
-],
-[
-"Bhayandar",
-1359
-],
-[
-"Naigaon",
-1365
-],
-[
-"Vasai Road",
-1370
-],
-[
-"Nalla Sopara",
-1375
+1325
 ]
 ]
 },
 {
-"page": 45,
+"page": 48,
 "number": "90923",
 "head": [
 "ADH",
@@ -44009,12 +46237,12 @@
 ],
 [
 "ANDHERI",
-1321
+1315
 ]
 ]
 },
 {
-"page": 45,
+"page": 48,
 "number": "90925",
 "head": [
 "BVI",
@@ -44114,7 +46342,7 @@
 ]
 },
 {
-"page": 45,
+"page": 48,
 "number": "90927",
 "head": [
 "VR",
@@ -44180,7 +46408,7 @@
 1353
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1358
 ],
 [
@@ -44190,20 +46418,123 @@
 ]
 },
 {
-"page": 45,
-"number": "94097",
+"page": 48,
+"number": "90929",
 "head": [
 "BYR",
 "12",
-"CAR",
-"AC"
+"CAR"
 ],
 "notes": [
 "NOT",
 "ON",
-"SAT",
-"&",
-"SUN"
+"ONLY"
+],
+"stops": [
+[
+"BORIVALI",
+1334
+],
+[
+"Dahisar",
+1339
+],
+[
+"Mira Road",
+1344
+],
+[
+"Bhayandar",
+1350
+]
+]
+}
+]
+},
+{
+"page": 49,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"NON AC",
+"ON SAT & SUN"
+],
+"trains": [
+{
+"page": 49,
+"number": "92235",
+"head": [
+"NSP",
+"15",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"ANDHERI",
+1320
+],
+[
+"Jogeshwari",
+1325
+],
+[
+"Ram Mandir",
+1328
+],
+[
+"Goregaon",
+1330
+],
+[
+"Malad",
+1334
+],
+[
+"Kandivli",
+1337
+],
+[
+"BORIVALI",
+1343
+],
+[
+"Dahisar",
+1349
+],
+[
+"Mira Road",
+1354
+],
+[
+"Bhayandar",
+1359
+],
+[
+"Naigaon",
+1365
+],
+[
+"Vasai Road",
+1370
+],
+[
+"Nallasopara",
+1375
+]
+]
+},
+{
+"page": 49,
+"number": "94139",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [
+"Air",
+"Condition"
 ],
 "stops": [
 [
@@ -44309,7 +46640,7 @@
 ]
 },
 {
-"page": 45,
+"page": 49,
 "number": "90931",
 "head": [
 "BVI",
@@ -44409,7 +46740,7 @@
 ]
 },
 {
-"page": 45,
+"page": 49,
 "number": "90933",
 "head": [
 "VR",
@@ -44475,7 +46806,7 @@
 1364
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1370
 ],
 [
@@ -44485,23 +46816,18 @@
 ]
 },
 {
-"page": 45,
-"number": "92203",
+"page": 49,
+"number": "92237",
 "head": [
 "VR",
 "15",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "ANDHERI",
-1330
+1327
 ],
 [
 "BORIVALI",
@@ -44528,7 +46854,7 @@
 1372
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1377
 ],
 [
@@ -44538,7 +46864,7 @@
 ]
 },
 {
-"page": 45,
+"page": 49,
 "number": "90935",
 "head": [
 "BA",
@@ -44598,8 +46924,8 @@
 ]
 },
 {
-"page": 45,
-"number": "92205",
+"page": 49,
+"number": "92239",
 "head": [
 "BYR",
 "15",
@@ -44648,17 +46974,9 @@
 1372
 ]
 ]
-}
-]
 },
 {
-"page": 46,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 46,
+"page": 49,
 "number": "90937",
 "head": [
 "VR",
@@ -44692,7 +47010,7 @@
 1387
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1393
 ],
 [
@@ -44702,7 +47020,7 @@
 ]
 },
 {
-"page": 46,
+"page": 49,
 "number": "90939",
 "head": [
 "BVI",
@@ -44802,14 +47120,17 @@
 ]
 },
 {
-"page": 46,
-"number": "90941",
+"page": 49,
+"number": "94141",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -44902,8 +47223,8 @@
 ]
 },
 {
-"page": 46,
-"number": "90943",
+"page": 49,
+"number": "90941",
 "head": [
 "BVI",
 "12",
@@ -45002,8 +47323,8 @@
 ]
 },
 {
-"page": 46,
-"number": "90945",
+"page": 49,
+"number": "90943",
 "head": [
 "VR",
 "12",
@@ -45012,73 +47333,152 @@
 "notes": [],
 "stops": [
 [
-"CHURCHGATE",
-1304
-],
-[
-"Marine Lines",
-1307
-],
-[
-"Charni Road",
-1309
-],
-[
-"Grant Road",
-1312
-],
-[
-"M'BAI CENTRAL (L)",
-1314
-],
-[
-"DADAR",
-1321
-],
-[
-"BANDRA",
-1326
-],
-[
-"ANDHERI",
-1335
-],
-[
 "BORIVALI",
-1351
-],
-[
-"Dahisar",
-1355
-],
-[
-"Mira Road",
-1360
-],
-[
-"Bhayandar",
-1365
-],
-[
-"Naigaon",
 1371
 ],
 [
-"Vasai Road",
+"Dahisar",
 1376
 ],
 [
-"Nalla Sopara",
-1382
+"Mira Road",
+1381
+],
+[
+"Bhayandar",
+1386
+],
+[
+"Naigaon",
+1392
+],
+[
+"Vasai Road",
+1397
+],
+[
+"Nallasopara",
+1403
 ],
 [
 "VIRAR",
-1389
+1413
 ]
 ]
 },
 {
-"page": 46,
+"page": 49,
+"number": "98777",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1294
+],
+[
+"Mahim Jn.",
+1319
+],
+[
+"BANDRA",
+1323
+],
+[
+"Khar Road",
+1328
+],
+[
+"Santa Cruz",
+1331
+],
+[
+"Vile Parle",
+1334
+],
+[
+"ANDHERI",
+1338
+],
+[
+"Jogeshwari",
+1342
+],
+[
+"Ram Mandir",
+1345
+],
+[
+"Goregaon",
+1349
+]
+]
+}
+]
+},
+{
+"page": 50,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 50,
+"number": "90945",
+"head": [
+"MDD",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+1303
+],
+[
+"Marine Lines",
+1306
+],
+[
+"Charni Road",
+1308
+],
+[
+"Grant Road",
+1311
+],
+[
+"M'BAI CENTRAL (L)",
+1313
+],
+[
+"DADAR",
+1320
+],
+[
+"BANDRA",
+1325
+],
+[
+"ANDHERI",
+1333
+],
+[
+"Malad",
+1345
+]
+]
+},
+{
+"page": 50,
 "number": "90947",
 "head": [
 "BVI",
@@ -45173,12 +47573,12 @@
 ],
 [
 "BORIVALI",
-1372
+1374
 ]
 ]
 },
 {
-"page": 46,
+"page": 50,
 "number": "90949",
 "head": [
 "BVI",
@@ -45273,15 +47673,15 @@
 ],
 [
 "BORIVALI",
-1375
+1377
 ]
 ]
 },
 {
-"page": 46,
+"page": 50,
 "number": "90951",
 "head": [
-"BVI",
+"VR",
 "12",
 "CAR"
 ],
@@ -45320,21 +47720,41 @@
 1339
 ],
 [
-"Malad",
-1348
-],
-[
-"Kandivli",
-1351
-],
-[
 "BORIVALI",
-1359
+1352
+],
+[
+"Dahisar",
+1356
+],
+[
+"Mira Road",
+1361
+],
+[
+"Bhayandar",
+1366
+],
+[
+"Naigaon",
+1371
+],
+[
+"Vasai Road",
+1376
+],
+[
+"Nallasopara",
+1382
+],
+[
+"VIRAR",
+1389
 ]
 ]
 },
 {
-"page": 46,
+"page": 50,
 "number": "90953",
 "head": [
 "BVI",
@@ -45434,8 +47854,8 @@
 ]
 },
 {
-"page": 46,
-"number": "94099",
+"page": 50,
+"number": "94143",
 "head": [
 "MDD",
 "12",
@@ -45479,21 +47899,13 @@
 1342
 ],
 [
-"Jogeshwari",
-1345
-],
-[
-"Goregaon",
-1349
-],
-[
 "Malad",
 1354
 ]
 ]
 },
 {
-"page": 46,
+"page": 50,
 "number": "90955",
 "head": [
 "BA",
@@ -45553,7 +47965,7 @@
 ]
 },
 {
-"page": 46,
+"page": 50,
 "number": "90957",
 "head": [
 "BYR",
@@ -45568,21 +47980,21 @@
 ],
 [
 "Dahisar",
-1379
+1380
 ],
 [
 "Mira Road",
-1384
+1385
 ],
 [
 "Bhayandar",
-1390
+1391
 ]
 ]
 },
 {
-"page": 46,
-"number": "92207",
+"page": 50,
+"number": "92241",
 "head": [
 "BYR",
 "15",
@@ -45631,18 +48043,10 @@
 1398
 ]
 ]
-}
-]
 },
 {
-"page": 47,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 47,
-"number": "94101",
+"page": 50,
+"number": "94145",
 "head": [
 "VR",
 "12",
@@ -45650,13 +48054,7 @@
 ],
 "notes": [
 "Air",
-"Condition",
-"ON",
-"SAT",
-"&",
-"SUN",
-"NON",
-"AC"
+"Condition"
 ],
 "stops": [
 [
@@ -45716,7 +48114,7 @@
 1391
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1396
 ],
 [
@@ -45726,7 +48124,7 @@
 ]
 },
 {
-"page": 47,
+"page": 50,
 "number": "90959",
 "head": [
 "VR",
@@ -45792,7 +48190,7 @@
 1395
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1400
 ],
 [
@@ -45802,7 +48200,7 @@
 ]
 },
 {
-"page": 47,
+"page": 50,
 "number": "90961",
 "head": [
 "VR",
@@ -45876,7 +48274,7 @@
 1415
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1420
 ],
 [
@@ -45886,7 +48284,7 @@
 ]
 },
 {
-"page": 47,
+"page": 50,
 "number": "90963",
 "head": [
 "NSP",
@@ -45952,20 +48350,33 @@
 1399
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1406
 ]
 ]
+}
+]
 },
 {
-"page": 47,
+"page": 51,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 51,
 "number": "90965",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -46058,7 +48469,7 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
 "number": "90967",
 "head": [
 "BVI",
@@ -46158,7 +48569,62 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
+"number": "98779",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1322
+],
+[
+"Mahim Jn.",
+1347
+],
+[
+"BANDRA",
+1351
+],
+[
+"Khar Road",
+1356
+],
+[
+"Santa Cruz",
+1359
+],
+[
+"Vile Parle",
+1362
+],
+[
+"ANDHERI",
+1366
+],
+[
+"Jogeshwari",
+1370
+],
+[
+"Ram Mandir",
+1373
+],
+[
+"Goregaon",
+1377
+]
+]
+},
+{
+"page": 51,
 "number": "90969",
 "head": [
 "BA",
@@ -46218,7 +48684,7 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
 "number": "90971",
 "head": [
 "BVI",
@@ -46282,7 +48748,7 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
 "number": "90973",
 "head": [
 "VR",
@@ -46348,18 +48814,18 @@
 1409
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1414
 ],
 [
 "VIRAR",
-1421
+1422
 ]
 ]
 },
 {
-"page": 47,
-"number": "94103",
+"page": 51,
+"number": "94147",
 "head": [
 "VR",
 "12",
@@ -46401,7 +48867,7 @@
 1425
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1430
 ],
 [
@@ -46411,7 +48877,7 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
 "number": "90977",
 "head": [
 "BVI",
@@ -46511,7 +48977,7 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
 "number": "90979",
 "head": [
 "BVI",
@@ -46575,7 +49041,7 @@
 ]
 },
 {
-"page": 47,
+"page": 51,
 "number": "90981",
 "head": [
 "BYR",
@@ -46650,19 +49116,19 @@
 ],
 [
 "Jogeshwari",
-1393
+1390
 ],
 [
 "Ram Mandir",
-1396
+1393
 ],
 [
 "Goregaon",
-1400
+1396
 ],
 [
 "Malad",
-1401
+1400
 ],
 [
 "Kandivli",
@@ -46685,17 +49151,9 @@
 1425
 ]
 ]
-}
-]
 },
 {
-"page": 48,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 48,
+"page": 51,
 "number": "90983",
 "head": [
 "VR",
@@ -46761,17 +49219,17 @@
 1421
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1426
 ],
 [
 "VIRAR",
-1432
+1434
 ]
 ]
 },
 {
-"page": 48,
+"page": 51,
 "number": "90985",
 "head": [
 "NSP",
@@ -46829,25 +49287,20 @@
 1439
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1445
 ]
 ]
 },
 {
-"page": 48,
+"page": 51,
 "number": "90987",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -46938,74 +49391,18 @@
 1417
 ]
 ]
+}
+]
 },
 {
-"page": 48,
+"page": 52,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 52,
 "number": "90989",
-"head": [
-"BVI",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-1353
-],
-[
-"Marine Lines",
-1356
-],
-[
-"Charni Road",
-1358
-],
-[
-"Grant Road",
-1361
-],
-[
-"M'BAI CENTRAL (L)",
-1363
-],
-[
-"DADAR",
-1370
-],
-[
-"BANDRA",
-1375
-],
-[
-"ANDHERI",
-1384
-],
-[
-"Jogeshwari",
-1387
-],
-[
-"Goregaon",
-1392
-],
-[
-"Malad",
-1396
-],
-[
-"Kandivli",
-1399
-],
-[
-"BORIVALI",
-1405
-]
-]
-},
-{
-"page": 48,
-"number": "90991",
 "head": [
 "BYR",
 "12",
@@ -47116,8 +49513,63 @@
 ]
 },
 {
-"page": 48,
-"number": "90993",
+"page": 52,
+"number": "98781",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1344
+],
+[
+"Mahim Jn.",
+1369
+],
+[
+"BANDRA",
+1373
+],
+[
+"Khar Road",
+1378
+],
+[
+"Santa Cruz",
+1381
+],
+[
+"Vile Parle",
+1384
+],
+[
+"ANDHERI",
+1388
+],
+[
+"Jogeshwari",
+1392
+],
+[
+"Ram Mandir",
+1395
+],
+[
+"Goregaon",
+1399
+]
+]
+},
+{
+"page": 52,
+"number": "90991",
 "head": [
 "BVI",
 "12",
@@ -47216,8 +49668,8 @@
 ]
 },
 {
-"page": 48,
-"number": "90995",
+"page": 52,
+"number": "90993",
 "head": [
 "VR",
 "12",
@@ -47227,51 +49679,51 @@
 "stops": [
 [
 "CHURCHGATE",
-1362
+1364
 ],
 [
 "Marine Lines",
-1365
-],
-[
-"Charni Road",
 1367
 ],
 [
-"Grant Road",
-1370
+"Charni Road",
+1369
 ],
 [
-"M'BAI CENTRAL (L)",
+"Grant Road",
 1372
 ],
 [
+"M'BAI CENTRAL (L)",
+1374
+],
+[
 "DADAR",
-1379
+1383
 ],
 [
 "BANDRA",
-1384
+1388
 ],
 [
 "ANDHERI",
-1393
+1396
 ],
 [
 "BORIVALI",
-1406
+1407
 ],
 [
 "Dahisar",
-1410
+1411
 ],
 [
 "Mira Road",
-1415
+1416
 ],
 [
 "Bhayandar",
-1420
+1421
 ],
 [
 "Naigaon",
@@ -47282,7 +49734,7 @@
 1431
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1436
 ],
 [
@@ -47292,19 +49744,14 @@
 ]
 },
 {
-"page": 48,
-"number": "90997",
+"page": 52,
+"number": "90995",
 "head": [
 "BA",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -47357,14 +49804,72 @@
 ]
 },
 {
-"page": 48,
+"page": 52,
+"number": "90997",
+"head": [
+"MDD",
+"12",
+"CAR"
+],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
+"stops": [
+[
+"CHURCHGATE",
+1368
+],
+[
+"Marine Lines",
+1371
+],
+[
+"Charni Road",
+1373
+],
+[
+"Grant Road",
+1376
+],
+[
+"M'BAI CENTRAL (L)",
+1378
+],
+[
+"DADAR",
+1386
+],
+[
+"BANDRA",
+1392
+],
+[
+"ANDHERI",
+1400
+],
+[
+"Malad",
+1410
+]
+]
+},
+{
+"page": 52,
 "number": "90999",
 "head": [
 "BVI",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -47457,8 +49962,8 @@
 ]
 },
 {
-"page": 48,
-"number": "92209",
+"page": 52,
+"number": "92243",
 "head": [
 "VR",
 "15",
@@ -47515,7 +50020,7 @@
 1463
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1468
 ],
 [
@@ -47525,7 +50030,7 @@
 ]
 },
 {
-"page": 48,
+"page": 52,
 "number": "91001",
 "head": [
 "BVI",
@@ -47625,7 +50130,7 @@
 ]
 },
 {
-"page": 48,
+"page": 52,
 "number": "91003",
 "head": [
 "BA",
@@ -47685,46 +50190,34 @@
 ]
 },
 {
-"page": 48,
-"number": "91005",
+"page": 52,
+"number": "92245",
 "head": [
 "VR",
-"12",
+"15",
 "CAR"
 ],
 "notes": [],
 "stops": [
 [
 "CHURCHGATE",
-1385
-],
-[
-"Marine Lines",
-1388
-],
-[
-"Charni Road",
 1390
 ],
 [
-"Grant Road",
-1393
-],
-[
 "M'BAI CENTRAL (L)",
-1395
+1399
 ],
 [
 "DADAR",
-1403
+1406
 ],
 [
 "BANDRA",
-1408
+1411
 ],
 [
 "ANDHERI",
-1417
+1420
 ],
 [
 "BORIVALI",
@@ -47732,51 +50225,103 @@
 ],
 [
 "Dahisar",
-1436
+1437
 ],
 [
 "Mira Road",
-1441
+1442
 ],
 [
 "Bhayandar",
-1446
+1447
 ],
 [
 "Naigaon",
-1452
+1453
 ],
 [
 "Vasai Road",
-1457
+1458
 ],
 [
-"Nalla Sopara",
-1462
+"Nallasopara",
+1463
 ],
 [
 "VIRAR",
-1469
+1470
 ]
-]
-}
 ]
 },
 {
-"page": 49,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 49,
-"number": "91007",
+"page": 52,
+"number": "98783",
 "head": [
-"BYR",
+"C.R.GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1374
+],
+[
+"Mahim Jn.",
+1399
+],
+[
+"BANDRA",
+1403
+],
+[
+"Khar Road",
+1408
+],
+[
+"Santa Cruz",
+1411
+],
+[
+"Vile Parle",
+1414
+],
+[
+"ANDHERI",
+1418
+],
+[
+"Jogeshwari",
+1422
+],
+[
+"Ram Mandir",
+1425
+],
+[
+"Goregaon",
+1429
+]
+]
+},
+{
+"page": 52,
+"number": "91007",
+"head": [
+"BVI",
+"12",
+"CAR"
+],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -47865,23 +50410,21 @@
 [
 "BORIVALI",
 1453
-],
-[
-"Dahisar",
-1457
-],
-[
-"Mira Road",
-1462
-],
-[
-"Bhayandar",
-1468
 ]
+]
+}
 ]
 },
 {
-"page": 49,
+"page": 53,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [
+"* NOT ON SUNDAY"
+],
+"trains": [
+{
+"page": 53,
 "number": "91009",
 "head": [
 "BYR",
@@ -47892,43 +50435,43 @@
 "stops": [
 [
 "CHURCHGATE",
-1392
+1394
 ],
 [
 "Marine Lines",
-1395
-],
-[
-"Charni Road",
 1397
 ],
 [
-"Grant Road",
-1400
+"Charni Road",
+1399
 ],
 [
-"M'BAI CENTRAL (L)",
+"Grant Road",
 1402
 ],
 [
+"M'BAI CENTRAL (L)",
+1404
+],
+[
 "DADAR",
-1409
+1411
 ],
 [
 "BANDRA",
-1414
+1416
 ],
 [
 "ANDHERI",
-1423
+1424
 ],
 [
 "Jogeshwari",
-1427
+1428
 ],
 [
 "Goregaon",
-1432
+1433
 ],
 [
 "Malad",
@@ -47957,7 +50500,7 @@
 ]
 },
 {
-"page": 49,
+"page": 53,
 "number": "91011",
 "head": [
 "BVI",
@@ -48032,33 +50575,33 @@
 ],
 [
 "Jogeshwari",
-1442
+1443
 ],
 [
 "Ram Mandir",
-1445
+1446
 ],
 [
 "Goregaon",
-1447
+1448
 ],
 [
 "Malad",
-1451
+1452
 ],
 [
 "Kandivli",
-1454
+1455
 ],
 [
 "BORIVALI",
-1461
+1462
 ]
 ]
 },
 {
-"page": 49,
-"number": "94105",
+"page": 53,
+"number": "94149",
 "head": [
 "BYR",
 "12",
@@ -48092,14 +50635,19 @@
 ]
 },
 {
-"page": 49,
-"number": "91015",
+"page": 53,
+"number": "91013",
 "head": [
 "BYR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOT",
+"ON",
+"SUN",
+"ONLY"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -48204,8 +50752,8 @@
 ]
 },
 {
-"page": 49,
-"number": "91017",
+"page": 53,
+"number": "91015",
 "head": [
 "VR",
 "12",
@@ -48263,40 +50811,123 @@
 ],
 [
 "BORIVALI",
-1458
+1460
 ],
 [
 "Dahisar",
-1461
+1464
 ],
 [
 "Mira Road",
-1466
+1469
 ],
 [
 "Bhayandar",
-1471
+1474
 ],
 [
 "Naigaon",
-1477
+1480
 ],
 [
 "Vasai Road",
-1482
+1485
 ],
 [
-"Nalla Sopara",
-1487
+"Nallasopara",
+1490
 ],
 [
 "VIRAR",
-1493
+1497
 ]
 ]
 },
 {
-"page": 49,
+"page": 53,
+"number": "91017",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"BORIVALI",
+28
+],
+[
+"Dahisar",
+32
+],
+[
+"Mira Road",
+37
+],
+[
+"Bhayandar",
+46
+]
+]
+},
+{
+"page": 53,
+"number": "98785",
+"head": [
+"C.R.GMN",
+"12",
+"CAR"
+],
+"notes": [
+"EX",
+"CSMT"
+],
+"stops": [
+[
+"Prabhadevi",
+1406
+],
+[
+"Mahim Jn.",
+1431
+],
+[
+"BANDRA",
+1435
+],
+[
+"Khar Road",
+1440
+],
+[
+"Santa Cruz",
+1443
+],
+[
+"Vile Parle",
+1446
+],
+[
+"ANDHERI",
+1450
+],
+[
+"Jogeshwari",
+1454
+],
+[
+"Ram Mandir",
+1457
+],
+[
+"Goregaon",
+1461
+]
+]
+},
+{
+"page": 53,
 "number": "91019",
 "head": [
 "BYR",
@@ -48391,24 +51022,24 @@
 ],
 [
 "BORIVALI",
-1475
+1476
 ],
 [
 "Dahisar",
-1479
+1480
 ],
 [
 "Mira Road",
-1484
+1485
 ],
 [
 "Bhayandar",
-1490
+1495
 ]
 ]
 },
 {
-"page": 49,
+"page": 53,
 "number": "91021",
 "head": [
 "BA",
@@ -48468,119 +51099,137 @@
 ]
 },
 {
-"page": 49,
+"page": 53,
 "number": "91023",
 "head": [
-"BYR",
+"VR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"NOS*"
+],
 "stops": [
 [
 "CHURCHGATE",
-1418
+1420
 ],
 [
 "Marine Lines",
-1421
-],
-[
-"Charni Road",
 1423
 ],
 [
-"Grant Road",
-1426
+"Charni Road",
+1425
 ],
 [
-"M'BAI CENTRAL (L)",
+"Grant Road",
 1428
 ],
 [
+"M'BAI CENTRAL (L)",
+1430
+],
+[
 "Mahalakshmi",
-1431
+1433
 ],
 [
 "Lower Parel",
-1434
+1436
 ],
 [
 "Prabhadevi",
-1437
-],
-[
-"DADAR",
 1439
 ],
 [
-"Matunga Road",
+"DADAR",
 1441
 ],
 [
+"Matunga Road",
+1443
+],
+[
 "Mahim Jn.",
-1444
+1446
 ],
 [
 "BANDRA",
-1448
-],
-[
-"Khar Road",
 1451
 ],
 [
-"Santa Cruz",
+"Khar Road",
 1454
 ],
 [
+"Santa Cruz",
+1456
+],
+[
 "Vile Parle",
-1457
+1459
 ],
 [
 "ANDHERI",
-1462
+1463
 ],
 [
 "Jogeshwari",
-1465
+1467
 ],
 [
 "Ram Mandir",
-1468
-],
-[
-"Goregaon",
 1470
 ],
 [
-"Malad",
-1474
+"Goregaon",
+1473
 ],
 [
-"Kandivli",
+"Malad",
 1477
 ],
 [
+"Kandivli",
+1480
+],
+[
 "BORIVALI",
-1483
+1486
 ],
 [
 "Dahisar",
-1487
+1490
 ],
 [
 "Mira Road",
-1492
+1495
 ],
 [
 "Bhayandar",
 1500
+],
+[
+"Naigaon",
+1506
+],
+[
+"Vasai Road",
+1511
+],
+[
+"Nallasopara",
+1516
+],
+[
+"VIRAR",
+1523
 ]
 ]
 },
 {
-"page": 49,
+"page": 53,
 "number": "91025",
 "head": [
 "VR",
@@ -48662,7 +51311,7 @@
 1496
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1501
 ],
 [
@@ -48672,74 +51321,41 @@
 ]
 },
 {
-"page": 49,
-"number": "91027",
+"page": 53,
+"number": "98787",
 "head": [
-"NSP",
+"C.R.GMN",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"EX",
+"CSMT"
+],
 "stops": [
 [
-"CHURCHGATE",
+"Prabhadevi",
 1426
 ],
 [
-"Marine Lines",
-1429
-],
-[
-"Charni Road",
-1431
-],
-[
-"Grant Road",
-1434
-],
-[
-"M'BAI CENTRAL (L)",
-1436
-],
-[
-"Mahalakshmi",
-1439
-],
-[
-"Lower Parel",
-1442
-],
-[
-"Prabhadevi",
-1445
-],
-[
-"DADAR",
-1447
-],
-[
-"Matunga Road",
-1449
-],
-[
 "Mahim Jn.",
-1452
+1451
 ],
 [
 "BANDRA",
-1456
+1455
 ],
 [
 "Khar Road",
-1459
+1460
 ],
 [
 "Santa Cruz",
-1461
+1463
 ],
 [
 "Vile Parle",
-1464
+1466
 ],
 [
 "ANDHERI",
@@ -48747,56 +51363,140 @@
 ],
 [
 "Jogeshwari",
-1473
+1474
 ],
 [
 "Ram Mandir",
-1476
+1477
 ],
 [
 "Goregaon",
-1478
-],
-[
-"Malad",
-1482
-],
-[
-"Kandivli",
-1485
-],
-[
-"BORIVALI",
-1491
-],
-[
-"Dahisar",
-1495
-],
-[
-"Mira Road",
-1500
-],
-[
-"Bhayandar",
-1505
-],
-[
-"Naigaon",
-1511
-],
-[
-"Vasai Road",
-1516
-],
-[
-"Nalla Sopara",
-1520
+1481
 ]
 ]
 },
 {
-"page": 49,
+"page": 53,
+"number": "91027",
+"head": [
+"BYR",
+"12",
+"CAR"
+],
+"notes": [],
+"stops": [
+[
+"CHURCHGATE",
+1424
+],
+[
+"Marine Lines",
+1427
+],
+[
+"Charni Road",
+1429
+],
+[
+"Grant Road",
+1432
+],
+[
+"M'BAI CENTRAL (L)",
+1434
+],
+[
+"Mahalakshmi",
+1437
+],
+[
+"Lower Parel",
+1440
+],
+[
+"Prabhadevi",
+1443
+],
+[
+"DADAR",
+1445
+],
+[
+"Matunga Road",
+1447
+],
+[
+"Mahim Jn.",
+1450
+],
+[
+"BANDRA",
+1454
+],
+[
+"Khar Road",
+1457
+],
+[
+"Santa Cruz",
+1460
+],
+[
+"Vile Parle",
+1463
+],
+[
+"ANDHERI",
+1468
+],
+[
+"Jogeshwari",
+1471
+],
+[
+"Ram Mandir",
+1474
+],
+[
+"Goregaon",
+1476
+],
+[
+"Malad",
+1480
+],
+[
+"Kandivli",
+1483
+],
+[
+"BORIVALI",
+1489
+],
+[
+"Dahisar",
+1493
+],
+[
+"Mira Road",
+1498
+],
+[
+"Bhayandar",
+1507
+]
+]
+}
+]
+},
+{
+"page": 54,
+"labels_from_ref": false,
+"header_line": "W.E.F 01.09.2026",
+"footnotes": [],
+"trains": [
+{
+"page": 54,
 "number": "91029",
 "head": [
 "GMN",
@@ -48807,75 +51507,75 @@
 "stops": [
 [
 "CHURCHGATE",
-1429
+1428
 ],
 [
 "Marine Lines",
-1432
+1431
 ],
 [
 "Charni Road",
-1434
+1433
 ],
 [
 "Grant Road",
-1437
+1436
 ],
 [
 "M'BAI CENTRAL (L)",
-1439
+1438
 ],
 [
 "Mahalakshmi",
-1442
+1441
 ],
 [
 "Lower Parel",
-1445
+1444
 ],
 [
 "Prabhadevi",
-1448
+1447
 ],
 [
 "DADAR",
-1450
+1449
 ],
 [
 "Matunga Road",
-1452
+1451
 ],
 [
 "Mahim Jn.",
-1455
+1454
 ],
 [
 "BANDRA",
-1459
+1458
 ],
 [
 "Khar Road",
-1462
+1463
 ],
 [
 "Santa Cruz",
-1464
+1466
 ],
 [
 "Vile Parle",
-1467
+1470
 ],
 [
 "ANDHERI",
-1473
+1475
 ],
 [
 "Jogeshwari",
-1476
+1478
 ],
 [
 "Ram Mandir",
-1479
+1481
 ],
 [
 "Goregaon",
@@ -48884,7 +51584,7 @@
 ]
 },
 {
-"page": 49,
+"page": 54,
 "number": "91031",
 "head": [
 "BVI",
@@ -48982,17 +51682,9 @@
 1499
 ]
 ]
-}
-]
 },
 {
-"page": 50,
-"labels_from_ref": false,
-"header_line": "W.E.F. 19.02.2026",
-"footnotes": [],
-"trains": [
-{
-"page": 50,
+"page": 54,
 "number": "91033",
 "head": [
 "VR",
@@ -49110,7 +51802,7 @@
 1528
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 1533
 ],
 [
@@ -49120,7 +51812,7 @@
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91035",
 "head": [
 "BYR",
@@ -49172,10 +51864,10 @@
 ]
 },
 {
-"page": 50,
-"number": "91037",
+"page": 54,
+"number": "91039",
 "head": [
-"BYR",
+"BVI",
 "12",
 "CAR"
 ],
@@ -49211,87 +51903,78 @@
 ],
 [
 "Prabhadevi",
-28
+748
 ],
 [
 "DADAR",
-30
+1470
 ],
 [
 "Matunga Road",
-32
+1472
 ],
 [
 "Mahim Jn.",
-35
+1475
 ],
 [
 "BANDRA",
-40
+1480
 ],
 [
 "Khar Road",
-43
+1483
 ],
 [
 "Santa Cruz",
-45
+1485
 ],
 [
 "Vile Parle",
-48
+1488
 ],
 [
 "ANDHERI",
-53
+1493
 ],
 [
 "Jogeshwari",
-56
+1496
 ],
 [
 "Ram Mandir",
-59
+1499
 ],
 [
 "Goregaon",
-61
+1501
 ],
 [
 "Malad",
-65
+1505
 ],
 [
 "Kandivli",
-68
+1508
 ],
 [
 "BORIVALI",
-74
-],
-[
-"Dahisar",
-78
-],
-[
-"Mira Road",
-83
-],
-[
-"Bhayandar",
-89
+1514
 ]
 ]
 },
 {
-"page": 50,
-"number": "91039",
+"page": 54,
+"number": "94151",
 "head": [
-"ADH",
+"BYR",
 "12",
 "CAR"
 ],
-"notes": [],
+"notes": [
+"Air",
+"Condition"
+],
 "stops": [
 [
 "CHURCHGATE",
@@ -49339,40 +52022,71 @@
 ],
 [
 "BANDRA",
-43
+44
 ],
 [
 "Khar Road",
-46
+47
 ],
 [
 "Santa Cruz",
-48
+49
 ],
 [
 "Vile Parle",
-51
+52
 ],
 [
 "ANDHERI",
 57
+],
+[
+"Jogeshwari",
+60
+],
+[
+"Ram Mandir",
+63
+],
+[
+"Goregaon",
+65
+],
+[
+"Malad",
+69
+],
+[
+"Kandivli",
+72
+],
+[
+"BORIVALI",
+78
+],
+[
+"Dahisar",
+82
+],
+[
+"Mira Road",
+87
+],
+[
+"Bhayandar",
+93
 ]
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91041",
 "head": [
-"BVI",
+"ADH",
 "12",
 "CAR"
 ],
-"notes": [
-"NOT",
-"ON",
-"SUN",
-"ONLY"
-],
+"notes": [],
 "stops": [
 [
 "CHURCHGATE",
@@ -49437,35 +52151,11 @@
 [
 "ANDHERI",
 60
-],
-[
-"Jogeshwari",
-63
-],
-[
-"Ram Mandir",
-66
-],
-[
-"Goregaon",
-68
-],
-[
-"Malad",
-72
-],
-[
-"Kandivli",
-75
-],
-[
-"BORIVALI",
-82
 ]
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91043",
 "head": [
 "VR",
@@ -49583,7 +52273,7 @@
 108
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 113
 ],
 [
@@ -49593,7 +52283,7 @@
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91045",
 "head": [
 "BYR",
@@ -49705,7 +52395,7 @@
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91047",
 "head": [
 "BA",
@@ -49765,7 +52455,7 @@
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91049",
 "head": [
 "BVI",
@@ -49865,7 +52555,7 @@
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91051",
 "head": [
 "BYR",
@@ -49977,7 +52667,7 @@
 ]
 },
 {
-"page": 50,
+"page": 54,
 "number": "91053",
 "head": [
 "VR",
@@ -50095,112 +52785,12 @@
 139
 ],
 [
-"Nalla Sopara",
+"Nallasopara",
 144
 ],
 [
 "VIRAR",
 150
-]
-]
-},
-{
-"page": 50,
-"number": "91055",
-"head": [
-"BVI",
-"12",
-"CAR"
-],
-"notes": [],
-"stops": [
-[
-"CHURCHGATE",
-60
-],
-[
-"Marine Lines",
-63
-],
-[
-"Charni Road",
-65
-],
-[
-"Grant Road",
-68
-],
-[
-"M'BAI CENTRAL (L)",
-70
-],
-[
-"Mahalakshmi",
-73
-],
-[
-"Lower Parel",
-76
-],
-[
-"Prabhadevi",
-79
-],
-[
-"DADAR",
-81
-],
-[
-"Matunga Road",
-83
-],
-[
-"Mahim Jn.",
-86
-],
-[
-"BANDRA",
-90
-],
-[
-"Khar Road",
-93
-],
-[
-"Santa Cruz",
-95
-],
-[
-"Vile Parle",
-98
-],
-[
-"ANDHERI",
-104
-],
-[
-"Jogeshwari",
-107
-],
-[
-"Ram Mandir",
-110
-],
-[
-"Goregaon",
-112
-],
-[
-"Malad",
-116
-],
-[
-"Kandivli",
-119
-],
-[
-"BORIVALI",
-125
 ]
 ]
 }

@@ -9,7 +9,7 @@ where they exist). AC fares sit on a separate AC network.
 import csv, os, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-VERSION = 'msr-20261128.3'
+VERSION = 'msr-20261128.4'
 START, END = '20261128', '20270531'
 OUT = P('gtfs')
 os.makedirs(OUT, exist_ok=True)
@@ -21,7 +21,7 @@ def write(name, fields, rows):
         w = csv.DictWriter(f, fieldnames=fields, lineterminator='\n'); w.writeheader(); w.writerows(rows)
 
 served = {r['stop_id'] for r in csv.DictReader(open(P('data', 'timetables', 'stop_times.csv')))}
-# stations with coordinates that a trip serves (Virar–Dahanu stations: no times in the PTT)
+# stations with coordinates that a trip serves
 stations = [s for s in csv.DictReader(open(P('data', 'stations.csv'))) if s['lat'] and s['station_code'] in served]
 codes = {s['station_code'] for s in stations}
 
@@ -42,6 +42,7 @@ ROUTES = [
     ('CR_CENTRAL', 'CR', 'Central line', 'CSMT – Kalyan – Kasara / Khopoli', '34B556', 'FFFFFF', 'mumbai_suburban'),
     ('CR_CENTRAL_AC', 'CR', 'Central line AC local', 'CSMT – Kalyan – Kasara / Khopoli, air-conditioned EMU (AC fares)', '34B556', 'FFFFFF', 'mumbai_suburban_ac'),
     ('CR_HARBOUR', 'CR', 'Harbour line', 'CSMT – Panvel; CSMT / Panvel – Bandra – Goregaon', '5664AE', 'FFFFFF', 'mumbai_suburban'),
+    ('CR_HARBOUR_AC', 'CR', 'Harbour line AC local', 'CSMT – Panvel, air-conditioned EMU (AC fares)', '5664AE', 'FFFFFF', 'mumbai_suburban_ac'),
     ('CR_TRANSHARBOUR', 'CR', 'Trans-Harbour line', 'Thane – Vashi / Nerul / Panvel', 'EBAB27', '000000', 'mumbai_suburban'),
     ('CR_PORT', 'CR', 'Port line', 'Nerul / CBD Belapur – Uran', 'F06291', '000000', 'mumbai_suburban'),
 ]
@@ -53,12 +54,25 @@ write('networks.txt', ['network_id', 'network_name'], [dict(network_id='mumbai_s
 write('route_networks.txt', ['network_id', 'route_id'], [dict(network_id=r[6], route_id=r[0]) for r in ROUTES])
 
 # --- service ---
-SERVICES = {'DAILY': '1111111', 'MON_SAT': '1111110', 'MON_FRI': '1111100', 'SAT_SUN': '0000011', 'SUN': '0000001'}
+SERVICES = {'DAILY': '1111111', 'MON_SAT': '1111110', 'MON_FRI': '1111100', 'SAT_SUN': '0000011', 'SUN': '0000001',
+            'CR_MON_FRI': '1111100', 'CR_SAT_SUN': '0000011'}
 DAYS = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
 trips = list(csv.DictReader(open(P('data', 'timetables', 'trips.csv'))))
 used = sorted({t['service_id'] for t in trips}, key=list(SERVICES).index)
 write('calendar.txt', ['service_id'] + DAYS + ['start_date', 'end_date'], [
     dict(service_id=k, **{d: SERVICES[k][i] for i, d in enumerate(DAYS)}, start_date=START, end_date=END) for k in used])
+# Central Railway "List of holidays on which trains will run as per Sunday schedule" (cr_holidays): on these days the
+# AC# Main line trains run non-AC (AC services list w.e.f. 16.04.2025). Fixed dates from the list; movable ones only
+# where the date is settled (Good Friday by the church calendar; Gudi Padwa 7 April 2027). Left out: Holi second day
+# and Ramzan-Id (date not settled when this feed was built). Only weekday holidays change anything.
+CR_HOLIDAYS = ['20261225', '20270126', '20270326', '20270407', '20270414', '20270501']
+import datetime
+cd = []
+for h in CR_HOLIDAYS:
+    if not (START <= h <= END) or datetime.datetime.strptime(h, '%Y%m%d').weekday() >= 5: continue
+    if 'CR_MON_FRI' in used: cd.append(dict(service_id='CR_MON_FRI', date=h, exception_type=2))
+    if 'CR_SAT_SUN' in used: cd.append(dict(service_id='CR_SAT_SUN', date=h, exception_type=1))
+write('calendar_dates.txt', ['service_id', 'date', 'exception_type'], cd)
 trip_shape = {r['trip_id']: r['shape_id'] for r in csv.DictReader(open(P('data', 'shapes', 'trip_shapes.csv')))}
 write('trips.txt', ['route_id', 'service_id', 'trip_id', 'trip_headsign', 'trip_short_name', 'direction_id', 'shape_id'], [
     dict(route_id=t['route_id'], service_id=t['service_id'], trip_id=t['trip_id'], trip_headsign=t['trip_headsign'],
@@ -110,9 +124,9 @@ write('attributions.txt', ['attribution_id', 'organization_name', 'is_producer',
          attribution_url='https://www.openstreetmap.org/copyright'),
     dict(attribution_id='railwayboard', organization_name='Ministry of Railways (Railway Board) – suburban fare tariff and MUTP surcharge', is_producer=0, is_operator=0, is_authority=1,
          attribution_url='https://indianrailways.gov.in/railwayboard/'),
-    dict(attribution_id='cr', organization_name='Central Railway (public time tables: Main line and Harbour Oct 2024, Trans-Harbour 13.01.2024, Port 15.12.2025)', is_producer=0, is_operator=1, is_authority=0,
+    dict(attribution_id='cr', organization_name='Central Railway (public time tables: Main line 05.10.2024 with AC services 16.04.2025, Harbour 01.05.2026, Trans-Harbour 13.01.2024, Port 15.12.2025)', is_producer=0, is_operator=1, is_authority=0,
          attribution_url='https://cr.indianrailways.gov.in/'),
-    dict(attribution_id='wr', organization_name='Western Railway (public time table w.e.f. 19.02.2026)', is_producer=0, is_operator=1, is_authority=0,
+    dict(attribution_id='wr', organization_name='Western Railway (public time table 79 and Dahanu Road services, w.e.f. 01.09.2026)', is_producer=0, is_operator=1, is_authority=0,
          attribution_url='https://wr.indianrailways.gov.in/'),
 ])
 os.makedirs(P('release'), exist_ok=True)

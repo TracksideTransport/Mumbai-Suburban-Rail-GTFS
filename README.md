@@ -4,7 +4,7 @@
 
 A community GTFS feed for the **Mumbai Suburban Railway** (Western Railway's Western line; Central Railway's Central, Harbour, Trans-Harbour and Port lines): **timetable, OSM shapes and GTFS Fares v2 for every station pair**, meant for trip planners such as Transit and Citymapper. Service comes only from the railways' own public time tables. **Fares are computed from the official Railway Board tariff** (basic fare + MUTP surcharge + CIDCO surcharge + GST, official rounding) on a chargeable distance estimated from OpenStreetMap track geometry and calibrated against published fares; where a railway has published a pair's fare, that fare is used (all 41 published fares are reproduced by the model). Nothing is scraped from IRCTC, NTES, UTS, RailRadar, m-Indicator or other apps.
 
-## Scope (feed version `msr-20261128.3`)
+## Scope (feed version `msr-20261128.4`)
 
 - **Feed:** `release/mumbai-suburban-rail-gtfs.zip`; unzipped copy in `gtfs/`. Calendar and `feed_info.txt` run `20261128`–`20270531`.
 - **Agencies:** `CR` Central Railway, `WR` Western Railway (`Asia/Kolkata`; `agency_url` = zonal railway sites, `agency_fare_url` = UTS).
@@ -14,32 +14,32 @@ A community GTFS feed for the **Mumbai Suburban Railway** (Western Railway's Wes
   |---|---|---|---|
   | `WR_WESTERN`, `WR_WESTERN_AC` | Western (AC locals as a separate route, same colour) | `EF4A27` | `FFFFFF` |
   | `CR_CENTRAL`, `CR_CENTRAL_AC` | Central (main line) | `34B556` | `FFFFFF` |
-  | `CR_HARBOUR` | Harbour | `5664AE` | `FFFFFF` |
+  | `CR_HARBOUR`, `CR_HARBOUR_AC` | Harbour (AC locals as a separate route, same colour) | `5664AE` | `FFFFFF` |
   | `CR_TRANSHARBOUR` | Trans-Harbour | `EBAB27` | `000000` |
   | `CR_PORT` | Port | `F06291` | `000000` |
-  | (not in feed) | Vasai Road–Roha | `B82880` | — |
+  | (not in feed: no official time table) | Vasai Road–Roha | `B82880` | — |
 
-- **Trips:** 3,040 trips, 51,811 stop times; services `DAILY`, `MON_SAT`, `MON_FRI`, `SAT_SUN`, `SUN`. `trip_id` = `<route_id>_<train number>_<service_id>`, `trip_short_name` = train number. Sources, parsing rules and counts: `docs/timetables.md`.
+- **Trips:** 3,255 trips, 53,992 stop times; services `DAILY`, `MON_SAT`, `MON_FRI`, `SAT_SUN`, `SUN` (Western) and `DAILY`, `CR_MON_FRI`, `CR_SAT_SUN` (Central; `calendar_dates.txt` applies CR's holiday list to the `CR_*` services). `trip_id` = `<route_id>_<train number>_<service_id>`, `trip_short_name` = train number. Sources, parsing rules and counts: `docs/timetables.md`.
 
   | Line | Timetable (official PTT) | Trips |
   |---|---|---|
-  | Western (Churchgate – Virar) | WR, w.e.f. 19.02.2026 | 1,320 trip rows (132 AC; AC-on-weekdays trains count twice) |
-  | Central main (CSMT – Kasara / Khopoli) | CR, Main line, Oct 2024 | 890 (incl. 66 AC) |
-  | Harbour (CSMT – Panvel / Goregaon; Panvel – Goregaon) | CR, 05.10.2024 | 612 |
-  | Trans-Harbour (Thane – Vashi / Nerul / Panvel) | CR, w.e.f. 13.01.2024 | 168 (Thane → Navi Mumbai complete; Panvel → Thane partial) |
+  | Western (Churchgate – Virar – Dahanu Road) | WR PTT 79 and Dahanu Road services, w.e.f. 01.09.2026 | 1,427 trip rows (147 AC; AC-on-weekdays trains count twice) |
+  | Central main (CSMT – Kasara / Khopoli) | CR Main line, w.e.f. 05.10.2024, with the AC services list w.e.f. 16.04.2025 | 904 trip rows (80 AC; 14 AC-on-weekdays trains count twice) |
+  | Harbour (CSMT – Panvel / Goregaon; Panvel – Goregaon) | CR revised PTT, w.e.f. 01.05.2026 | 612 (incl. 28 AC) |
+  | Trans-Harbour (Thane – Vashi / Nerul / Panvel) | CR, w.e.f. 13.01.2024 (both directions) | 262 |
   | Port (Nerul / Belapur – Uran) | CR, w.e.f. 15.12.2025 | 50 |
 
-- **Shapes:** 350 (one per stop pattern), routed on OpenStreetMap `railway=rail`; `shape_dist_traveled` in km.
-- **Stops:** 115 stations; `stop_id` = Indian Railways station code (e.g. `CSMT`, `DR`, `DDR`, `CCG`). Names, codes and line order from Wikipedia; coordinates from OpenStreetMap. See `data/station_conflicts.md`.
+- **Shapes:** 367 (one per stop pattern), routed on OpenStreetMap `railway=rail`; `shape_dist_traveled` in km.
+- **Stops:** 123 stations (now including Vaitarna – Dahanu Road); `stop_id` = Indian Railways station code (e.g. `CSMT`, `DR`, `DDR`, `CCG`). Names, codes and line order from Wikipedia; coordinates from OpenStreetMap. See `data/station_conflicts.md`.
 - **Fares v2** (method, calibration and uncertainty: `docs/fare_method.md`; tables from the main stations: `docs/fare_tables.md`; every pair: `data/fares/pair_fares.csv`):
   - `networks.txt` / `route_networks.txt`: `mumbai_suburban` (ordinary trains: second and first class) and `mumbai_suburban_ac` (AC routes: AC fares).
-  - `areas.txt` / `stop_areas.txt`: one area per station (`area_<code>`), 115 areas.
-  - `fare_leg_rules.txt`: **39,276 rules = 13,092 directed station pairs × 3 classes** (13,092 second, 13,092 first, 13,092 AC). Every pair of served stations except 18 directed pairs over 150 km (where the transcribed tariff ends).
+  - `areas.txt` / `stop_areas.txt`: one area per station (`area_<code>`), 123 areas.
+  - `fare_leg_rules.txt`: **44,082 rules = 14,694 directed station pairs × 3 classes** (14,694 second, 14,694 first, 14,694 AC). Every pair of served stations except 310 directed pairs over 150 km (where the transcribed tariff ends), e.g. Dahanu Road – Kasara.
   - `fare_leg_join_rules.txt`: consecutive legs on the same network are joined, so a journey with a change (e.g. Churchgate → Dadar → Thane) is priced as one through ticket.
-  - `fare_products.txt`: 57 single-journey products (class × amount) on two media, e.g. `sj_second_10`, `sj_first_85`, `sj_ac_emu_95`.
+  - `fare_products.txt`: 60 single-journey products (class × amount) on two media, e.g. `sj_second_10`, `sj_first_85`, `sj_ac_emu_95`.
   - `fare_media.txt`: `paper_ticket` (booking office / ATVM journey ticket) and `uts_app` (UTS mobile ticket), same price. `rider_categories.txt`: `adult`.
-  - **Uncertainty:** the tariff is official but the chargeable distance is estimated; 3,930 of 13,092 pairs are within 1 km of a slab edge where the fare could be one slab off (flagged in `pair_fares.csv`). The CIDCO surcharge amounts are reconstructed from press reports and old railway charts and fit the published 2026 Navi Mumbai fares, but no current official table was found.
-- **Validation:** MobilityData gtfs-validator 8.0.1, `--country_code in`: **0 errors**, 1 warning type: `stop_too_far_from_shape_using_user_distance` (132 stop times at `BVI`, `KYN`, `PNVL`, whose OSM station points lie 108–146 m from the outer tracks some trains use). Report: `release/validation/`.
+  - **Uncertainty:** the tariff is official but the chargeable distance is estimated; 4,430 of 14,694 pairs are within 1 km of a slab edge where the fare could be one slab off (flagged in `pair_fares.csv`). The CIDCO surcharge amounts are reconstructed from press reports and old railway charts and fit the published 2026 Navi Mumbai fares, but no current official table was found.
+- **Validation:** MobilityData gtfs-validator 8.0.1, `--country_code in`: **0 errors**, 1 warning type: `stop_too_far_from_shape_using_user_distance` (148 stop times at `BVI`, `KYN`, `PNVL`, `PLG`, whose OSM station points lie 108–146 m from the outer tracks some trains use). Report: `release/validation/`.
 
 ## How fares are sold (official rules)
 
@@ -53,16 +53,14 @@ Basic fares: Commercial Circular 24/2025 (Passenger Fare Table w.e.f. 26.12.2025
 
 ## Vasai Road–Roha line
 
-Stations (23, Wikipedia revision 1388029569) with OpenStreetMap coordinates are in `data/vasai_roha_stations.csv`, but the line is **not in the feed**: no official time table could be obtained (Central Railway's site refuses connections from the build host, the Wayback Machine was offline, and the Rush Hour copies do not include it; schedule sites such as RailMitra derive from NTES and are excluded). With no trips there are no shapes. Fares are also left out: these MEMU services are not confirmed to be sold at the suburban tariff (Panvel–Roha is outside it).
+Stations (23, Wikipedia revision 1388029569) with OpenStreetMap coordinates are in `data/vasai_roha_stations.csv`, but the line is **not in the feed**: neither Central nor Western Railway publishes a time table for the Vasai Road – Diva – Panvel – Roha MEMU/DEMU services on its website (checked through an Indian connection on 28.11.2026: CR *Time Table* pages for Mumbai Suburban, Pune Suburban and Trains at a Glance, the CR Mumbai division pages, and WR's *Suburban Time Table* page). Schedule sites and apps (NTES-derived, Moovit, RailMitra etc.) are excluded. With no trips there are no shapes; fares are also left out, as these services are not confirmed to be sold at the suburban tariff (Panvel–Roha is outside it). Route colour `B82880` is ready for it.
 
 ## Missing, and why
 
 | Missing | Why |
 |---|---|
-| Public holidays, day-to-day changes, blocks | The time tables give the standard pattern only; no `calendar_dates.txt`. Central Railway sheets print no day notes, so all CR trains are `DAILY` (Sunday CR services may differ). No realtime. |
-| Up-to-date Central Railway service, newer Western sheet | The newest CR Main line / Harbour sheets available are from Oct 2024, Trans-Harbour from Jan 2024 (Harbour AC locals introduced in 2026 are not in them). A Western Railway time table revised from 1 Sep 2026 is referred to elsewhere but could not be obtained. |
-| Panvel / Vashi → Thane (Trans-Harbour UP) | No UP Trans-Harbour sheet was available. Only the Panvel → Nerul part of those trains (printed in the Harbour UP sheet) is in the feed. |
-| Virar – Dahanu Road | Not printed in the Western sheets; Dahanu trains run to Virar in the feed. |
+| Public holidays, day-to-day changes, blocks | The time tables give the standard pattern only. CR's holiday list is applied only to the `AC#` trains (non-AC on holidays); Holi and Ramzan-Id 2027 are left out (dates not settled), and WR holidays are not modelled. Central Railway sheets print no day notes, so CR trains are otherwise `DAILY` (Sunday CR services may differ). No realtime. |
+| Up-to-date Central Railway Main line | The newest full Main line sheets on the CR site are still those of 05.10.2024 (AC services updated to 16.04.2025); Trans-Harbour is from 13.01.2024. The 15-car Main line sheet (15.08.2026) is a partial list and is only used as a check. |
 | Vasai Road – Roha | See above. |
 | Gavhan (`GAVN`), Chikhloli (`CHLI`) | No OSM station to locate them; Port line times at Gavhan are dropped. |
 | Ladies specials | Not open to all riders; left out (Sunday "general" runs kept). |
@@ -76,7 +74,7 @@ Stations (23, Wikipedia revision 1388029569) with OpenStreetMap coordinates are 
 pip install -r requirements.txt        # pdfplumber (timetable parsing only)
 python3 scripts/fetch_osm.py           # read-only Overpass downloads (committed; FORCE=1 to refetch)
 python3 scripts/build_stations.py
-python3 scripts/fetch_timetables.py    # official PTT PDFs, SHA-256 checked, into data/timetables/pdf/ (not committed)
+MSR_PROXY=http://<indian-exit-proxy> python3 scripts/fetch_timetables.py   # official PTT PDFs (CR/WR sites need an Indian connection), SHA-256 checked, into data/timetables/pdf/ (not committed)
 python3 scripts/parse_timetables.py    # -> data/timetables/parsed/*.json (committed)
 python3 scripts/build_trips.py         # -> data/timetables/{trips,stop_times,exceptions}.csv
 python3 scripts/build_shapes.py        # -> data/shapes/

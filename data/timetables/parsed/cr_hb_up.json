@@ -1,6 +1,6 @@
 {
 "source": "cr_hb_up",
-"file": "1728295133534-HB PTT 05102024-UP.pdf",
+"file": "1777550366723-UP HB REVISED PTT WEF 01.05.2026.pdf",
 "tables": [
 {
 "page": 0,
@@ -93,10 +93,10 @@
 },
 {
 "page": 0,
-"number": "98002",
+"number": "98252",
 "head": [
-"PL",
-"2"
+"BRPL",
+"4"
 ],
 "notes": [],
 "stops": [
@@ -106,99 +106,19 @@
 ],
 [
 "Khandeshwar",
-7
+8
 ],
 [
 "Mansarovar",
-10
+11
 ],
 [
 "Kharghar",
-13
+14
 ],
 [
 "Belapur CBD",
-17
-],
-[
-"Seawood Darave",
-21
-],
-[
-"Nerul",
-24
-],
-[
-"Juinagar",
-27
-],
-[
-"Sanpada",
-30
-],
-[
-"Vashi",
-32
-],
-[
-"Mankhurd",
-40
-],
-[
-"Govandi",
-43
-],
-[
-"Chembur",
-45
-],
-[
-"Tilaknagar",
-48
-],
-[
-"Kurla",
-51
-],
-[
-"Chunabhatti",
-54
-],
-[
-"GTB Nagar",
-57
-],
-[
-"Vadala Road",
-62
-],
-[
-"Sewri",
-65
-],
-[
-"Cotton Green",
-68
-],
-[
-"Reay Road",
-70
-],
-[
-"Dockyard Road",
-73
-],
-[
-"Sandhurst Road",
-75
-],
-[
-"Masjid",
-77
-],
-[
-"Mumbai CSMT",
-80
+18
 ]
 ]
 },
@@ -347,7 +267,7 @@
 235
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 239
 ],
 [
@@ -489,6 +409,7 @@
 "head": [
 "VVD",
 "2",
+"AC",
 "X"
 ],
 "notes": [],
@@ -535,6 +456,7 @@
 "page": 0,
 "number": "98504",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "V",
 "4"
 ],
@@ -610,7 +532,6 @@
 "page": 0,
 "number": "98304",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "BR",
 "4"
 ],
@@ -621,7 +542,7 @@
 253
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 257
 ],
 [
@@ -706,6 +627,7 @@
 "page": 0,
 "number": "98004",
 "head": [
+"CSMT",
 "PL",
 "4"
 ],
@@ -732,7 +654,7 @@
 258
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 262
 ],
 [
@@ -817,7 +739,6 @@
 "page": 0,
 "number": "98508",
 "head": [
-"CSMT",
 "V",
 "6"
 ],
@@ -903,7 +824,7 @@
 266
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 270
 ],
 [
@@ -1144,7 +1065,7 @@
 282
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 286
 ],
 [
@@ -1303,7 +1224,7 @@
 288
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 292
 ],
 [
@@ -1326,7 +1247,7 @@
 293
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 297
 ],
 [
@@ -1604,7 +1525,7 @@
 304
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 308
 ],
 [
@@ -1798,7 +1719,7 @@
 308
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 312
 ],
 [
@@ -1912,7 +1833,7 @@
 320
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 324
 ],
 [
@@ -2080,6 +2001,7 @@
 "page": 1,
 "number": "98518",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "V",
 "14"
 ],
@@ -2155,7 +2077,6 @@
 "page": 1,
 "number": "98012",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "12"
 ],
@@ -2182,7 +2103,7 @@
 332
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 336
 ],
 [
@@ -2267,6 +2188,7 @@
 "page": 1,
 "number": "99006",
 "head": [
+"CSMT",
 "TPL",
 "6"
 ],
@@ -2293,7 +2215,7 @@
 336
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 340
 ],
 [
@@ -2306,7 +2228,6 @@
 "page": 1,
 "number": "98808",
 "head": [
-"CSMT",
 "B",
 "8"
 ],
@@ -2372,7 +2293,7 @@
 340
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 344
 ],
 [
@@ -2483,7 +2404,7 @@
 346
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 350
 ],
 [
@@ -2663,7 +2584,7 @@
 350
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 354
 ],
 [
@@ -2746,7 +2667,7 @@
 355
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 359
 ],
 [
@@ -2858,7 +2779,7 @@
 359
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 363
 ],
 [
@@ -2869,76 +2790,96 @@
 },
 {
 "page": 1,
-"number": "98520",
+"number": "98314",
 "head": [
-"V",
-"16"
+"BR",
+"12"
 ],
 "notes": [],
 "stops": [
 [
-"Vashi",
+"Belapur CBD",
+362
+],
+[
+"Seawood Darave Karave",
+366
+],
+[
+"Nerul",
+370
+],
+[
+"Juinagar",
+373
+],
+[
+"Sanpada",
 376
 ],
 [
+"Vashi",
+378
+],
+[
 "Mankhurd",
-384
+385
 ],
 [
 "Govandi",
-387
+388
 ],
 [
 "Chembur",
-389
+390
 ],
 [
 "Tilaknagar",
-392
+393
 ],
 [
 "Kurla",
-395
+396
 ],
 [
 "Chunabhatti",
-398
+399
 ],
 [
 "GTB Nagar",
-401
+402
 ],
 [
 "Vadala Road",
-407
+408
 ],
 [
 "Sewri",
-410
+411
 ],
 [
 "Cotton Green",
-413
+414
 ],
 [
 "Reay Road",
-415
+416
 ],
 [
 "Dockyard Road",
-418
+419
 ],
 [
 "Sandhurst Road",
-420
+421
 ],
 [
 "Masjid",
-422
+423
 ],
 [
 "Mumbai CSMT",
-425
+426
 ]
 ]
 },
@@ -3035,33 +2976,14 @@
 "trains": [
 {
 "page": 2,
-"number": "98314",
+"number": "98520",
 "head": [
-"BR",
-"12"
+"V",
+"16",
+"AC"
 ],
 "notes": [],
 "stops": [
-[
-"Belapur CBD",
-368
-],
-[
-"Seawood Darave",
-372
-],
-[
-"Nerul",
-375
-],
-[
-"Juinagar",
-378
-],
-[
-"Sanpada",
-381
-],
 [
 "Vashi",
 383
@@ -3213,7 +3135,7 @@
 372
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 376
 ],
 [
@@ -3296,7 +3218,7 @@
 377
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 381
 ],
 [
@@ -3391,7 +3313,7 @@
 382
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 386
 ],
 [
@@ -3585,7 +3507,7 @@
 388
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 392
 ],
 [
@@ -3598,8 +3520,10 @@
 "page": 2,
 "number": "98020",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "20",
+"AC",
 "X"
 ],
 "notes": [],
@@ -3625,7 +3549,7 @@
 392
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 396
 ],
 [
@@ -3710,7 +3634,6 @@
 "page": 2,
 "number": "98812",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "B",
 "12"
 ],
@@ -3766,6 +3689,7 @@
 "page": 2,
 "number": "98522",
 "head": [
+"CSMT",
 "VVD",
 "6",
 "X"
@@ -3814,7 +3738,6 @@
 "page": 2,
 "number": "98022",
 "head": [
-"CSMT",
 "PL",
 "2"
 ],
@@ -3841,7 +3764,7 @@
 404
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 408
 ],
 [
@@ -4110,7 +4033,7 @@
 412
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 416
 ],
 [
@@ -4204,7 +4127,7 @@
 416
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 420
 ],
 [
@@ -4287,7 +4210,7 @@
 420
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 424
 ],
 [
@@ -4383,7 +4306,7 @@
 424
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 428
 ],
 [
@@ -4585,7 +4508,7 @@
 428
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 432
 ],
 [
@@ -4668,7 +4591,7 @@
 432
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 436
 ],
 [
@@ -4779,7 +4702,7 @@
 436
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 440
 ],
 [
@@ -4932,7 +4855,7 @@
 440
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 444
 ],
 [
@@ -5044,7 +4967,7 @@
 444
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 448
 ],
 [
@@ -5101,6 +5024,7 @@
 "page": 3,
 "number": "98816",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "B",
 "16"
 ],
@@ -5156,7 +5080,6 @@
 "page": 3,
 "number": "98032",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "28"
 ],
@@ -5183,7 +5106,7 @@
 449
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 453
 ],
 [
@@ -5268,6 +5191,7 @@
 "page": 3,
 "number": "98528",
 "head": [
+"CSMT",
 "V",
 "2"
 ],
@@ -5343,7 +5267,6 @@
 "page": 3,
 "number": "99016",
 "head": [
-"CSMT",
 "TPL",
 "16"
 ],
@@ -5370,7 +5293,7 @@
 453
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 457
 ],
 [
@@ -5410,7 +5333,7 @@
 457
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 461
 ],
 [
@@ -5647,7 +5570,7 @@
 466
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 470
 ],
 [
@@ -5742,7 +5665,7 @@
 470
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 474
 ],
 [
@@ -5853,7 +5776,7 @@
 474
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 478
 ],
 [
@@ -5991,7 +5914,7 @@
 478
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 482
 ],
 [
@@ -6113,7 +6036,7 @@
 482
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 486
 ],
 [
@@ -6208,7 +6131,7 @@
 486
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 490
 ],
 [
@@ -6402,7 +6325,7 @@
 490
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 494
 ],
 [
@@ -6487,7 +6410,7 @@
 494
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 498
 ],
 [
@@ -6598,7 +6521,7 @@
 499
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 503
 ],
 [
@@ -6611,6 +6534,7 @@
 "page": 4,
 "number": "98532",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "V",
 "26"
 ],
@@ -6686,7 +6610,6 @@
 "page": 4,
 "number": "98820",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "B",
 "20"
 ],
@@ -6742,6 +6665,7 @@
 "page": 4,
 "number": "98044",
 "head": [
+"CSMT",
 "PL",
 "36"
 ],
@@ -6768,7 +6692,7 @@
 504
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 508
 ],
 [
@@ -6853,7 +6777,6 @@
 "page": 4,
 "number": "98604",
 "head": [
-"CSMT",
 "M",
 "4",
 "X"
@@ -6952,7 +6875,7 @@
 510
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 514
 ],
 [
@@ -7048,7 +6971,7 @@
 514
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 518
 ],
 [
@@ -7214,7 +7137,7 @@
 521
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 525
 ],
 [
@@ -7456,7 +7379,7 @@
 529
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 533
 ],
 [
@@ -7575,7 +7498,7 @@
 533
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 537
 ],
 [
@@ -7764,7 +7687,8 @@
 "number": "98052",
 "head": [
 "PL",
-"42"
+"42",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -7789,7 +7713,7 @@
 540
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 544
 ],
 [
@@ -7984,7 +7908,7 @@
 544
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 548
 ],
 [
@@ -8051,7 +7975,7 @@
 547
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 551
 ],
 [
@@ -8136,6 +8060,7 @@
 "page": 5,
 "number": "98056",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "4"
 ],
@@ -8162,7 +8087,7 @@
 551
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 555
 ],
 [
@@ -8247,7 +8172,6 @@
 "page": 5,
 "number": "99024",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "TPL",
 "24",
 "$"
@@ -8275,7 +8199,7 @@
 556
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 560
 ],
 [
@@ -8288,6 +8212,7 @@
 "page": 5,
 "number": "98826",
 "head": [
+"CSMT",
 "B",
 "26"
 ],
@@ -8343,7 +8268,6 @@
 "page": 5,
 "number": "98330",
 "head": [
-"CSMT",
 "BR",
 "28",
 "X"
@@ -8355,7 +8279,7 @@
 560
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 564
 ],
 [
@@ -8496,7 +8420,8 @@
 "number": "98058",
 "head": [
 "PL",
-"46"
+"46",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -8521,7 +8446,7 @@
 564
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 568
 ],
 [
@@ -8707,7 +8632,7 @@
 572
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 576
 ],
 [
@@ -8885,7 +8810,7 @@
 579
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 583
 ],
 [
@@ -8996,7 +8921,7 @@
 583
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 587
 ],
 [
@@ -9108,7 +9033,7 @@
 587
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 591
 ],
 [
@@ -9329,7 +9254,7 @@
 595
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 599
 ],
 [
@@ -9524,7 +9449,7 @@
 599
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 603
 ],
 [
@@ -9683,7 +9608,7 @@
 603
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 607
 ],
 [
@@ -9696,6 +9621,7 @@
 "page": 6,
 "number": "98070",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "54"
 ],
@@ -9722,7 +9648,7 @@
 608
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 612
 ],
 [
@@ -9807,7 +9733,6 @@
 "page": 6,
 "number": "98830",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "B",
 "30"
 ],
@@ -9863,6 +9788,7 @@
 "page": 6,
 "number": "98334",
 "head": [
+"CSMT",
 "BR",
 "32"
 ],
@@ -9873,7 +9799,7 @@
 616
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 620
 ],
 [
@@ -9958,7 +9884,6 @@
 "page": 6,
 "number": "98072",
 "head": [
-"CSMT",
 "PL",
 "56"
 ],
@@ -9985,7 +9910,7 @@
 620
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 624
 ],
 [
@@ -10096,7 +10021,7 @@
 627
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 631
 ],
 [
@@ -10218,7 +10143,7 @@
 632
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 636
 ],
 [
@@ -10329,7 +10254,7 @@
 636
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 640
 ],
 [
@@ -10396,7 +10321,7 @@
 640
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 644
 ],
 [
@@ -10562,7 +10487,7 @@
 648
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 652
 ],
 [
@@ -10673,7 +10598,7 @@
 652
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 656
 ],
 [
@@ -10764,7 +10689,7 @@
 656
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 660
 ],
 [
@@ -10871,7 +10796,7 @@
 659
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 664
 ],
 [
@@ -10982,7 +10907,7 @@
 664
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 668
 ],
 [
@@ -11133,7 +11058,7 @@
 673
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 677
 ],
 [
@@ -11244,7 +11169,7 @@
 677
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 681
 ],
 [
@@ -11257,6 +11182,7 @@
 "page": 7,
 "number": "98736",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "GN",
 "36"
 ],
@@ -11340,7 +11266,6 @@
 "page": 7,
 "number": "98082",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "64"
 ],
@@ -11367,7 +11292,7 @@
 681
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 685
 ],
 [
@@ -11452,6 +11377,7 @@
 "page": 7,
 "number": "91392",
 "head": [
+"CSMT",
 "WGN",
 "2",
 "X"
@@ -11536,7 +11462,6 @@
 "page": 7,
 "number": "98084",
 "head": [
-"CSMT",
 "PLVD",
 "20",
 "X"
@@ -11564,7 +11489,7 @@
 685
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 689
 ],
 [
@@ -11647,7 +11572,7 @@
 691
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 695
 ],
 [
@@ -11742,7 +11667,7 @@
 699
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 703
 ],
 [
@@ -11853,7 +11778,7 @@
 703
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 707
 ],
 [
@@ -11991,7 +11916,7 @@
 707
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 711
 ],
 [
@@ -12170,7 +12095,7 @@
 714
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 718
 ],
 [
@@ -12256,7 +12181,8 @@
 "number": "98092",
 "head": [
 "PL",
-"70"
+"70",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -12281,7 +12207,7 @@
 718
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 722
 ],
 [
@@ -12455,7 +12381,7 @@
 727
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 731
 ],
 [
@@ -12605,7 +12531,7 @@
 731
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 735
 ],
 [
@@ -12774,7 +12700,8 @@
 "number": "98096",
 "head": [
 "PLVD",
-"24"
+"24",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -12799,7 +12726,7 @@
 738
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 742
 ],
 [
@@ -12882,7 +12809,7 @@
 742
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 746
 ],
 [
@@ -12967,6 +12894,7 @@
 "page": 8,
 "number": "98840",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "B",
 "40"
 ],
@@ -13022,7 +12950,6 @@
 "page": 8,
 "number": "98348",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "BR",
 "46"
 ],
@@ -13033,7 +12960,7 @@
 749
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 753
 ],
 [
@@ -13118,6 +13045,7 @@
 "page": 8,
 "number": "99034",
 "head": [
+"CSMT",
 "TPL",
 "34"
 ],
@@ -13144,7 +13072,7 @@
 754
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 758
 ],
 [
@@ -13157,7 +13085,6 @@
 "page": 8,
 "number": "98100",
 "head": [
-"CSMT",
 "PL",
 "76"
 ],
@@ -13184,7 +13111,7 @@
 759
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 763
 ],
 [
@@ -13362,7 +13289,7 @@
 768
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 772
 ],
 [
@@ -13528,7 +13455,7 @@
 776
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 780
 ],
 [
@@ -13639,7 +13566,7 @@
 784
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 788
 ],
 [
@@ -13805,7 +13732,7 @@
 791
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 795
 ],
 [
@@ -13979,7 +13906,7 @@
 799
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 803
 ],
 [
@@ -14018,7 +13945,7 @@
 804
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 808
 ],
 [
@@ -14213,7 +14140,7 @@
 814
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 818
 ],
 [
@@ -14325,7 +14252,7 @@
 818
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 822
 ],
 [
@@ -14420,7 +14347,7 @@
 821
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 826
 ],
 [
@@ -14532,6 +14459,7 @@
 "page": 9,
 "number": "98114",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "8",
 "X"
@@ -14559,7 +14487,7 @@
 828
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 832
 ],
 [
@@ -14644,7 +14572,6 @@
 "page": 9,
 "number": "98116",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "90"
 ],
@@ -14671,7 +14598,7 @@
 832
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 836
 ],
 [
@@ -14756,6 +14683,7 @@
 "page": 9,
 "number": "98746",
 "head": [
+"CSMT",
 "GN",
 "46"
 ],
@@ -14839,7 +14767,6 @@
 "page": 9,
 "number": "98118",
 "head": [
-"CSMT",
 "PL",
 "92",
 "X"
@@ -14867,7 +14794,7 @@
 840
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 844
 ],
 [
@@ -14962,7 +14889,7 @@
 844
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 848
 ],
 [
@@ -15128,7 +15055,7 @@
 852
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 856
 ],
 [
@@ -15239,7 +15166,7 @@
 856
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 860
 ],
 [
@@ -15353,7 +15280,7 @@
 860
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 864
 ],
 [
@@ -15464,7 +15391,7 @@
 864
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 868
 ],
 [
@@ -15613,7 +15540,8 @@
 "number": "98356",
 "head": [
 "BR",
-"52"
+"52",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -15622,7 +15550,7 @@
 868
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 872
 ],
 [
@@ -15788,7 +15716,7 @@
 875
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 879
 ],
 [
@@ -15899,7 +15827,7 @@
 879
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 883
 ],
 [
@@ -15913,7 +15841,8 @@
 "number": "98128",
 "head": [
 "PL",
-"100"
+"100",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -15938,7 +15867,7 @@
 886
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 890
 ],
 [
@@ -16132,7 +16061,7 @@
 890
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 894
 ],
 [
@@ -16189,6 +16118,7 @@
 "page": 10,
 "number": "98132",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "102"
 ],
@@ -16215,7 +16145,7 @@
 896
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 900
 ],
 [
@@ -16300,7 +16230,6 @@
 "page": 10,
 "number": "98134",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "104"
 ],
@@ -16327,7 +16256,7 @@
 900
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 904
 ],
 [
@@ -16412,6 +16341,7 @@
 "page": 10,
 "number": "98544",
 "head": [
+"CSMT",
 "V",
 "38",
 "X"
@@ -16488,7 +16418,6 @@
 "page": 10,
 "number": "98852",
 "head": [
-"CSMT",
 "B",
 "52"
 ],
@@ -16571,7 +16500,7 @@
 911
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 915
 ],
 [
@@ -16682,7 +16611,7 @@
 915
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 919
 ],
 [
@@ -16765,7 +16694,7 @@
 919
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 923
 ],
 [
@@ -16880,7 +16809,7 @@
 923
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 927
 ],
 [
@@ -17074,7 +17003,7 @@
 931
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 935
 ],
 [
@@ -17185,7 +17114,7 @@
 935
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 939
 ],
 [
@@ -17407,7 +17336,7 @@
 943
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 947
 ],
 [
@@ -17502,7 +17431,7 @@
 947
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 951
 ],
 [
@@ -17613,7 +17542,7 @@
 951
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 955
 ],
 [
@@ -17784,6 +17713,7 @@
 "page": 11,
 "number": "98148",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "116"
 ],
@@ -17810,7 +17740,7 @@
 960
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 964
 ],
 [
@@ -17895,7 +17825,6 @@
 "page": 11,
 "number": "98150",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "118"
 ],
@@ -17922,7 +17851,7 @@
 964
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 968
 ],
 [
@@ -18007,6 +17936,7 @@
 "page": 11,
 "number": "98552",
 "head": [
+"CSMT",
 "VVD",
 "10",
 "X"
@@ -18055,7 +17985,6 @@
 "page": 11,
 "number": "98856",
 "head": [
-"CSMT",
 "B",
 "56",
 "X"
@@ -18138,7 +18067,7 @@
 968
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 972
 ],
 [
@@ -18162,7 +18091,7 @@
 972
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 976
 ],
 [
@@ -18274,7 +18203,7 @@
 976
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 980
 ],
 [
@@ -18515,7 +18444,7 @@
 985
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 989
 ],
 [
@@ -18627,7 +18556,7 @@
 989
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 993
 ],
 [
@@ -18733,7 +18662,7 @@
 993
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 997
 ],
 [
@@ -18845,7 +18774,7 @@
 997
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1001
 ],
 [
@@ -18986,7 +18915,8 @@
 "number": "98558",
 "head": [
 "VVD",
-"14"
+"14",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -19058,7 +18988,7 @@
 1001
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1005
 ],
 [
@@ -19097,7 +19027,7 @@
 1005
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1009
 ],
 [
@@ -19265,6 +19195,7 @@
 "page": 12,
 "number": "98909",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PLGN",
 "9"
 ],
@@ -19291,7 +19222,7 @@
 1009
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1013
 ],
 [
@@ -19348,7 +19279,6 @@
 "page": 12,
 "number": "98160",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "128"
 ],
@@ -19375,7 +19305,7 @@
 1013
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1017
 ],
 [
@@ -19460,6 +19390,7 @@
 "page": 12,
 "number": "98560",
 "head": [
+"CSMT",
 "V",
 "46",
 "X"
@@ -19536,7 +19467,6 @@
 "page": 12,
 "number": "98860",
 "head": [
-"CSMT",
 "B",
 "60"
 ],
@@ -19618,7 +19548,7 @@
 1020
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1024
 ],
 [
@@ -19685,7 +19615,7 @@
 1024
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1028
 ],
 [
@@ -19796,7 +19726,7 @@
 1028
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1032
 ],
 [
@@ -19982,7 +19912,7 @@
 1036
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1040
 ],
 [
@@ -20123,7 +20053,8 @@
 "number": "98166",
 "head": [
 "PL",
-"132"
+"132",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -20148,7 +20079,7 @@
 1042
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1046
 ],
 [
@@ -20259,7 +20190,7 @@
 1047
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1051
 ],
 [
@@ -20381,7 +20312,7 @@
 1052
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1056
 ],
 [
@@ -20519,7 +20450,7 @@
 1056
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1060
 ],
 [
@@ -20615,7 +20546,7 @@
 1060
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1064
 ],
 [
@@ -20809,7 +20740,7 @@
 1064
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1068
 ],
 [
@@ -20866,6 +20797,7 @@
 "page": 13,
 "number": "98172",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "136"
 ],
@@ -20892,7 +20824,7 @@
 1068
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1072
 ],
 [
@@ -20977,7 +20909,6 @@
 "page": 13,
 "number": "99054",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "TPL",
 "54",
 "$"
@@ -21005,7 +20936,7 @@
 1072
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1076
 ],
 [
@@ -21018,6 +20949,7 @@
 "page": 13,
 "number": "98566",
 "head": [
+"CSMT",
 "V",
 "52",
 "X"
@@ -21094,7 +21026,6 @@
 "page": 13,
 "number": "98368",
 "head": [
-"CSMT",
 "BR",
 "64"
 ],
@@ -21105,7 +21036,7 @@
 1076
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1080
 ],
 [
@@ -21272,7 +21203,7 @@
 1081
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1085
 ],
 [
@@ -21355,7 +21286,7 @@
 1085
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1089
 ],
 [
@@ -21625,7 +21556,7 @@
 1092
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1096
 ],
 [
@@ -21648,7 +21579,7 @@
 1096
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1100
 ],
 [
@@ -21822,7 +21753,7 @@
 1101
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1105
 ],
 [
@@ -21989,7 +21920,7 @@
 1109
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1113
 ],
 [
@@ -22184,7 +22115,7 @@
 1113
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1117
 ],
 [
@@ -22268,7 +22199,7 @@
 1117
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1121
 ],
 [
@@ -22356,6 +22287,7 @@
 "page": 14,
 "number": "98372",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "BR",
 "68",
 "X"
@@ -22367,7 +22299,7 @@
 1124
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1128
 ],
 [
@@ -22452,7 +22384,6 @@
 "page": 14,
 "number": "98868",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "B",
 "68"
 ],
@@ -22508,6 +22439,7 @@
 "page": 14,
 "number": "98915",
 "head": [
+"CSMT",
 "PLGN",
 "15"
 ],
@@ -22534,7 +22466,7 @@
 1128
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1132
 ],
 [
@@ -22591,9 +22523,9 @@
 "page": 14,
 "number": "98184",
 "head": [
-"CSMT",
 "PL",
-"144"
+"144",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -22618,7 +22550,7 @@
 1132
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1136
 ],
 [
@@ -22784,7 +22716,7 @@
 1136
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1140
 ],
 [
@@ -22970,7 +22902,7 @@
 1144
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1148
 ],
 [
@@ -23136,7 +23068,7 @@
 1152
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1156
 ],
 [
@@ -23330,7 +23262,7 @@
 1156
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1160
 ],
 [
@@ -23362,7 +23294,7 @@
 1160
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1164
 ],
 [
@@ -23445,7 +23377,7 @@
 1164
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1168
 ],
 [
@@ -23556,7 +23488,7 @@
 1168
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1172
 ],
 [
@@ -23650,7 +23582,7 @@
 1172
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1176
 ],
 [
@@ -23873,6 +23805,7 @@
 "page": 15,
 "number": "98196",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "154"
 ],
@@ -23899,7 +23832,7 @@
 1179
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1183
 ],
 [
@@ -23984,7 +23917,6 @@
 "page": 15,
 "number": "98772",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "GN",
 "72"
 ],
@@ -24068,6 +24000,7 @@
 "page": 15,
 "number": "99064",
 "head": [
+"CSMT",
 "TPL",
 "64"
 ],
@@ -24094,7 +24027,7 @@
 1186
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1190
 ],
 [
@@ -24107,7 +24040,6 @@
 "page": 15,
 "number": "98917",
 "head": [
-"CSMT",
 "PLGN",
 "17"
 ],
@@ -24134,7 +24066,7 @@
 1190
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1194
 ],
 [
@@ -24293,7 +24225,7 @@
 1198
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1202
 ],
 [
@@ -24444,7 +24376,7 @@
 1202
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1206
 ],
 [
@@ -24527,7 +24459,7 @@
 1206
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1210
 ],
 [
@@ -24693,7 +24625,7 @@
 1210
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1214
 ],
 [
@@ -24872,7 +24804,7 @@
 1218
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1222
 ],
 [
@@ -25013,7 +24945,8 @@
 "number": "98204",
 "head": [
 "PL",
-"162"
+"162",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -25038,7 +24971,7 @@
 1222
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1226
 ],
 [
@@ -25189,7 +25122,7 @@
 1230
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1234
 ],
 [
@@ -25376,7 +25309,7 @@
 1234
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1238
 ],
 [
@@ -25389,6 +25322,7 @@
 "page": 16,
 "number": "98206",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "164"
 ],
@@ -25415,7 +25349,7 @@
 1238
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1242
 ],
 [
@@ -25500,7 +25434,6 @@
 "page": 16,
 "number": "98776",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "GN",
 "76"
 ],
@@ -25584,6 +25517,7 @@
 "page": 16,
 "number": "98208",
 "head": [
+"CSMT",
 "PLVD",
 "4",
 "X"
@@ -25611,7 +25545,7 @@
 1242
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1246
 ],
 [
@@ -25668,7 +25602,6 @@
 "page": 16,
 "number": "98210",
 "head": [
-"CSMT",
 "PL",
 "166"
 ],
@@ -25695,7 +25628,7 @@
 1246
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1250
 ],
 [
@@ -25806,7 +25739,7 @@
 1250
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1254
 ],
 [
@@ -25901,7 +25834,7 @@
 1254
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1258
 ],
 [
@@ -26067,7 +26000,7 @@
 1262
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1266
 ],
 [
@@ -26179,7 +26112,7 @@
 1266
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1270
 ],
 [
@@ -26301,7 +26234,7 @@
 1272
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1276
 ],
 [
@@ -26397,7 +26330,7 @@
 1276
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1280
 ],
 [
@@ -26571,7 +26504,7 @@
 1280
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1284
 ],
 [
@@ -26737,7 +26670,7 @@
 1290
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1294
 ],
 [
@@ -26931,7 +26864,7 @@
 1295
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1299
 ],
 [
@@ -26970,7 +26903,7 @@
 1301
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1305
 ],
 [
@@ -27055,6 +26988,7 @@
 "page": 17,
 "number": "98224",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "PL",
 "180",
 "X"
@@ -27082,7 +27016,7 @@
 1305
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1309
 ],
 [
@@ -27167,7 +27101,6 @@
 "page": 17,
 "number": "98880",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "B",
 "80"
 ],
@@ -27223,6 +27156,7 @@
 "page": 17,
 "number": "98226",
 "head": [
+"CSMT",
 "PL",
 "182"
 ],
@@ -27249,7 +27183,7 @@
 1314
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1318
 ],
 [
@@ -27334,7 +27268,6 @@
 "page": 17,
 "number": "98782",
 "head": [
-"CSMT",
 "GN",
 "82"
 ],
@@ -27444,7 +27377,7 @@
 1327
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1331
 ],
 [
@@ -27611,7 +27544,7 @@
 1342
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1346
 ],
 [
@@ -27722,7 +27655,7 @@
 1350
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1354
 ],
 [
@@ -27844,7 +27777,7 @@
 1354
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1358
 ],
 [
@@ -27955,7 +27888,7 @@
 1358
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1362
 ],
 [
@@ -28129,7 +28062,7 @@
 1370
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1374
 ],
 [
@@ -28323,7 +28256,7 @@
 1381
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1385
 ],
 [
@@ -28435,7 +28368,7 @@
 1385
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1389
 ],
 [
@@ -28460,6 +28393,7 @@
 "page": 18,
 "number": "98886",
 "head": [
+"PANVEL-GOREGAON-MUMBAI",
 "B",
 "86"
 ],
@@ -28515,9 +28449,9 @@
 "page": 18,
 "number": "98242",
 "head": [
-"PANVEL-GOREGAON-MUMBAI",
 "PL",
-"196"
+"196",
+"AC"
 ],
 "notes": [],
 "stops": [
@@ -28542,7 +28476,7 @@
 1393
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1397
 ],
 [
@@ -28627,6 +28561,7 @@
 "page": 18,
 "number": "98788",
 "head": [
+"CSMT",
 "GN",
 "8"
 ],
@@ -28710,7 +28645,6 @@
 "page": 18,
 "number": "98244",
 "head": [
-"CSMT",
 "PL",
 "198"
 ],
@@ -28737,7 +28671,7 @@
 1408
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1412
 ],
 [
@@ -28848,7 +28782,7 @@
 1413
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1417
 ],
 [
@@ -28918,7 +28852,7 @@
 1427
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1431
 ],
 [
@@ -28969,7 +28903,7 @@
 1431
 ],
 [
-"Seawood Darave",
+"Seawood Darave Karave",
 1435
 ],
 [
@@ -29024,16 +28958,16 @@
 },
 {
 "page": 18,
-"number": "98252",
+"number": "98002",
 "head": [
-"BRPL",
-"4"
+"PL",
+"2"
 ],
 "notes": [],
 "stops": [
 [
 "Panvel",
-1428
+1429
 ],
 [
 "Khandeshwar",
@@ -29050,6 +28984,86 @@
 [
 "Belapur CBD",
 1443
+],
+[
+"Seawood Darave Karave",
+1447
+],
+[
+"Nerul",
+1450
+],
+[
+"Juinagar",
+1453
+],
+[
+"Sanpada",
+1456
+],
+[
+"Vashi",
+1458
+],
+[
+"Mankhurd",
+1466
+],
+[
+"Govandi",
+1469
+],
+[
+"Chembur",
+1471
+],
+[
+"Tilaknagar",
+1474
+],
+[
+"Kurla",
+1477
+],
+[
+"Chunabhatti",
+1480
+],
+[
+"GTB Nagar",
+1483
+],
+[
+"Vadala Road",
+1488
+],
+[
+"Sewri",
+1491
+],
+[
+"Cotton Green",
+1494
+],
+[
+"Reay Road",
+1496
+],
+[
+"Dockyard Road",
+1499
+],
+[
+"Sandhurst Road",
+1501
+],
+[
+"Masjid",
+1503
+],
+[
+"Mumbai CSMT",
+1506
 ]
 ]
 }

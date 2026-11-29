@@ -1,70 +1,147 @@
 source,train,action,reason
-wr_dn,93001,dropped,fewer than two usable stops
-wr_dn,93003,dropped,fewer than two usable stops
-wr_dn,93013,dropped,fewer than two usable stops
-wr_dn,93021,dropped,fewer than two usable stops
-wr_dn,93023,dropped,fewer than two usable stops
-wr_dn,93025,dropped,fewer than two usable stops
-wr_dn,93027,dropped,fewer than two usable stops
-wr_dn,93029,dropped,fewer than two usable stops
-wr_dn,93033,dropped,fewer than two usable stops
-wr_dn,90737,dropped,ladies special
-wr_dn,93037,dropped,fewer than two usable stops
-wr_dn,93039,dropped,fewer than two usable stops
-wr_up,93006,dropped,fewer than two usable stops
-wr_up,90280,stop dropped,time at MIRA (566 min) out of order with neighbours
-wr_up,93012,dropped,fewer than two usable stops
-wr_up,93014,dropped,fewer than two usable stops
-wr_up,93016,dropped,fewer than two usable stops
-wr_up,93018,dropped,fewer than two usable stops
-wr_up,93020,dropped,fewer than two usable stops
-wr_up,93024,dropped,fewer than two usable stops
-wr_up,93030,dropped,fewer than two usable stops
-wr_up,93032,dropped,fewer than two usable stops
-wr_up,93040,dropped,fewer than two usable stops
-wr_up,93042,dropped,fewer than two usable stops
+wr_drd,93001,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93201,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93005,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93007,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_dn,94019,made AC,in the AC services list
+wr_drd,93009,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93011,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93013,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93015,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93017,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93203,extended,11 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93021,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93023,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93025,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_dn,94071,made AC,in the AC services list
+wr_drd,93205,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_dn,94077,made AC,in the AC services list
+wr_drd,93029,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93031,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93033,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93035,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_dn,90777,dropped,ladies special
+wr_drd,93037,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93207,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93041,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_up,94012,made AC,in the AC services list
+wr_drd,93002,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93004,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_up,90200,dropped,ladies special
+wr_drd,93006,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93202,extended,11 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_up,94036,made AC,in the AC services list
+wr_up,90282,dropped,ladies special
+wr_drd,93010,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93012,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93014,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93016,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93018,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93020,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93022,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93204,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93026,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93028,extended,9 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93030,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93206,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93034,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93036,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93038,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93040,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+wr_drd,93208,extended,8 Virar-Dahanu Road stops from the Dahanu Road sheet
+cr_ml_dn,97013,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_dn,95209,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_dn,97359,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_dn,97369,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_dn,97383,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
 cr_ml_dn,97143,dropped,ladies special
+cr_ml_dn,97403,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_dn,96221,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_up,97026,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
 cr_ml_up,97032,dropped,ladies special
-cr_hb_dn,99003,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99005,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99007,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99009,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99011,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99013,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99015,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99017,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99019,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99021,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99023,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99025,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99027,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99029,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99031,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99033,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99035,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99037,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99039,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99041,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99043,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99045,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99047,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99049,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_ml_up,95210,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_up,97366,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_up,97378,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_up,97402,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_up,97424,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_ml_up,96228,made AC,"in the AC services list as AC# (AC Mon-Fri, non-AC Sat/Sun/holidays)"
+cr_hb_dn,99003,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99005,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99007,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99009,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99011,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99013,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99015,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99017,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99019,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99021,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99023,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99025,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99027,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99029,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99031,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99033,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99035,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99037,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99039,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99041,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99043,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99045,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99047,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99049,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
 cr_hb_dn,98193,dropped,ladies special
-cr_hb_dn,99051,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99053,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99055,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99057,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99059,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99061,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99051,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99053,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99055,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99057,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99059,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99061,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
 cr_hb_dn,91491,truncated,GMN->TKNG not on one line; trip cut after GMN
-cr_hb_dn,99063,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99065,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99067,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99069,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99071,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99073,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
-cr_hb_dn,99001,dropped,Trans-Harbour train repeated in Harbour DN sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99063,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99065,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99067,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99069,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99071,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99073,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_dn,99001,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99002,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99004,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99006,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99008,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99010,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99012,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99014,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99016,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99018,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99020,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99022,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
 cr_hb_up,98046,dropped,ladies special
+cr_hb_up,99024,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99026,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99028,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99030,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99032,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99034,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99036,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99038,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99040,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99042,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99044,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99046,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99048,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99050,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99052,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99054,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99056,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99058,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99060,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99062,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99064,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99066,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99068,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99070,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99072,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
+cr_hb_up,99074,dropped,Trans-Harbour train repeated in Harbour sheet (taken from Trans-Harbour PTT)
 cr_port,99701,stop dropped,GAVN has no coordinates
 cr_port,99601,stop dropped,GAVN has no coordinates
 cr_port,99703,stop dropped,GAVN has no coordinates

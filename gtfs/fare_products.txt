@@ -65,6 +65,8 @@ sj_first_165,First class single journey ₹165,adult,paper_ticket,165.00,INR
 sj_first_165,First class single journey ₹165,adult,uts_app,165.00,INR
 sj_first_170,First class single journey ₹170,adult,paper_ticket,170.00,INR
 sj_first_170,First class single journey ₹170,adult,uts_app,170.00,INR
+sj_first_175,First class single journey ₹175,adult,paper_ticket,175.00,INR
+sj_first_175,First class single journey ₹175,adult,uts_app,175.00,INR
 sj_ac_emu_35,AC local single journey ₹35,adult,paper_ticket,35.00,INR
 sj_ac_emu_35,AC local single journey ₹35,adult,uts_app,35.00,INR
 sj_ac_emu_40,AC local single journey ₹40,adult,paper_ticket,40.00,INR
@@ -99,6 +101,8 @@ sj_ac_emu_140,AC local single journey ₹140,adult,paper_ticket,140.00,INR
 sj_ac_emu_140,AC local single journey ₹140,adult,uts_app,140.00,INR
 sj_ac_emu_145,AC local single journey ₹145,adult,paper_ticket,145.00,INR
 sj_ac_emu_145,AC local single journey ₹145,adult,uts_app,145.00,INR
+sj_ac_emu_150,AC local single journey ₹150,adult,paper_ticket,150.00,INR
+sj_ac_emu_150,AC local single journey ₹150,adult,uts_app,150.00,INR
 sj_ac_emu_155,AC local single journey ₹155,adult,paper_ticket,155.00,INR
 sj_ac_emu_155,AC local single journey ₹155,adult,uts_app,155.00,INR
 sj_ac_emu_160,AC local single journey ₹160,adult,paper_ticket,160.00,INR
@@ -113,3 +117,5 @@ sj_ac_emu_180,AC local single journey ₹180,adult,paper_ticket,180.00,INR
 sj_ac_emu_180,AC local single journey ₹180,adult,uts_app,180.00,INR
 sj_ac_emu_185,AC local single journey ₹185,adult,paper_ticket,185.00,INR
 sj_ac_emu_185,AC local single journey ₹185,adult,uts_app,185.00,INR
+sj_ac_emu_195,AC local single journey ₹195,adult,paper_ticket,195.00,INR
+sj_ac_emu_195,AC local single journey ₹195,adult,uts_app,195.00,INR

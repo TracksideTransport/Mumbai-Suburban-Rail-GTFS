@@ -104,25 +104,33 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Ambivli | `ABY` | 61 | 20 | 105 | 115 | * |
 | Ambarnath | `ABH` | 62 | 20 | 105 | 115 |  |
 | Titwala | `TLA` | 66 | 20 | 105 | 120 | * |
+| Vaitarna | `VTN` | 69 | 20 | 105 | 120 |  |
 | Badlapur | `BUD` | 69 | 20 | 105 | 120 |  |
 | Khadavli | `KDV` | 73 | 20 | 115 | 125 |  |
+| Saphale | `SAH` | 77 | 20 | 120 | 125 |  |
 | Vangani | `VGI` | 80 | 20 | 120 | 125 | * |
 | Vasind | `VSD` | 81 | 25 | 125 | 140 | * |
+| Kelve Road | `KLV` | 83 | 25 | 125 | 140 |  |
 | Shelu | `SHLU` | 84 | 25 | 125 | 140 |  |
 | Asangaon | `ASO` | 87 | 25 | 125 | 140 |  |
 | Neral Junction | `NRL` | 88 | 25 | 125 | 140 |  |
+| Palghar | `PLG` | 91 | 25 | 130 | 140 | * |
 | Bhivpuri Road | `BVS` | 95 | 25 | 130 | 140 | * |
 | Atgaon | `ATG` | 97 | 30 | 135 | 145 |  |
+| Umroli | `UOI` | 98 | 30 | 135 | 145 |  |
 | Karjat | `KJT` | 102 | 30 | 135 | 145 |  |
 | Thansit | `THS` | 103 | 30 | 135 | 145 |  |
+| Boisar | `BOR` | 103 | 30 | 135 | 145 |  |
 | Palasdhari | `PDI` | 105 | 30 | 135 | 145 | * |
 | Khardi | `KE` | 109 | 30 | 140 | 160 |  |
 | Kelavli | `KLY` | 109 | 30 | 140 | 160 |  |
 | Dolavli | `DLV` | 111 | 30 | 145 | 160 | * |
+| Vangaon | `VGN` | 112 | 30 | 145 | 160 |  |
 | Lowjee | `LWJ` | 114 | 30 | 145 | 160 |  |
 | Umbermali | `OMB` | 115 | 30 | 145 | 160 |  |
 | Khopoli | `KHPI` | 116 | 30 | 145 | 160 |  |
 | Kasara | `KSRA` | 122 | 35 | 145 | 165 |  |
+| Dahanu Road | `DRD` | 124 | 35 | 145 | 165 |  |
 
 ## From `CSMT` (Chhatrapati Shivaji Maharaj Terminus)
 
@@ -224,24 +232,32 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Virar | `VR` | 60 | 20 | 100 | 115 | * |
 | Titwala | `TLA` | 64 | 20 | 105 | 115 | P |
 | Badlapur | `BUD` | 68 | 20 | 105 | 120 | P |
+| Vaitarna | `VTN` | 69 | 20 | 105 | 120 |  |
 | Khadavli | `KDV` | 72 | 20 | 115 | 125 |  |
+| Saphale | `SAH` | 77 | 20 | 120 | 125 |  |
 | Vangani | `VGI` | 79 | 20 | 120 | 125 |  |
 | Vasind | `VSD` | 80 | 20 | 120 | 125 | * |
 | Shelu | `SHLU` | 83 | 25 | 125 | 140 |  |
+| Kelve Road | `KLV` | 83 | 25 | 125 | 140 |  |
 | Asangaon | `ASO` | 86 | 25 | 125 | 140 |  |
 | Neral Junction | `NRL` | 87 | 25 | 125 | 140 |  |
+| Palghar | `PLG` | 91 | 25 | 130 | 140 | * |
 | Bhivpuri Road | `BVS` | 93 | 25 | 130 | 140 |  |
 | Atgaon | `ATG` | 95 | 25 | 130 | 140 | * |
+| Umroli | `UOI` | 98 | 30 | 135 | 145 |  |
 | Karjat | `KJT` | 100 | 30 | 135 | 145 |  |
 | Thansit | `THS` | 101 | 30 | 135 | 145 |  |
+| Boisar | `BOR` | 103 | 30 | 135 | 145 |  |
 | Palasdhari | `PDI` | 103 | 30 | 135 | 145 |  |
 | Khardi | `KE` | 107 | 30 | 140 | 160 |  |
 | Kelavli | `KLY` | 108 | 30 | 140 | 160 |  |
 | Dolavli | `DLV` | 109 | 30 | 140 | 160 |  |
+| Vangaon | `VGN` | 112 | 30 | 145 | 160 |  |
 | Lowjee | `LWJ` | 112 | 30 | 145 | 160 |  |
 | Umbermali | `OMB` | 114 | 30 | 145 | 160 |  |
 | Khopoli | `KHPI` | 115 | 30 | 145 | 160 |  |
 | Kasara | `KSRA` | 121 | 35 | 145 | 165 | * |
+| Dahanu Road | `DRD` | 124 | 35 | 145 | 165 |  |
 
 ## From `DR` (Dadar)
 
@@ -341,25 +357,33 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Ambivli | `ABY` | 51 | 15 | 100 | 105 | * |
 | Ambarnath | `ABH` | 51 | 15 | 100 | 105 | * |
 | Titwala | `TLA` | 55 | 15 | 100 | 105 | * |
+| Vaitarna | `VTN` | 59 | 20 | 100 | 115 |  |
 | Badlapur | `BUD` | 59 | 20 | 100 | 115 |  |
 | Khadavli | `KDV` | 63 | 20 | 105 | 115 |  |
+| Saphale | `SAH` | 66 | 20 | 105 | 120 | * |
 | Vangani | `VGI` | 70 | 20 | 105 | 120 | * |
 | Vasind | `VSD` | 71 | 20 | 115 | 125 | * |
+| Kelve Road | `KLV` | 73 | 20 | 115 | 125 |  |
 | Shelu | `SHLU` | 74 | 20 | 115 | 125 |  |
 | Asangaon | `ASO` | 77 | 20 | 120 | 125 |  |
 | Neral Junction | `NRL` | 78 | 20 | 120 | 125 |  |
+| Palghar | `PLG` | 81 | 25 | 125 | 140 | * |
 | Bhivpuri Road | `BVS` | 84 | 25 | 125 | 140 |  |
 | Atgaon | `ATG` | 86 | 25 | 125 | 140 |  |
+| Umroli | `UOI` | 88 | 25 | 125 | 140 |  |
 | Karjat | `KJT` | 91 | 25 | 130 | 140 | * |
 | Thansit | `THS` | 92 | 25 | 130 | 140 |  |
+| Boisar | `BOR` | 92 | 25 | 130 | 140 |  |
 | Palasdhari | `PDI` | 94 | 25 | 130 | 140 |  |
 | Khardi | `KE` | 98 | 30 | 135 | 145 |  |
 | Kelavli | `KLY` | 99 | 30 | 135 | 145 |  |
 | Dolavli | `DLV` | 100 | 30 | 135 | 145 |  |
+| Vangaon | `VGN` | 102 | 30 | 135 | 145 |  |
 | Lowjee | `LWJ` | 103 | 30 | 135 | 145 |  |
 | Umbermali | `OMB` | 105 | 30 | 135 | 145 | * |
 | Khopoli | `KHPI` | 106 | 30 | 140 | 160 | * |
 | Kasara | `KSRA` | 112 | 30 | 145 | 160 |  |
+| Dahanu Road | `DRD` | 114 | 30 | 145 | 160 |  |
 
 ## From `TNA` (Thane)
 
@@ -478,7 +502,15 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Lowjee | `LWJ` | 79 | 20 | 120 | 125 |  |
 | Umbermali | `OMB` | 81 | 25 | 125 | 140 | * |
 | Khopoli | `KHPI` | 82 | 25 | 125 | 140 |  |
+| Vaitarna | `VTN` | 84 | 25 | 125 | 140 |  |
 | Kasara | `KSRA` | 88 | 25 | 125 | 140 |  |
+| Saphale | `SAH` | 91 | 25 | 130 | 140 | * |
+| Kelve Road | `KLV` | 98 | 30 | 135 | 145 |  |
+| Palghar | `PLG` | 106 | 30 | 140 | 160 | * |
+| Umroli | `UOI` | 112 | 30 | 145 | 160 |  |
+| Boisar | `BOR` | 117 | 30 | 145 | 160 |  |
+| Vangaon | `VGN` | 127 | 35 | 150 | 165 |  |
+| Dahanu Road | `DRD` | 139 | 35 | 160 | 180 |  |
 
 ## From `KYN` (Kalyan Junction)
 
@@ -598,6 +630,13 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Vasai Road | `BSR` | 87 | 25 | 125 | 140 |  |
 | Nallasopara | `NSP` | 91 | 25 | 130 | 140 | * |
 | Virar | `VR` | 95 | 25 | 130 | 140 | * |
+| Vaitarna | `VTN` | 104 | 30 | 135 | 145 |  |
+| Saphale | `SAH` | 111 | 30 | 145 | 160 | * |
+| Kelve Road | `KLV` | 118 | 30 | 145 | 160 |  |
+| Palghar | `PLG` | 126 | 35 | 150 | 165 | * |
+| Umroli | `UOI` | 132 | 35 | 155 | 175 |  |
+| Boisar | `BOR` | 137 | 35 | 160 | 180 |  |
+| Vangaon | `VGN` | 147 | 35 | 170 | 185 |  |
 
 ## From `PNVL` (Panvel)
 
@@ -707,16 +746,23 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Virar | `VR` | 91 | 30 | 135 | 145 | * CIDCO B |
 | Bhivpuri Road | `BVS` | 96 | 35 | 140 | 155 | * CIDCO T |
 | Atgaon | `ATG` | 97 | 35 | 140 | 155 |  CIDCO T |
+| Vaitarna | `VTN` | 99 | 35 | 140 | 155 |  CIDCO B |
 | Karjat | `KJT` | 102 | 35 | 140 | 155 |  CIDCO T |
 | Thansit | `THS` | 103 | 35 | 140 | 155 |  CIDCO T |
 | Palasdhari | `PDI` | 105 | 35 | 140 | 155 | * CIDCO T |
+| Saphale | `SAH` | 107 | 35 | 145 | 165 |  CIDCO B |
 | Khardi | `KE` | 110 | 35 | 145 | 165 | * CIDCO T |
 | Kelavli | `KLY` | 110 | 35 | 145 | 165 | * CIDCO T |
 | Dolavli | `DLV` | 111 | 35 | 150 | 165 | * CIDCO T |
+| Kelve Road | `KLV` | 113 | 35 | 150 | 165 |  CIDCO B |
 | Lowjee | `LWJ` | 114 | 35 | 150 | 165 |  CIDCO T |
 | Umbermali | `OMB` | 116 | 35 | 150 | 165 |  CIDCO T |
 | Khopoli | `KHPI` | 117 | 35 | 150 | 165 |  CIDCO T |
+| Palghar | `PLG` | 122 | 40 | 155 | 170 |  CIDCO B |
 | Kasara | `KSRA` | 123 | 40 | 155 | 170 |  CIDCO T |
+| Umroli | `UOI` | 128 | 40 | 155 | 175 |  CIDCO B |
+| Boisar | `BOR` | 133 | 40 | 160 | 180 |  CIDCO B |
+| Vangaon | `VGN` | 142 | 40 | 170 | 185 |  CIDCO B |
 
 ## From `VSH` (Vashi)
 
@@ -824,18 +870,26 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Virar | `VR` | 71 | 25 | 120 | 130 | * CIDCO A |
 | Asangaon | `ASO` | 72 | 25 | 120 | 135 |  CIDCO T |
 | Neral Junction | `NRL` | 73 | 25 | 120 | 135 |  CIDCO T |
+| Vaitarna | `VTN` | 79 | 25 | 120 | 130 |  CIDCO A |
 | Bhivpuri Road | `BVS` | 80 | 25 | 125 | 135 | * CIDCO T |
 | Atgaon | `ATG` | 81 | 30 | 130 | 145 | * CIDCO T |
 | Karjat | `KJT` | 87 | 30 | 130 | 145 |  CIDCO T |
+| Saphale | `SAH` | 87 | 30 | 130 | 140 |  CIDCO A |
 | Thansit | `THS` | 87 | 30 | 130 | 145 |  CIDCO T |
 | Palasdhari | `PDI` | 89 | 30 | 130 | 145 |  CIDCO T |
+| Kelve Road | `KLV` | 93 | 30 | 135 | 140 |  CIDCO A |
 | Khardi | `KE` | 94 | 30 | 135 | 145 |  CIDCO T |
 | Kelavli | `KLY` | 94 | 30 | 135 | 145 |  CIDCO T |
 | Dolavli | `DLV` | 95 | 30 | 135 | 145 | * CIDCO T |
 | Lowjee | `LWJ` | 98 | 35 | 140 | 155 |  CIDCO T |
 | Umbermali | `OMB` | 100 | 35 | 140 | 155 |  CIDCO T |
 | Khopoli | `KHPI` | 101 | 35 | 140 | 155 |  CIDCO T |
+| Palghar | `PLG` | 102 | 35 | 140 | 150 |  CIDCO A |
 | Kasara | `KSRA` | 107 | 35 | 145 | 165 |  CIDCO T |
+| Umroli | `UOI` | 108 | 35 | 145 | 160 |  CIDCO A |
+| Boisar | `BOR` | 113 | 35 | 145 | 160 |  CIDCO A |
+| Vangaon | `VGN` | 122 | 40 | 150 | 165 |  CIDCO A |
+| Dahanu Road | `DRD` | 135 | 40 | 160 | 175 | * CIDCO A |
 
 ## From `BVI` (Borivali)
 
@@ -892,11 +946,13 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Chhatrapati Shivaji Maharaj Terminus | `CSMT` | 34 | 15 | 85 | 95 |  |
 | Churchgate | `CCG` | 34 | 15 | 85 | 95 | P |
 | Ghatkopar | `GC` | 35 | 15 | 85 | 95 | * |
+| Vaitarna | `VTN` | 35 | 15 | 85 | 95 | * |
 | Govandi | `GV` | 35 | 15 | 85 | 95 | * |
 | Mankhurd | `MNKD` | 37 | 15 | 90 | 100 |  |
 | Vikhroli | `VK` | 39 | 15 | 90 | 100 |  |
 | Kanjur Marg | `KJRD` | 41 | 15 | 90 | 100 |  |
 | Bhandup | `BND` | 42 | 15 | 90 | 100 |  |
+| Saphale | `SAH` | 43 | 15 | 90 | 100 |  |
 | Nahur | `NHU` | 44 | 15 | 90 | 100 |  |
 | Vashi | `VSH` | 45 | 20 | 95 | 100 | * CIDCO A |
 | Sanpada | `SNCR` | 46 | 20 | 100 | 105 | * CIDCO A |
@@ -904,6 +960,7 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Juinagar | `JNJ` | 48 | 20 | 100 | 105 |  CIDCO A |
 | Turbhe | `TUH` | 48 | 20 | 100 | 105 |  CIDCO A |
 | Thane | `TNA` | 49 | 15 | 95 | 105 |  |
+| Kelve Road | `KLV` | 49 | 15 | 95 | 105 |  |
 | Nerul | `NEU` | 50 | 20 | 100 | 105 | * CIDCO A |
 | Koparkhairane | `KPHN` | 51 | 20 | 100 | 110 | * CIDCO A |
 | Kalwa | `KLVA` | 51 | 15 | 100 | 105 | * |
@@ -916,6 +973,7 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Mumbra | `MBQ` | 56 | 20 | 100 | 115 | * |
 | Targhar | `TRGR` | 56 | 25 | 105 | 120 | * CIDCO B |
 | Kharghar | `KHAG` | 56 | 25 | 105 | 120 | * CIDCO B |
+| Palghar | `PLG` | 57 | 20 | 100 | 115 |  |
 | Bamandongri | `BMDR` | 58 | 25 | 105 | 120 |  CIDCO B |
 | Diva Junction | `DIVA` | 58 | 20 | 100 | 115 |  |
 | Mansarovar | `MANR` | 59 | 25 | 105 | 120 |  CIDCO B |
@@ -923,9 +981,11 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Khandeshwar | `KNDS` | 61 | 25 | 110 | 120 | * CIDCO B |
 | Kopar | `KOPR` | 63 | 20 | 105 | 115 |  |
 | Dombivli | `DI` | 64 | 20 | 105 | 115 |  |
+| Umroli | `UOI` | 64 | 20 | 105 | 115 |  |
 | Panvel | `PNVL` | 65 | 25 | 110 | 120 | * CIDCO B |
 | Thakurli | `THK` | 65 | 20 | 105 | 115 | * |
 | Shematikhar | `SEMK` | 66 | 25 | 115 | 125 | * CIDCO B |
+| Boisar | `BOR` | 69 | 20 | 105 | 120 |  |
 | Kalyan Junction | `KYN` | 69 | 20 | 105 | 120 |  |
 | Nhava Sheva | `NESA` | 69 | 25 | 115 | 125 |  CIDCO B |
 | Vithalwadi | `VLDI` | 71 | 20 | 115 | 125 | * |
@@ -935,9 +995,11 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Uran | `URAN` | 74 | 25 | 120 | 135 |  CIDCO B |
 | Ambivli | `ABY` | 75 | 20 | 115 | 125 | * |
 | Ambarnath | `ABH` | 75 | 20 | 115 | 125 | * |
+| Vangaon | `VGN` | 78 | 20 | 120 | 125 |  |
 | Titwala | `TLA` | 80 | 20 | 120 | 125 | * |
 | Badlapur | `BUD` | 83 | 25 | 125 | 140 |  |
 | Khadavli | `KDV` | 87 | 25 | 125 | 140 |  |
+| Dahanu Road | `DRD` | 90 | 25 | 125 | 140 | * |
 | Vangani | `VGI` | 94 | 25 | 130 | 140 |  |
 | Vasind | `VSD` | 95 | 25 | 130 | 140 | * |
 | Shelu | `SHLU` | 98 | 30 | 135 | 145 |  |
@@ -1038,6 +1100,7 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Bamandongri | `BMDR` | 46 | 20 | 100 | 110 | * CIDCO B |
 | Diva Junction | `DIVA` | 46 | 15 | 95 | 105 | * |
 | Mansarovar | `MANR` | 47 | 20 | 100 | 110 |  CIDCO B |
+| Vaitarna | `VTN` | 47 | 15 | 95 | 105 |  |
 | Kharkopar | `KARP` | 48 | 20 | 100 | 110 |  CIDCO B |
 | Khandeshwar | `KNDS` | 49 | 20 | 100 | 110 |  CIDCO B |
 | Kopar | `KOPR` | 51 | 15 | 100 | 105 | * |
@@ -1045,25 +1108,32 @@ Single journey, adult, ₹: second / first / AC. Same in both directions. km = c
 | Panvel | `PNVL` | 52 | 20 | 105 | 115 |  CIDCO B |
 | Thakurli | `THK` | 53 | 15 | 100 | 105 |  |
 | Shematikhar | `SEMK` | 54 | 20 | 105 | 115 |  CIDCO B |
+| Saphale | `SAH` | 55 | 15 | 100 | 105 | * |
 | Kalyan Junction | `KYN` | 57 | 20 | 100 | 115 |  |
 | Nhava Sheva | `NESA` | 57 | 25 | 105 | 120 |  CIDCO B |
 | Vithalwadi | `VLDI` | 59 | 20 | 100 | 115 |  |
 | Shahad | `SHAD` | 60 | 20 | 100 | 115 | * |
 | Dronagiri | `DRGI` | 60 | 25 | 105 | 120 | * CIDCO B |
 | Ulhasnagar | `ULNR` | 61 | 20 | 105 | 115 | * |
+| Kelve Road | `KLV` | 61 | 20 | 105 | 115 | * |
 | Uran | `URAN` | 62 | 25 | 110 | 120 |  CIDCO B |
 | Ambivli | `ABY` | 63 | 20 | 105 | 115 |  |
 | Ambarnath | `ABH` | 63 | 20 | 105 | 115 |  |
 | Titwala | `TLA` | 67 | 20 | 105 | 120 |  |
+| Palghar | `PLG` | 70 | 20 | 105 | 120 | * |
 | Badlapur | `BUD` | 71 | 20 | 115 | 125 | * |
 | Khadavli | `KDV` | 75 | 20 | 115 | 125 | * |
+| Umroli | `UOI` | 76 | 20 | 120 | 125 | * |
+| Boisar | `BOR` | 81 | 25 | 125 | 140 | * |
 | Vangani | `VGI` | 82 | 25 | 125 | 140 |  |
 | Vasind | `VSD` | 83 | 25 | 125 | 140 |  |
 | Shelu | `SHLU` | 86 | 25 | 125 | 140 |  |
 | Asangaon | `ASO` | 89 | 25 | 125 | 140 |  |
 | Neral Junction | `NRL` | 90 | 25 | 125 | 140 | * |
+| Vangaon | `VGN` | 90 | 25 | 125 | 140 | * |
 | Bhivpuri Road | `BVS` | 97 | 30 | 135 | 145 |  |
 | Atgaon | `ATG` | 98 | 30 | 135 | 145 |  |
+| Dahanu Road | `DRD` | 103 | 30 | 135 | 145 |  |
 | Karjat | `KJT` | 103 | 30 | 135 | 145 |  |
 | Thansit | `THS` | 104 | 30 | 135 | 145 |  |
 | Palasdhari | `PDI` | 106 | 30 | 140 | 160 | * |

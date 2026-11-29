@@ -5,7 +5,7 @@ One column per train: train number, header tokens (destination / code / AC flags
 column (e.g. "NOT ON SUN"), and (station label, minutes after midnight) per row. Requires pdfplumber.
 """
 import pdfplumber, re, sys, json, statistics, collections
-TIME = re.compile(r'^(\d{1,2}):(\d{2})$')
+TIME = re.compile(r'^(\d{1,2}):(\d{2})(?::00)?$')   # Dahanu Road sheet prints HH:MM:00
 NUM = re.compile(r'^\d{5}[A-Z]?$')
 SKIP = {'…', '...', '0', '--', '-', '.', '|'}
 
@@ -94,9 +94,19 @@ def parse_pdf(path):
                                 label = [dict(text=near[0], cx=0, x0=0, x1=0)]
                         rest = [w for w in l if w not in label]
                         percol = collections.defaultdict(list)
-                        for w in rest:
-                            j = col_of(w['cx'])
-                            if j is not None: percol[j].append(w)
+                        # a note phrase ("ON SAT", "NON AC") printed across a column is several words: place the
+                        # words of one phrase (gaps under 3.5 pt) by the phrase's centre, not word by word
+                        groups, cur = [], []
+                        for w in sorted(rest, key=lambda w: w['x0']):
+                            if cur and not TIME.match(w['text']) and not TIME.match(cur[-1]['text']) and w['x0'] - cur[-1]['x1'] < 3.5:
+                                cur.append(w)
+                            else:
+                                if cur: groups.append(cur)
+                                cur = [w]
+                        if cur: groups.append(cur)
+                        for g in groups:
+                            j = col_of((g[0]['x0'] + g[-1]['x1']) / 2 if len(g) > 1 else g[0]['cx'])
+                            if j is not None: percol[j].extend(g)
                         times = {}
                         for j, cw in percol.items():
                             tw = [w for w in cw if TIME.match(w['text'])]
@@ -147,7 +157,8 @@ if __name__ == '__main__':
     from timetable_sources import SOURCES
     ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     for s in SOURCES:
-        res = parse_pdf(os.path.join(ROOT, 'data', 'timetables', 'pdf', s['file']))
+        if s['role'] == 'holidays': continue
+        res = parse_pdf(os.path.join(ROOT, 'data', 'timetables', 'pdf', s['local']))
         for tb in res:
             for tr in tb['trains']:
                 tr['stops'] = to_minutes(tr['stops'])
