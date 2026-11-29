@@ -1,5 +1,7 @@
 # Mumbai-Suburban-Rail-GTFS
 
+[![Validate GTFS](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/actions/workflows/validate.yml/badge.svg)](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/actions/workflows/validate.yml)
+
 > **COMMUNITY-GENERATED AND COMMUNITY-MAINTAINED. UNOFFICIAL.** This feed is compiled and maintained by volunteers. It is not produced, endorsed, verified or supported by, and not affiliated with, Indian Railways, the Railway Board, Central Railway, Western Railway, CRIS, MRVC or IRCTC. Times come from the railways' public time tables, and fares are computed from the official fare table, so either may be wrong or out of date. **Always check times and fares at the booking office, an ATVM or the RailOne app before you travel.**
 
 ## Community notes
