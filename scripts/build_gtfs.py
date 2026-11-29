@@ -9,7 +9,7 @@ where they exist). AC fares sit on a separate AC network.
 import csv, os, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-VERSION = 'msr-20261128.5'
+VERSION = 'msr-20261128.6'
 START, END = '20261128', '20270531'
 OUT = P('gtfs')
 os.makedirs(OUT, exist_ok=True)
@@ -27,9 +27,9 @@ codes = {s['station_code'] for s in stations}
 
 write('agency.txt', ['agency_id', 'agency_name', 'agency_url', 'agency_timezone', 'agency_lang', 'agency_fare_url'], [
     dict(agency_id='CR', agency_name='Central Railway', agency_url='https://cr.indianrailways.gov.in/',
-         agency_timezone='Asia/Kolkata', agency_lang='en', agency_fare_url='https://www.utsonmobile.indianrail.gov.in/'),
+         agency_timezone='Asia/Kolkata', agency_lang='en', agency_fare_url='https://railone.indianrailways.gov.in/'),
     dict(agency_id='WR', agency_name='Western Railway', agency_url='https://wr.indianrailways.gov.in/',
-         agency_timezone='Asia/Kolkata', agency_lang='en', agency_fare_url='https://www.utsonmobile.indianrail.gov.in/'),
+         agency_timezone='Asia/Kolkata', agency_lang='en', agency_fare_url='https://railone.indianrailways.gov.in/'),
 ])
 write('stops.txt', ['stop_id', 'stop_code', 'stop_name', 'stop_lat', 'stop_lon', 'location_type'], [
     dict(stop_id=s['station_code'], stop_code=s['station_code'], stop_name=s['name'], stop_lat=s['lat'], stop_lon=s['lon'], location_type=0)
@@ -95,7 +95,7 @@ write('areas.txt', ['area_id', 'area_name'], [dict(area_id=f'area_{c}', area_nam
 write('stop_areas.txt', ['area_id', 'stop_id'], [dict(area_id=f'area_{c}', stop_id=c) for c in fare_codes])
 write('rider_categories.txt', ['rider_category_id', 'rider_category_name', 'is_default_fare_category', 'eligibility_url'], [
     dict(rider_category_id='adult', rider_category_name='Adult', is_default_fare_category=1, eligibility_url='')])
-MEDIA = [('paper_ticket', 'Journey ticket (booking office or ATVM)', 1), ('uts_app', 'UTS', 4)]
+MEDIA = [('paper_ticket', 'Journey ticket (booking office or ATVM)', 1), ('railone_app', 'RailOne app', 4)]  # RailOne replaced UTS on Mobile on 1 Mar 2026
 write('fare_media.txt', ['fare_media_id', 'fare_media_name', 'fare_media_type'], [
     dict(fare_media_id=m, fare_media_name=n, fare_media_type=t) for m, n, t in MEDIA])
 CLS = {'second': 'Second class', 'first': 'First class', 'ac_emu': 'AC local'}

@@ -1,7 +1,7 @@
 # How the fares are computed
 
 > **UNOFFICIAL.** Fares are computed from the official Railway Board tariff; they are not an official fare list.
-> Confirm at the booking office, an ATVM or the UTS app before travelling.
+> Confirm at the booking office, an ATVM or the RailOne app before travelling.
 
 The feed prices **every pair of the 123 stations it serves** (14694 directed pairs; pairs over 150 km, where the
 transcribed tariff ends, are left out) for single journeys in second class, first class and AC local. Fare amounts are

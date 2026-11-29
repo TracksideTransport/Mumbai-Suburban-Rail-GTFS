@@ -1,2 +1,2 @@
 feed_publisher_name,feed_publisher_url,feed_lang,feed_version,feed_start_date,feed_end_date,feed_contact_url
-"TracksideTransport (community-maintained, unofficial)",https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS,en,msr-20261128.5,20261128,20270531,https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/issues
+"TracksideTransport (community-maintained, unofficial)",https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS,en,msr-20261128.6,20261128,20270531,https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS/issues

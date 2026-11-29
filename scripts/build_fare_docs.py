@@ -25,7 +25,7 @@ edge = sum(1 for r in pf if r['near_slab_edge'])
 cid = collections.Counter(r['cidco'] or 'none' for r in pf)
 M = ['# How the fares are computed', '',
      '> **UNOFFICIAL.** Fares are computed from the official Railway Board tariff; they are not an official fare list.',
-     '> Confirm at the booking office, an ATVM or the UTS app before travelling.', '',
+     '> Confirm at the booking office, an ATVM or the RailOne app before travelling.', '',
      f'The feed prices **every pair of the {len(served)} stations it serves** ({len(pf)} directed pairs; pairs over 150 km, where the',
      'transcribed tariff ends, are left out) for single journeys in second class, first class and AC local. Fare amounts are',
      'what the tariff charges for the pair\'s chargeable distance; the only estimated input is the **chargeable distance**.', '',
